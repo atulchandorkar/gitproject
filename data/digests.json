@@ -1,6 +1,124 @@
 {
  "digests": [
   {
+   "id": "2026-11-28",
+   "start": "2026-11-22",
+   "end": "2026-11-28",
+   "created_at": "2026-11-29T03:50:47+00:00",
+   "counts": {
+    "news": 5,
+    "banks": 4,
+    "annual_report_items": 0,
+    "annual_report_banks": 0,
+    "studies": 21
+   },
+   "countries": {
+    "AE": 4,
+    "QA": 1
+   },
+   "themes": [
+    [
+     "AI Strategy & Leadership",
+     3
+    ],
+    [
+     "Customer-Facing AI",
+     3
+    ],
+    [
+     "Generative AI & Copilots",
+     2
+    ],
+    [
+     "Tech Vendor Partnerships",
+     1
+    ],
+    [
+     "Awards & Rankings",
+     1
+    ]
+   ],
+   "partners": [
+    [
+     "Anthropic",
+     1
+    ],
+    [
+     "Claude",
+     1
+    ]
+   ],
+   "banks": [
+    [
+     "fab",
+     2
+    ],
+    [
+     "dukhan",
+     1
+    ],
+    [
+     "sib",
+     1
+    ],
+    [
+     "mashreq",
+     1
+    ]
+   ],
+   "top": [
+    "437abf7fab3e",
+    "853102bf7c55",
+    "8df2a6379365",
+    "de2e577ab297",
+    "98a68ed4f5bb"
+   ],
+   "studies_top": [
+    "4a63ae3b79e3",
+    "b9e17aa5a856",
+    "ea158fa98490",
+    "b81a109db29c",
+    "d8ba8cf9ea41"
+   ],
+   "report_banks": [],
+   "takeaways": [
+    {
+     "text": "GCC banks actively deploy AI: Dukhan Bank partners with Anthropic for enterprise capability, FAB launches AI-native platform, and Sharjah Islamic Bank wins award for AI marketing campaign.",
+     "ids": [
+      "437abf7fab3e",
+      "853102bf7c55",
+      "8df2a6379365"
+     ]
+    },
+    {
+     "text": "AI productivity gains outpace earnings improvements; McKinsey finds most banks lack substantial profit returns despite documented productivity boosts from AI systems.",
+     "ids": [
+      "b81a109db29c"
+     ]
+    },
+    {
+     "text": "Autonomous AI agents reshape banking operations and IT economics; US banks tighten controls while agentic AI adoption threatens traditional Indian IT service revenue models.",
+     "ids": [
+      "d8ba8cf9ea41",
+      "b9e17aa5a856"
+     ]
+    },
+    {
+     "text": "African banks prioritize AI investment despite legacy constraints, allocating resources despite legacy systems consuming 55% of IT budgets.",
+     "ids": [
+      "ea158fa98490"
+     ]
+    },
+    {
+     "text": "Banks implement AI for fraud prevention and safety testing; institutions deploy AI to counter evolving fraud schemes while testing safeguards under PathFin.ai initiative.",
+     "ids": [
+      "946cd0a20e7b",
+      "453bfe375fb6"
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-11-21",
    "start": "2026-11-15",
    "end": "2026-11-21",

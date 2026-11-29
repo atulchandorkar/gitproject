@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T04:52:20+00:00",
+ "updated_at": "2026-11-29T03:50:45+00:00",
  "items": [
   {
    "id": "44c1dec0789b",
@@ -144,6 +144,39 @@
    "pdf_checked": "2026-11-27"
   },
   {
+   "id": "946cd0a20e7b",
+   "date": "2026-11-25",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Banks deploy artificial intelligence to detect and prevent evolving financial fraud schemes",
+   "summary": "Banks are implementing AI systems to identify and counter increasingly sophisticated fraud tactics in real time. The technology helps financial institutions stay ahead of criminal adaptation in fraud methods.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94NTJHNURUZlM0ZHg3LVZ0VXhibG1tdTV2YUZwSHJfYUhYcTR3VkdYdUQ4N0YyVHJ0RXVFWW9DM29XWWpZS185RWQtcWc2MmhHTndJ?oc=5",
+   "source_name": "شبكة تواصل الإخبارية",
+   "source_title": "How artificial intelligence is helping banks stay ahead of evolving financial frauds",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94NTJHNURUZlM0ZHg3LVZ0VXhibG1tdTV2YUZwSHJfYUhYcTR3VkdYdUQ4N0YyVHJ0RXVFWW9DM29XWWpZS185RWQtcWc2MmhHTndJ?oc=5",
+     "name": "شبكة تواصل الإخبارية"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGwtd0JrX0RZeE5lWlZhZV9jbjlkTlhtYzU2YzAtdXB4UjlqQUxyaDBGdVNNVlU4ZVJmYUN2ZGZIYWYxczM5bkFqUnBUM3A1NGtfOWdDdHBiTVBwNlFFaTZzWk40ZUlmRmllcC1NMTkycVNKY1ZnQmtUeDRLOFhzTC1iZHFvZGliS3V6SVJmc25PUzJuSVFJTjVENDVnYmJaXzFzT3lFbVdWOFpUVU5JYThHUnNiOExtZ3N4YWhEV2Z5MUMwcUlCU0JhRjNTNVU2Um1PTVNB0gHbAUFVX3lxTE13R0ZLems0YnVQUVItTTFDU0pWWEllRXBaWG5UaFk4VldQeU5yRDZ6b2lTdHoyMXY4THlNQUFLNUd3d0FQOE1MVElyYkRsdVBCMTl0QXRZVTR3SGlKUnRZVFlOdVhGXzhqbjNTd21mYzdRaHJOeGkwai1Yc3UxX0F1cUFuSTVHTXEtN1NIcTNmdE5NRHhYb0RlU1F4RXlsYWY4N0ZhT2RjTTF4QnB4c19kVlVQU2M5SV9sMElROG92RFRhYUhpRWZzUVRUZDFLOFFVS0Y3a0RaM1BnVQ?oc=5",
+     "name": "WION"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-29T03:50:36+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-11-29"
+   },
+   "pdf_checked": "2026-11-29"
+  },
+  {
    "id": "ea158fa98490",
    "date": "2026-11-25",
    "category": "Market Data",
@@ -173,6 +206,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc0ZObTdoZkpaZFRIeFJOWGhsalRiS3hoSTJienBfMWNYaFU1eHBhb19mSldiVmVqaTN4Y0dZX2YxRk41OUVFRHZsd1labFRJVUp0eUgzdHdvalROVE9LMmRCLXI4YUlLYk5VT1EwdVZUNHpCcm9SdkZocjhvVi1ncnluS0twTmlKTm11TEdqYllKdDFYU0xYZDBOSnFGdFRzQmFzYXVsald5ZVFBT1EyeHlQcmpIcVRVSEJOdFZRRGJiMl9Yc3c?oc=5",
      "name": "African Business"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUgxWEgyeHJWV3Rwd0RzRnlvNFVzblAxRmdubVFLQTJpNjN2amJJcGVNRGJKNDFBWGxmYnp6ZXBGZmVTQ2R5dkpzdXc2dy1vLXhnSm5rOGhLMlJnRzFHbnBxVUpTclNuVFUtdVd4WWFjUHRodFlEWUc5Ty0tSndFRmlWYkVRZw?oc=5",
+     "name": "Wisevoter"
     }
    ],
    "language": "en",
