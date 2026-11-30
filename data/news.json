@@ -1,6 +1,49 @@
 {
- "updated_at": "2026-11-29T03:50:45+00:00",
+ "updated_at": "2026-11-30T04:18:52+00:00",
  "items": [
+  {
+   "id": "2618d0101a7a",
+   "bank_id": "bisb",
+   "country": "BH",
+   "date": "2026-11-29",
+   "title": "BisB Collaborates with meAI to Explore AI Innovation in Retail Bankin",
+   "summary": "Bahrain Islamic Bank partnered with meAI to explore artificial intelligence applications in retail banking. The collaboration was reported by News of Bahrain on 29 November 2026.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "Customer-Facing AI"
+   ],
+   "tags": [
+    "AI partnership",
+    "Retail banking",
+    "Innovation"
+   ],
+   "partners": [
+    "meAI"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmdYdG95dnM4amdwVnZ1V2Y1X2NFX1RXNmtvWTVjY2NIczdadEhBdUd4aS1WeUVzcFRpT29HcER2QWVHU1FGMEpfemtYRDBsNkxuZlNHVW5oLXVFTTV0ZjJMRDZ6WV9qMHU1Z0c4WHBpNDlERGh3OUo0U3VUQ0c2cENObmd6ejBxcVBBRU81ZjBQcUtrZmRJc1hPV3NCQ3hPYnR5ckNTOUoySzNPTHNNNQ?oc=5",
+   "source_name": "News of Bahrain",
+   "source_title": "BisB Collaborates with meAI to Explore AI Innovation in Retail Bankin",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmdYdG95dnM4amdwVnZ1V2Y1X2NFX1RXNmtvWTVjY2NIczdadEhBdUd4aS1WeUVzcFRpT29HcER2QWVHU1FGMEpfemtYRDBsNkxuZlNHVW5oLXVFTTV0ZjJMRDZ6WV9qMHU1Z0c4WHBpNDlERGh3OUo0U3VUQ0c2cENObmd6ejBxcVBBRU81ZjBQcUtrZmRJc1hPV3NCQ3hPYnR5ckNTOUoySzNPTHNNNQ?oc=5",
+     "name": "News of Bahrain"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-30T04:15:00+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-11-30"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "de2e577ab297",
    "bank_id": "fab",
@@ -173,7 +216,8 @@
     "Claude",
     "Enterprise AI",
     "Claude platform",
-    "AI adoption"
+    "AI adoption",
+    "LLM"
    ],
    "partners": [
     "Anthropic",
@@ -235,6 +279,17 @@
      "summary": "Dukhan Bank has adopted the Claude platform to strengthen its artificial intelligence capabilities.",
      "how": "ai",
      "anchor": "Dukhan Bank Claude"
+    },
+    {
+     "id": "2788e5cd2ecd",
+     "date": "2026-11-24",
+     "title": "Dukhan Bank Adopts Claude Platform to Enhance AI Capabilities",
+     "source_title": "مباشر | بنك دخان يعتمد منصة \"كلود\" لتعزيز قدراته في الذكاء الاصطناعي",
+     "source_url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQZTcxcEZaUlN1VzVZUG9fTjJpbXlZWWV6SV85bXBFNC0tVzZwWG8wekJPekNDSGZHbmpUNWU0QWNKdGVxVVo3eWNRQ0FHR2lXZ2hKaVBiUExfSG5xQ3RJczBMMDI0MjBkUEo2b3JWQ0VxOTdCMEZMS2h6RVpQLXZYVFY3UkFSaVZsZUlmdXVkbGMwS0xWcExJbjM2MmV5R0piTFRWa3VuaEpiYWE4RXRrZUxEOVBJT19tdVpDOS1MbU9ocDg5Y1ZHb0gyQ3NabDRTREstMFN3VGdwMHRxT05GQTBoY2dHY2NqUm5ZX0poenVhdXFpdjhpWjVtNGROQWVOTFRaUWJHbGhhX3VfZ2NqVG1nX3M4Z0w1RTFSbTRyUWNwWldXVC1HTUprNUJyM0E5bHhGQXluLU1XVnR3cDhzOGdROWpTNFhhb0h0cTZBVlRWcWo2Um5zZXphTl91R3hYMHpJSVYwTV9PTnFiSm9uU3dld0dUYnM4aVRHSXdZSVlDcW1vRk5pbE1CdnlhWmFHam54RFdhY0VQeGhyZjh2cWVnN0J1T3AtZ2xPbjZOU2kzUUFON05mUDM1Nkg4NXZ6TkNwZkxaT2hoNFFCdTI0eEhZWUIzOU54MmVMYU1xaERXQ0xkQ1E?oc=5",
+     "source_name": "Mubasher",
+     "summary": "Dukhan Bank has adopted the Claude platform to strengthen its artificial intelligence capabilities.",
+     "how": "ai (cached)",
+     "anchor": ""
     }
    ],
    "use_cases": [

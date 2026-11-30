@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-11-29T03:50:45+00:00",
+ "updated_at": "2026-11-30T04:18:52+00:00",
  "items": [
+  {
+   "id": "71d53fce7fa0",
+   "date": "2026-11-29",
+   "category": "Market Data",
+   "publisher": "",
+   "countries": [
+    "SA"
+   ],
+   "title": "Saudi banks accelerate AI adoption as cyber risks mount",
+   "summary": "Saudi banks are accelerating AI adoption while facing heightened cybersecurity threats, balancing innovation with digital security challenges.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQjlyaWQxVlRiRGdrZ1p5a0JEOVZab295YVhYMXhEcC1IMmJ2eFl5ODVHS2xjWU5lMVhGbkQ2dW5wc1RGWVRaeFZlYjJERGt1a3dRNlZpbmJXVHNRN1U5RjRFLWp0RG9LU3RJaUpDWVdpT0tfLWJ6Y3VnNW14YjVERGlrZVExcUx4NmVYOFN3bElTekEzNEpFd3I3R05NQQ?oc=5",
+   "source_name": "Arab News",
+   "source_title": "Saudi banks accelerate AI adoption as cyber risks mount",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQjlyaWQxVlRiRGdrZ1p5a0JEOVZab295YVhYMXhEcC1IMmJ2eFl5ODVHS2xjWU5lMVhGbkQ2dW5wc1RGWVRaeFZlYjJERGt1a3dRNlZpbmJXVHNRN1U5RjRFLWp0RG9LU3RJaUpDWVdpT0tfLWJ6Y3VnNW14YjVERGlrZVExcUx4NmVYOFN3bElTekEzNEpFd3I3R05NQQ?oc=5",
+     "name": "Arab News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-30T04:18:35+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-11-30"
+   },
+   "pdf_checked": "2026-11-30"
+  },
   {
    "id": "44c1dec0789b",
    "date": "2026-11-27",
@@ -33,6 +62,35 @@
     "checked": "2026-11-28"
    },
    "pdf_checked": "2026-11-28"
+  },
+  {
+   "id": "6d54cd22a7d7",
+   "date": "2026-11-26",
+   "category": "Regulation & Guidance",
+   "publisher": "Bank of England",
+   "countries": [
+    "Global"
+   ],
+   "title": "Bank of England sees growing financial risks as AI borrowing surges",
+   "summary": "The Bank of England identifies emerging financial stability risks from AI-driven borrowing activity and increased credit exposure as AI expands lending decisions.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMlNESVMtMnZuRm9TZ0FHOGE2NkE2anNKbkwwVlpqbThWRW5WdGpYMnJyMVZrX1dheTRXTGtRT2xqckxNdEo1Y1V3aUthRU5QTUJGY21qaDBnamg1cVRlSG5ZQ1IzZTVnUzJ1djJfS25sOC03WlgwOVY1LXJ0ZHZhRFFwWk5ubV9KWWIxal93a25QaDBmTGMxUmg3OFUta2NWNmFBRGNJVUlNakE3ak82Sm9tRzI?oc=5",
+   "source_name": "Reuters",
+   "source_title": "Bank of England sees growing financial risks as AI borrowing surges",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMlNESVMtMnZuRm9TZ0FHOGE2NkE2anNKbkwwVlpqbThWRW5WdGpYMnJyMVZrX1dheTRXTGtRT2xqckxNdEo1Y1V3aUthRU5QTUJGY21qaDBnamg1cVRlSG5ZQ1IzZTVnUzJ1djJfS25sOC03WlgwOVY1LXJ0ZHZhRFFwWk5ubV9KWWIxal93a25QaDBmTGMxUmg3OFUta2NWNmFBRGNJVUlNakE3ak82Sm9tRzI?oc=5",
+     "name": "Reuters"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-30T04:18:35+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-11-30"
+   },
+   "pdf_checked": "2026-11-30"
   },
   {
    "id": "fd6d9d892283",
@@ -142,6 +200,35 @@
     "checked": "2026-11-27"
    },
    "pdf_checked": "2026-11-27"
+  },
+  {
+   "id": "23fad9e91a2d",
+   "date": "2026-11-25",
+   "category": "Expert Views",
+   "publisher": "McKinsey & Company",
+   "countries": [
+    "Global"
+   ],
+   "title": "Customers beat banks to AI",
+   "summary": "McKinsey analysis finds customers are adopting AI faster than banks deploy it internally, raising competitive implications for financial institutions struggling to keep pace.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0JrckFzOTh5RE9uSmJJcEh4bEZ3bHRBR2VkeTB4UDd0Zk9FMVAzY3RUejl5eVQ4c09RaEd6a0NwcjlvT0JGYnVISmdOZmxuVFVlUFo5YUhzOW0wNjlCZjNGUnBNdUl5eU00b3JURE0xWDVHYzZPNW1HcDg4cG5sbmpn?oc=5",
+   "source_name": "McKinsey & Company",
+   "source_title": "Customers beat banks to AI",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU0JrckFzOTh5RE9uSmJJcEh4bEZ3bHRBR2VkeTB4UDd0Zk9FMVAzY3RUejl5eVQ4c09RaEd6a0NwcjlvT0JGYnVISmdOZmxuVFVlUFo5YUhzOW0wNjlCZjNGUnBNdUl5eU00b3JURE0xWDVHYzZPNW1HcDg4cG5sbmpn?oc=5",
+     "name": "McKinsey & Company"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-30T04:18:35+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-11-30"
+   },
+   "pdf_checked": "2026-11-30"
   },
   {
    "id": "946cd0a20e7b",
