@@ -1,5 +1,5 @@
 {
- "last_update": "2026-11-30T04:15:06+00:00",
+ "last_update": "2026-12-01T11:49:36+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -2366,7 +2366,42 @@
   "493f1db15db43e": "2026-11-29",
   "1aaf1177b481c3": "2026-11-29",
   "f611a5bf30f3a9": "2026-11-29",
-  "12558b02dab4fb": "2026-11-29"
+  "12558b02dab4fb": "2026-11-29",
+  "9646c28f469758": "2026-11-25",
+  "8d34fb0ff491ee": "2026-11-25",
+  "a5e6d6f0904955": "2026-11-26",
+  "28c29171d1deba": "2026-11-26",
+  "bb81f26b4f4254": "2026-11-26",
+  "0d34a8ad39d26e": "2026-11-27",
+  "2ee7f242ddbea1": "2026-11-29",
+  "1e8cbbd8534277": "2026-11-30",
+  "2b1f814fb7160d": "2026-11-30",
+  "48ae122d90a28d": "2026-11-30",
+  "966ae1153015bc": "2026-11-30",
+  "6e910eb273a9d9": "2026-11-30",
+  "5672ba53372b98": "2026-11-30",
+  "0959be28793ab6": "2026-11-30",
+  "09160571ad58fd": "2026-11-30",
+  "5860bb77b15368": "2026-11-30",
+  "ef9f1d9a0bf9f5": "2026-11-30",
+  "7bb7bbc9546da3": "2026-11-30",
+  "0d1bf221068861": "2026-11-30",
+  "6ae94bdbf2327e": "2026-11-30",
+  "5b1550facba1e4": "2026-11-30",
+  "e2a5b4f878597d": "2026-11-30",
+  "11b8bcb749aa06": "2026-11-30",
+  "932abb78415572": "2026-11-30",
+  "b40a6471a5f289": "2026-11-30",
+  "30be385c52a099": "2026-11-30",
+  "d154c1b05e54de": "2026-11-30",
+  "dfc107027e193f": "2026-11-30",
+  "5553aadba17500": "2026-11-30",
+  "53142c531841e3": "2026-12-01",
+  "ac52ac255e6ee3": "2026-12-01",
+  "b9fde656f22ff5": "2026-12-01",
+  "d854dfeefd0239": "2026-12-01",
+  "ce8b3d47d3e7ab": "2026-12-01",
+  "21144852e2e6b0": "2026-12-01"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -2809,27 +2844,27 @@
  "retry": [],
  "newsrooms": {
   "rakbank": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "adcb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "mashreq": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "sib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "ei": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -2846,12 +2881,12 @@
    ]
   },
   "enbd": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "investbank": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -2860,7 +2895,7 @@
    "url": "https://www.dib.ae/about-us/media-centre",
    "status": "ok",
    "links": 19,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "311c59ccb934",
     "0f225cf346d6",
@@ -2884,7 +2919,7 @@
    ]
   },
   "cbd": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found",
    "links": 4,
@@ -2897,42 +2932,42 @@
    ]
   },
   "nbf": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "edb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "cbuae": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "wio": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "adib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "alrajhi": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "snb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "ajman": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -2941,7 +2976,7 @@
    "url": "https://www.zand.ae/en/news",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "beb166c6b910",
     "837760b162de",
@@ -2975,42 +3010,42 @@
    ]
   },
   "aljazira": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "sab": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "anb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "gibsa": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "bsf": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "d360": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "fab": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "visionbank": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3019,7 +3054,7 @@
    "status": "unreachable (HTTPError)"
   },
   "saib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3028,7 +3063,7 @@
    "url": "https://www.alinma.com/About-the-Bank/The-Bank/News",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "7c529d6c946b",
     "ca10ea15a45c",
@@ -3067,7 +3102,7 @@
    "url": "https://www.alrayan.com/en/press-release",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "1722b361feb0",
     "8eea57958b29",
@@ -3075,17 +3110,17 @@
    ]
   },
   "dohabank": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "sama": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "cbq": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3094,8 +3129,9 @@
    "url": "https://www.dukhanbank.com/media-center/press-release",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
+    "d543362eee07",
     "a0fb678fb9d8",
     "3419bd274668",
     "fe0fc0810447",
@@ -3123,17 +3159,16 @@
     "7b4ca4eb7014",
     "05c09bed2321",
     "0eef050012ec",
-    "84533a61ef3a",
-    "653b0d3a19f1"
+    "84533a61ef3a"
    ]
   },
   "albilad": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "qdb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3142,7 +3177,7 @@
    "url": "https://www.uab.ae/en/media-center/awards",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "4465122501be",
     "6dba8d618990",
@@ -3162,7 +3197,7 @@
    ]
   },
   "qcb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3171,7 +3206,7 @@
    "url": "https://www.qiib.com.qa/Press/List/Announcements",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "452f6107a821",
     "98394071c36b",
@@ -3185,7 +3220,7 @@
    "url": "https://www.riyadbank.com/personal-banking/media-center?p_p_id=com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_mvcPath=%2Fdisplay_article.jsp&_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_articleId=6385919&_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_shareURL=https%3A%2F%2Fwww.riyadbank.com%2Fpersonal-banking%2Fmedia-center%3Fp_p_id%3Dcom_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_mvcPath%3D%252Fdisplay_article.jsp%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_articleId%3D6385919%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_backtoArticleURL%3Dhttps%253A%252F%252Fwww.riyadbank.com%252Fpersonal-banking%252Fmedia-center%253Fp_p_id%253Dcom_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo%2526p_p_lifecycle%253D0%2526p_p_state%253Dnormal%2526p_p_mode%253Dview%2526_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_mvcPath%253D%25252Fview.jsp%2526_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_cur%253D2%2526_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_delta%253D10&_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_backtoArticleURL=https%3A%2F%2Fwww.riyadbank.com%2Fpersonal-banking%2Fmedia-center%3Fp_p_id%3Dcom_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_mvcPath%3D%252Fview.jsp%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_cur%3D2%26_com_web_content_filter_WebContentFilterPortlet_INSTANCE_nmgo_delta%3D10",
    "status": "ok",
    "links": 11,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "fb8b8de43bf3",
     "08694c1b0166",
@@ -3201,7 +3236,7 @@
    ]
   },
   "qib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3210,7 +3245,7 @@
    "url": "https://www.leshabank.com/media-center/news/",
    "status": "ok",
    "links": 7,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "fcf3864127a1",
     "476f26ee9150",
@@ -3222,7 +3257,7 @@
    ]
   },
   "boubyan": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3231,7 +3266,7 @@
    "url": "https://www.ahlibank.com.qa/en/media-center/news-press-releases/al-rayyan-sc-and-ahlibank-sign-sponsorship-agreement",
    "status": "ok",
    "links": 4,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "fab7c5937f60",
     "e9793b0023c9",
@@ -3244,8 +3279,9 @@
    "url": "https://www.kfh.com/home/Personal/news.html",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
+    "566d82d84147",
     "bac754f6c66a",
     "e39cdc53f343",
     "e3b48aa76d8a",
@@ -3259,12 +3295,11 @@
     "dfeed89931c0",
     "d22c18f33775",
     "1b5ccb751e65",
-    "09556ebeb2eb",
-    "f8250d57e65b"
+    "09556ebeb2eb"
    ]
   },
   "warba": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found",
    "links": 12,
@@ -3285,12 +3320,12 @@
    ]
   },
   "kib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "cbkw": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3298,9 +3333,10 @@
    "checked": "2026-10-05",
    "url": "https://www.cbk.com/Media-Library/Press-Releases",
    "status": "ok",
-   "links": 107,
-   "scanned": "2026-11-30",
+   "links": 108,
+   "scanned": "2026-12-01",
    "known": [
+    "a8804e34fd8a",
     "e98066c64d86",
     "9339442172d5",
     "97f6a0d013e1",
@@ -3415,56 +3451,56 @@
    "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/",
    "status": "ok",
    "links": 9,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
+    "2141496f7e2f",
+    "3f4e2a60f7a1",
     "aa5c44914d0f",
     "170f645dea8c",
     "210fca8d218d",
     "6f4ec27c3c0a",
     "e3571f3c8b93",
     "f4bb873ec593",
-    "4dece8a2e22f",
-    "b3ceec5a0037",
-    "e5c57eb8bf49"
+    "4dece8a2e22f"
    ]
   },
   "sohar": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "bankdhofar": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "ibk": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "bankmuscat": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "burgan": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "nizwa": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "cbo": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "abk": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3473,7 +3509,7 @@
    "url": "https://www.nbk.com/news-and-insights/Media-Relations.html",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "52da315c2d2f",
     "610cdb1a375d",
@@ -3483,27 +3519,27 @@
    ]
   },
   "oab": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "gib": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "stcbank": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "bankabc": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "khcb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3512,7 +3548,7 @@
    "url": "https://gfh.com/",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "62bc1a26ac92",
     "30505311abe1",
@@ -3522,7 +3558,7 @@
    ]
   },
   "aub": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3531,7 +3567,7 @@
    "url": "https://www.nbo.om/en/Pages/News/Home.aspx",
    "status": "ok",
    "links": 57,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "1ce4089663e9",
     "d644291877af",
@@ -3597,7 +3633,7 @@
    "url": "https://www.alsalambank.com/press-releases/",
    "status": "ok",
    "links": 8,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "4fa841176a90",
     "40b0463de4ea",
@@ -3610,12 +3646,12 @@
    ]
   },
   "cbb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
   "bbk": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -3624,7 +3660,7 @@
    "url": "https://nbbonline.com/about/news/",
    "status": "ok",
    "links": 16,
-   "scanned": "2026-11-30",
+   "scanned": "2026-12-01",
    "known": [
     "245733299cbb",
     "9e9ed4ac8849",
@@ -3645,7 +3681,7 @@
    ]
   },
   "bisb": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "url": null,
    "status": "not found"
   },
@@ -5546,7 +5582,36 @@
   "e62d80ffeb4f24": "2026-11-30",
   "467a6364091be7": "2026-11-30",
   "662ea9b15cdc03": "2026-11-30",
-  "38d37bb8a94678": "2026-11-30"
+  "38d37bb8a94678": "2026-11-30",
+  "3b94ebb1f21aa2": "2026-10-08",
+  "7f28db466392fe": "2026-11-28",
+  "e1def57f362cf6": "2026-11-29",
+  "9a206bf11d7630": "2026-11-30",
+  "8eaa3449d0ec91": "2026-11-30",
+  "6aa1c80b7fc1aa": "2026-11-30",
+  "ea38556663f688": "2026-11-30",
+  "ef9f1d9a0bf9f5": "2026-11-30",
+  "bee4275e0e4c81": "2026-11-30",
+  "16cf32937b9f16": "2026-11-30",
+  "613dff16243385": "2026-11-30",
+  "96580fc141e127": "2026-11-30",
+  "ec64c6a4e50b22": "2026-11-30",
+  "384ebff26150ec": "2026-11-30",
+  "04bb33ea1b4269": "2026-11-30",
+  "06532c9a5d1575": "2026-11-30",
+  "2504e7cbdade97": "2026-11-30",
+  "cd0723b8bcd3de": "2026-11-30",
+  "dbe86e63627cf0": "2026-12-01",
+  "df3b77a1f7f21e": "2026-12-01",
+  "7cfbe7948d07db": "2026-12-01",
+  "ee9e55d57b5686": "2026-12-01",
+  "1264a84c0d42cc": "2026-12-01",
+  "276fac14231a0f": "2026-12-01",
+  "612e150b588760": "2026-12-01",
+  "1d45e7296ed17f": "2026-12-01",
+  "a43b450ca23312": "2026-12-01",
+  "653dd6218038fe": "2026-12-01",
+  "c1d2e1eed5f42c": "2026-12-01"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -5571,34 +5636,6 @@
     {
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMjV6WklaQ2VxUjA3cDRfTHRqNlNhY3Q1SEJzWkpZM0Q0TENSdTJCbmlyMVZMS3ZBdFNPdkg0U0MweGRyZDhqWlNrTU5RX21Wb3RYMERWZW5CLUJJMjRXdTN4ZFlMX3U4VmJwOHpFdEZISHFsanB1ajEwaVBqelhlLWo4VWRkYWxqaUpnNExwU1ZXRE1ZbVRZQWF2alRud1RNQ2dOcWtJdWNSVTIzS0NHTktGMlNJVF90MVBfeEZ0VUU5NldYQUxhTFdiSWdIMlk?oc=5",
      "name": "Scripps News"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-10T04:48:56+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-10"
-   }
-  },
-  {
-   "id": "4627db456af5",
-   "date": "2026-11-09",
-   "category": "Expert Views",
-   "publisher": "NTT Data",
-   "countries": [
-    "Global"
-   ],
-   "title": "Agentic AI in banking: A generational shift",
-   "summary": "NTT Data analyzes how agentic AI represents transformational change in banking technology and operations. The analysis examines implications of autonomous AI agents for financial services.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHk2dE9pT3l4R3ZPNjlTX1UzU0FLLUE1SHB4ZUlkLXBXVV84WlVBVGhHeHRnYlBHWjJKSEpfaTdmRVFWR09YR1JibFhfaTdHVUJWUmJhb1o3amZqemF6b0ZTOElERUVJdUZQMzhacmx6MDA4WU5Kbjhodlo4Y3Fud080cDRnOW8wd2JVdGhaNVhXcnRPaVV0eTJxS2g0cDBrMG9WcTZB?oc=5",
-   "source_name": "NTT Data",
-   "source_title": "Agentic AI in banking: A generational shift",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHk2dE9pT3l4R3ZPNjlTX1UzU0FLLUE1SHB4ZUlkLXBXVV84WlVBVGhHeHRnYlBHWjJKSEpfaTdmRVFWR09YR1JibFhfaTdHVUJWUmJhb1o3amZqemF6b0ZTOElERUVJdUZQMzhacmx6MDA4WU5Kbjhodlo4Y3Fud080cDRnOW8wd2JVdGhaNVhXcnRPaVV0eTJxS2g0cDBrMG9WcTZB?oc=5",
-     "name": "NTT Data"
     }
    ],
    "language": "en",
@@ -8115,34 +8152,6 @@
    }
   },
   {
-   "id": "27388e1a3612",
-   "date": "2026-11-23",
-   "category": "Regulation & Guidance",
-   "publisher": "Mayer Brown",
-   "countries": [
-    "Global"
-   ],
-   "title": "OCC's supervisory framework for artificial intelligence in banking contracts",
-   "summary": "The U.S. Office of the Comptroller of the Currency has issued guidance on how banks should structure and manage AI-related contracts under supervisory oversight. Banks should understand compliance requirements for artificial intelligence systems and their contractual obligations.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZE1hd0V2TjFqVGMzTWFQZnNmTlRtTjg1UF9nNTNjbVdUOHI4UVVwLVRVNWJETEJ4ZGttdEd1Zmd5a0pEcE95RE8ydDY5OGhRZ1Q1Zk5MQzFNb3VQenhaa1FvRUNneU4zWmJKbmZObDk5eFZadkdSOXExZVBHczBuc0FBN0JoMnpacXlmcnQ0aXE2T3d2Yl81N2YxM01oVXRqRWFzcFZxdVlPc09iaVpYdmVRN25BeEZQRlV6TVZTQVRkTTFBRVc0RnYtVDZxY09nbVZoMk5wYmVXV1RqdWtFeWYyejNHRndUYmNzRk5PdGhkcFE?oc=5",
-   "source_name": "Mayer Brown",
-   "source_title": "The OCC’s Supervisory Framework for “Super Intelligence”: What Banks Should Know About Their AI Contracts",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZE1hd0V2TjFqVGMzTWFQZnNmTlRtTjg1UF9nNTNjbVdUOHI4UVVwLVRVNWJETEJ4ZGttdEd1Zmd5a0pEcE95RE8ydDY5OGhRZ1Q1Zk5MQzFNb3VQenhaa1FvRUNneU4zWmJKbmZObDk5eFZadkdSOXExZVBHczBuc0FBN0JoMnpacXlmcnQ0aXE2T3d2Yl81N2YxM01oVXRqRWFzcFZxdVlPc09iaVpYdmVRN25BeEZQRlV6TVZTQVRkTTFBRVc0RnYtVDZxY09nbVZoMk5wYmVXV1RqdWtFeWYyejNHRndUYmNzRk5PdGhkcFE?oc=5",
-     "name": "Mayer Brown"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-27T05:07:11+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-27"
-   }
-  },
-  {
    "id": "924da8ad0c6a",
    "date": "2026-11-26",
    "category": "Regulation & Guidance",
@@ -8544,6 +8553,146 @@
     "level": "pending",
     "evidence": "headline",
     "checked": "2026-11-30"
+   }
+  },
+  {
+   "id": "a7be71e04dab",
+   "date": "2026-11-30",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank establishes AI governance framework",
+   "summary": "A central bank finalizes formal governance guidelines for artificial intelligence in its banking system. The framework sets standards and principles for responsible AI deployment in financial institutions.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YcFRFenc2RmZ0UTgzWlNzQ0ljVHhpbmxONUJLaFJPU1ZSS3d6bS1Cb2xjclVWR2lmVEZfR1lsb1pYMDVhVXBJU2x4U1dWeE0wTDZmWjVoWQ?oc=5",
+   "source_name": "Trend News Agency",
+   "source_title": "Central Bank of Azerbaijan finalizes AI governance framework",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YcFRFenc2RmZ0UTgzWlNzQ0ljVHhpbmxONUJLaFJPU1ZSS3d6bS1Cb2xjclVWR2lmVEZfR1lsb1pYMDVhVXBJU2x4U1dWeE0wTDZmWjVoWQ?oc=5",
+     "name": "Trend News Agency"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   }
+  },
+  {
+   "id": "37d04e786099",
+   "date": "2026-11-30",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank issues warning on AI-enabled cyber risks to bank security",
+   "summary": "A major central bank publicly alerts the banking sector to heightened cybersecurity threats posed by artificial intelligence. The warning highlights vulnerabilities in banking infrastructure that AI-driven attacks could exploit.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSjZJWElPaGdZUndQajJJYTZLc0NsSzV2UWluZi1Cbld3NWU5bXRmZnFTMm9PSlRQX29lYkRzbzJQV1dNRkNkczM2S1d4eDNDd1hQT3FZc2Q4REpyVHJDdU5aUTM1RFJ0bklPYVRTRmVicDRqN2lKa2wya1Z2Y2RPWWx2SFJmWmd4WE9tOEdwenRYczNwMzEwQmJXLWhkLTdKaDhPaGdyZ3ZpS2ZtWVRr0gG8AUFVX3lxTE1CYTdIMlhOUVhUZUJUZ2Jpb0U0c1dHMHpPZnJPMmYtNHF3dlRDZGxpa05jS2N3aVpaVU43OUEyNU10WUhYSXIzQW94YmNJQ21CZHJFM3pvUGE2b0xvNWphX0VsTFNndlVrRHZiWF92WHZPY2pEN1lVVWVzN3dfWDJweHFfUzhnRWEzVWJ2YnlyYUVkb3NrN2FqdkxfZ0MtTDFIdHhYYlNIbjlpQ1JiS2NQN3B1dkgtb3VIYVVI?oc=5",
+   "source_name": "Analytics Insight",
+   "source_title": "Australia's Central Bank Warns AI is Raising the Stakes for Bank Security",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSjZJWElPaGdZUndQajJJYTZLc0NsSzV2UWluZi1Cbld3NWU5bXRmZnFTMm9PSlRQX29lYkRzbzJQV1dNRkNkczM2S1d4eDNDd1hQT3FZc2Q4REpyVHJDdU5aUTM1RFJ0bklPYVRTRmVicDRqN2lKa2wya1Z2Y2RPWWx2SFJmWmd4WE9tOEdwenRYczNwMzEwQmJXLWhkLTdKaDhPaGdyZ3ZpS2ZtWVRr0gG8AUFVX3lxTE1CYTdIMlhOUVhUZUJUZ2Jpb0U0c1dHMHpPZnJPMmYtNHF3dlRDZGxpa05jS2N3aVpaVU43OUEyNU10WUhYSXIzQW94YmNJQ21CZHJFM3pvUGE2b0xvNWphX0VsTFNndlVrRHZiWF92WHZPY2pEN1lVVWVzN3dfWDJweHFfUzhnRWEzVWJ2YnlyYUVkb3NrN2FqdkxfZ0MtTDFIdHhYYlNIbjlpQ1JiS2NQN3B1dkgtb3VIYVVI?oc=5",
+     "name": "Analytics Insight"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   }
+  },
+  {
+   "id": "bb60a693182d",
+   "date": "2026-12-01",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Cloud provider and technology firm deploy agentic AI in banking",
+   "summary": "A major cloud services provider and systems integrator implement agentic artificial intelligence solutions for banking clients. The deployment demonstrates practical integration of autonomous AI agents into banking operations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2RsTDhfTVpfTzk0cFZlVkxwdGRBcGpobF9vMDlXZWFoVXlwa1lkdEtSY3RYVXB5NGVSanZsX0lld0JMb2dfZXhMTm12OUpFQ09KRnBaQ0NrZl96RnREQWx0cUFLZjFKTXV5U1NwV21JNnEzSjE2U0QzUWx3cWV3d2xoaDZ0VTFDbjBmRzlNRQ?oc=5",
+   "source_name": "FinTech Magazine",
+   "source_title": "How AWS and Endava are Bringing Agentic AI to Banking",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV2RsTDhfTVpfTzk0cFZlVkxwdGRBcGpobF9vMDlXZWFoVXlwa1lkdEtSY3RYVXB5NGVSanZsX0lld0JMb2dfZXhMTm12OUpFQ09KRnBaQ0NrZl96RnREQWx0cUFLZjFKTXV5U1NwV21JNnEzSjE2U0QzUWx3cWV3d2xoaDZ0VTFDbjBmRzlNRQ?oc=5",
+     "name": "FinTech Magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   }
+  },
+  {
+   "id": "65d6257ca58f",
+   "date": "2026-12-01",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Banking regulator warns of emerging cyber and AI risks",
+   "summary": "A European banking authority issues formal guidance on cybersecurity and artificial intelligence threats to the financial sector. The warning addresses interconnected risks from AI-enabled attacks on banks.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2RNTFFQSnlnaUpWd2ItR3I4MmkwaEFqVFZmOTJJVzhVUkl2a1A1NjUwcmRGS21FMlpzVUdHVnBWcHpVLXUxdWFSam16YXk1X0VZWFBPYk9sMlI4eklaeHpwZHpyN194NjU3LVRET1A5U1gxdlJhYkZUOEV1Q1gxajh0bWFBQ3dsRDBsSEIwQWEyRVlpVE10SVVpWTN4U2dBS1RiN2tzN0tFUQ?oc=5",
+   "source_name": "UA.NEWS",
+   "source_title": "European Banking Authority warns of cyber risks and AI — Cyprus Mail",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2RNTFFQSnlnaUpWd2ItR3I4MmkwaEFqVFZmOTJJVzhVUkl2a1A1NjUwcmRGS21FMlpzVUdHVnBWcHpVLXUxdWFSam16YXk1X0VZWFBPYk9sMlI4eklaeHpwZHpyN194NjU3LVRET1A5U1gxdlJhYkZUOEV1Q1gxajh0bWFBQ3dsRDBsSEIwQWEyRVlpVE10SVVpWTN4U2dBS1RiN2tzN0tFUQ?oc=5",
+     "name": "UA.NEWS"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   }
+  },
+  {
+   "id": "8d291886d409",
+   "date": "2026-12-01",
+   "category": "Studies & Surveys",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Report on African bank adoption of AI despite legacy technology challenges",
+   "summary": "A study documents how African financial institutions are increasingly adopting artificial intelligence despite constraints from outdated systems. The research reveals trends in AI implementation across the region despite infrastructure limitations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzI2d25SMnJFTXI0X3FhaEFaQkwzRDQ3UW43SlMtY3JlcldLUm4wV2FjS1JSaEhyanZMY1VBeF9McHJZNHhfOExSMmo0TTRkcF9mRG9NVEFkTHpYYVUzUjVUVkN1eC1TSkJtWEZFWFVmcC13d0VvdU9aVkxCVVphQ2dKS2tDdmRZeWVTZEI0c1YtOFp4N0NXYQ?oc=5",
+   "source_name": "Independent Newspaper Nigeria",
+   "source_title": "African Banks Embrace AI Despite Legacy Technology Constraints — Report",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzI2d25SMnJFTXI0X3FhaEFaQkwzRDQ3UW43SlMtY3JlcldLUm4wV2FjS1JSaEhyanZMY1VBeF9McHJZNHhfOExSMmo0TTRkcF9mRG9NVEFkTHpYYVUzUjVUVkN1eC1TSkJtWEZFWFVmcC13d0VvdU9aVkxCVVphQ2dKS2tDdmRZeWVTZEI0c1YtOFp4N0NXYQ?oc=5",
+     "name": "Independent Newspaper Nigeria"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-01"
    }
   }
  ],
@@ -16078,6 +16227,288 @@
    "same": false
   },
   "v2|23fad9e91a2d|946cd0a20e7b": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|a783aa385209|b4f357718245": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|3b026ae99687|a783aa385209": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|a783aa385209|d4e9801afd1c": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|0b1e51b4f2f8|a783aa385209": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|987a05407023|b4f357718245": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|7543e0a2e6d7|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|67c1ad382060|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|0b1e51b4f2f8|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|987a05407023|a783aa385209": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|67a1f1b57566": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|c6f24ecae1de": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|e36571929b1f": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|1dca78b550ae|4627db456af5": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|60bf8016a1ba": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|54bf5f241b9c": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|b4f357718245": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|67c1ad382060": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|0b1e51b4f2f8|4627db456af5": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|a783aa385209": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|8945e3cb6c05": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|b1772c874ea6": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|ce7af5539a62": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|7ea951ddfdaf": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|cc06afb16e0b": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|a6a79eb436f0": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|987a05407023|ba034262a2bf": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|ba034262a2bf": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|94813892354a|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|94813892354a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|a783aa385209|ea02cc26561e": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|987a05407023|b2cccf3f0af9": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|b2cccf3f0af9": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|987a05407023|b9e17aa5a856": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|b9e17aa5a856": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|5d7825edf5d4": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|5f64d6301953": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4e26203d6c02|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|4e26203d6c02": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|661937db6b00|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4627db456af5|661937db6b00": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|b815b25b8177|ea02cc26561e": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|27388e1a3612|d8ba8cf9ea41": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|27388e1a3612|d4e9801afd1c": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|27388e1a3612|67c1ad382060": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|0b1e51b4f2f8|27388e1a3612": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|453bfe375fb6|987a05407023": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|453bfe375fb6|4627db456af5": {
    "merge": false,
    "anchor": "",
    "confidence": "high",

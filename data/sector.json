@@ -1,6 +1,93 @@
 {
- "updated_at": "2026-11-30T04:18:52+00:00",
+ "updated_at": "2026-12-01T11:53:32+00:00",
  "items": [
+  {
+   "id": "987a05407023",
+   "date": "2026-12-01",
+   "category": "Expert Views",
+   "publisher": "Deloitte",
+   "countries": [
+    "Global"
+   ],
+   "title": "Agentic AI Blueprint for Retail Banking",
+   "summary": "Deloitte has created a strategic blueprint for implementing agentic AI in retail banking. The guide addresses strategy, deployment models, and organizational changes banks need for autonomous AI agents.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU01tUF9WQWtFcnhNRnNOSXVEZE9vQVdyejMxWlREbE5OSFpVS1Q1NWhPSlUwWDRlUXhXLTY2bmQxOXpWcXdYbGNTTHJPRmV0VGNFSHhmZUNYVEk4VnNjWXdLdUpzLW1SdldHa2RGT2N1RmVhQTF2eHQ4TkpBSlU3TGp2LUFfY2NZSGN4LU9rNHo1dFRVV0xhU1BSTm9EZEJNUlE4Wnh5b1ZxVjFta1Z5TQ?oc=5",
+   "source_name": "Deloitte",
+   "source_title": "Agentic AI Blueprint for Retail Banking",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU01tUF9WQWtFcnhNRnNOSXVEZE9vQVdyejMxWlREbE5OSFpVS1Q1NWhPSlUwWDRlUXhXLTY2bmQxOXpWcXdYbGNTTHJPRmV0VGNFSHhmZUNYVEk4VnNjWXdLdUpzLW1SdldHa2RGT2N1RmVhQTF2eHQ4TkpBSlU3TGp2LUFfY2NZSGN4LU9rNHo1dFRVV0xhU1BSTm9EZEJNUlE4Wnh5b1ZxVjFta1Z5TQ?oc=5",
+     "name": "Deloitte"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   },
+   "pdf_checked": "2026-12-01"
+  },
+  {
+   "id": "a783aa385209",
+   "date": "2026-11-30",
+   "category": "Expert Views",
+   "publisher": "Finextra Research",
+   "countries": [
+    "Global"
+   ],
+   "title": "Building the agentic future: A blueprint for European banking institutions",
+   "summary": "Finextra Research provides strategic guidance for European banks adopting agentic AI technologies. The analysis addresses implementation approaches and institutional considerations for deploying autonomous AI agents.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeC1mVWtEZ19xcW1TaEU1cHZBOVNTSGJBZjcxZDYyVE9GZUs3ZDdReWptUU50NUhNandnRVdGZGk1Zjl5cVh2bkR6UjVtcnVER05vVldqdVM0Q01FeWxXQXZPVVp0UmpGaGpZbDJ4Sk54OWlSVDhUVWtMQUV1MXBBTkRyck5nWERtc2JuelBhdlNzS1hIeFl4RGxTNVZjeHRZUWRRZ2V4eEl6MjYtdG0tWkxyRDNKd0UyM3czVF9WSloxbFRUbWdnX21vaDQ2bDdwUThNT0E4d3BlOVk?oc=5",
+   "source_name": "Finextra Research",
+   "source_title": "Building the agentic future: A blueprint for European banking institutions",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeC1mVWtEZ19xcW1TaEU1cHZBOVNTSGJBZjcxZDYyVE9GZUs3ZDdReWptUU50NUhNandnRVdGZGk1Zjl5cVh2bkR6UjVtcnVER05vVldqdVM0Q01FeWxXQXZPVVp0UmpGaGpZbDJ4Sk54OWlSVDhUVWtMQUV1MXBBTkRyck5nWERtc2JuelBhdlNzS1hIeFl4RGxTNVZjeHRZUWRRZ2V4eEl6MjYtdG0tWkxyRDNKd0UyM3czVF9WSloxbFRUbWdnX21vaDQ2bDdwUThNT0E4d3BlOVk?oc=5",
+     "name": "Finextra Research"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   },
+   "pdf_checked": "2026-12-01"
+  },
+  {
+   "id": "ea02cc26561e",
+   "date": "2026-11-30",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "KakaoBank and Mistral AI collaborate to build banking language models",
+   "summary": "A bank and AI company jointly develop specialized large language models designed for banking applications. The partnership demonstrates a concrete deployment approach to creating domain-specific AI for financial services.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHhYTlNPWVVmc1lwQ2ItRkFaNkg0bWdmSjc5eUxkU01ZcVJlMWRtUVU2eTdwRGZZM29HY3k1bzZLbnpUNjdXeGdQSV9iSURXQm1HTTcwZEFwT2lBY19iNjYxTTZpbENONlY5ejhXb3M3aUNHVU1GMG5CXzBsT2kzRkpJOHM4Rl93TUNPNkUyX0ZHVkpNeUN5V041cEV1Zw?oc=5",
+   "source_name": "The Paypers",
+   "source_title": "KakaoBank, Mistral AI to co-build banking LLMs",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHhYTlNPWVVmc1lwQ2ItRkFaNkg0bWdmSjc5eUxkU01ZcVJlMWRtUVU2eTdwRGZZM29HY3k1bzZLbnpUNjdXeGdQSV9iSURXQm1HTTcwZEFwT2lBY19iNjYxTTZpbENONlY5ejhXb3M3aUNHVU1GMG5CXzBsT2kzRkpJOHM4Rl93TUNPNkUyX0ZHVkpNeUN5V041cEV1Zw?oc=5",
+     "name": "The Paypers"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-01T11:53:05+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-01"
+   },
+   "pdf_checked": "2026-12-01"
+  },
   {
    "id": "71d53fce7fa0",
    "date": "2026-11-29",
@@ -609,6 +696,39 @@
     "checked": "2026-11-24"
    },
    "pdf_checked": "2026-11-24"
+  },
+  {
+   "id": "27388e1a3612",
+   "date": "2026-11-23",
+   "category": "Regulation & Guidance",
+   "publisher": "Mayer Brown",
+   "countries": [
+    "Global"
+   ],
+   "title": "OCC's supervisory framework for artificial intelligence in banking contracts",
+   "summary": "The U.S. Office of the Comptroller of the Currency has issued guidance on how banks should structure and manage AI-related contracts under supervisory oversight. Banks should understand compliance requirements for artificial intelligence systems and their contractual obligations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZE1hd0V2TjFqVGMzTWFQZnNmTlRtTjg1UF9nNTNjbVdUOHI4UVVwLVRVNWJETEJ4ZGttdEd1Zmd5a0pEcE95RE8ydDY5OGhRZ1Q1Zk5MQzFNb3VQenhaa1FvRUNneU4zWmJKbmZObDk5eFZadkdSOXExZVBHczBuc0FBN0JoMnpacXlmcnQ0aXE2T3d2Yl81N2YxM01oVXRqRWFzcFZxdVlPc09iaVpYdmVRN25BeEZQRlV6TVZTQVRkTTFBRVc0RnYtVDZxY09nbVZoMk5wYmVXV1RqdWtFeWYyejNHRndUYmNzRk5PdGhkcFE?oc=5",
+   "source_name": "Mayer Brown",
+   "source_title": "The OCC’s Supervisory Framework for “Super Intelligence”: What Banks Should Know About Their AI Contracts",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZE1hd0V2TjFqVGMzTWFQZnNmTlRtTjg1UF9nNTNjbVdUOHI4UVVwLVRVNWJETEJ4ZGttdEd1Zmd5a0pEcE95RE8ydDY5OGhRZ1Q1Zk5MQzFNb3VQenhaa1FvRUNneU4zWmJKbmZObDk5eFZadkdSOXExZVBHczBuc0FBN0JoMnpacXlmcnQ0aXE2T3d2Yl81N2YxM01oVXRqRWFzcFZxdVlPc09iaVpYdmVRN25BeEZQRlV6TVZTQVRkTTFBRVc0RnYtVDZxY09nbVZoMk5wYmVXV1RqdWtFeWYyejNHRndUYmNzRk5PdGhkcFE?oc=5",
+     "name": "Mayer Brown"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS1hUOGNvVTJfR21tbGg4RnRONEFiV1FhbXpXRWl2X25XaUp1aDhjT2VhUWRDRUdQQTBHYm41aHZkQVREZGJSMGh1TjFDLTdXVFVEX3UzTGpQN1dRMk5oUmlqbVY2T2Zhd2ltUDN2UTE3T0VEVnJSRUIwbmtvUE5WMjRRRmNMaVFiUEdPWkJrdXp1bnkwT0hRdk1yTXhyTmdPQmZqcm9hRFZoMG5KdUJrclN0WEN4YmJJSy15bFVFSWZRdWp2NnRmRXNCOE9BbUpGSlJpWEtKdGkySWgzYVdCTlF5OWhYazdVRXl5dm9IOFBzZUJNa0JNVkpLRTRTbGF6Slgw?oc=5",
+     "name": "Legal 500"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-27T05:07:11+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-11-27"
+   },
+   "pdf_checked": "2026-12-01"
   },
   {
    "id": "d8ba8cf9ea41",
@@ -1655,6 +1775,39 @@
     "checked": "2026-11-11"
    },
    "pdf_checked": "2026-11-13"
+  },
+  {
+   "id": "4627db456af5",
+   "date": "2026-11-09",
+   "category": "Expert Views",
+   "publisher": "NTT Data",
+   "countries": [
+    "Global"
+   ],
+   "title": "Agentic AI in banking: A generational shift",
+   "summary": "NTT Data analyzes how agentic AI represents transformational change in banking technology and operations. The analysis examines implications of autonomous AI agents for financial services.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHk2dE9pT3l4R3ZPNjlTX1UzU0FLLUE1SHB4ZUlkLXBXVV84WlVBVGhHeHRnYlBHWjJKSEpfaTdmRVFWR09YR1JibFhfaTdHVUJWUmJhb1o3amZqemF6b0ZTOElERUVJdUZQMzhacmx6MDA4WU5Kbjhodlo4Y3Fud080cDRnOW8wd2JVdGhaNVhXcnRPaVV0eTJxS2g0cDBrMG9WcTZB?oc=5",
+   "source_name": "NTT Data",
+   "source_title": "Agentic AI in banking: A generational shift",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHk2dE9pT3l4R3ZPNjlTX1UzU0FLLUE1SHB4ZUlkLXBXVV84WlVBVGhHeHRnYlBHWjJKSEpfaTdmRVFWR09YR1JibFhfaTdHVUJWUmJhb1o3amZqemF6b0ZTOElERUVJdUZQMzhacmx6MDA4WU5Kbjhodlo4Y3Fud080cDRnOW8wd2JVdGhaNVhXcnRPaVV0eTJxS2g0cDBrMG9WcTZB?oc=5",
+     "name": "NTT Data"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkRYRVBKMlFjVTkzLWczdHNjOGlIM29LMG9pWGpLcEZHeURLRHppN3RyVkZqVUdrdlNCenh5YjJ1anZHZHR3QnZ0S0ljUU9aRUhjeWdxVWJPc0pwRTUxNkFPSkw4MG1hb2x2V014QTE5djlYcUFsZTJhWnNxSXlObEEzcDY4dFNPeHBQVGpDamw2MUcxVkJ1ZC15azFBSEk?oc=5",
+     "name": "Khaleej Times"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-10T04:48:56+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-11-10"
+   },
+   "pdf_checked": "2026-12-01"
   },
   {
    "id": "a6a79eb436f0",
