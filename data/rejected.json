@@ -2302,5 +2302,14 @@
   "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeVVKczFzTThYOWF3SGtadFdYbnhiRUVESEl3UkNMMVlDLVprb2ZaZmFvbVI0ekp2eElJeGFsOHdnSVhIUkt3S3I3UGlhT1lPTnVCeDJIT2tsU0h1amM0Xzl3NlVNdGFXNmhOQzlPbnJxUjFUNGloZGRaUkpMZmZBYkhjT1FDNXJXcm5NOHRieU1WdmlSUHJZMDlaRzlBejBPQ05aRnV1WnhnZ3M5ZWx4Qnk4cHNybDBsakNBam8yODNJUG9PbXQ4Rm02MWR3ZXNtTzJ5WVpTT2FPVU93R1g5NHF3MFRVYUZOVGZXbmJDUGp4eFc4UEp1MllmWWJjLUJpcUpSWmhmejdVeV9LLXpfMw?oc=5",
   "source": "الجريدة العقارية",
   "reason": "fact-check: Evidence is about Ahlibank Kuwait (البنك الأهلي الكويتي), not Ahlibank Qatar."
+ },
+ {
+  "checked": "2026-12-02",
+  "bank_id": "qcb",
+  "date": "2026-12-02",
+  "title": "البنك المركزي ووزارة الاتصالات يتعاونان لتأهيل الشباب في الذكاء الاصطناعي والتكنولوجيا المالية",
+  "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95SVNrVndGUEwxOHY0UU4zNDVfRGtsY3RhbEFTTmZhTnl6bnVZWFliNEZERHFqeE0zcmdfekpnNUh5TWsxZm41YV8xSTR6QQ?oc=5",
+  "source": "التعمير",
+  "reason": "QCB is not named in the source"
  }
 ]

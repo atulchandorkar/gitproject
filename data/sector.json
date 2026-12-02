@@ -1,6 +1,64 @@
 {
- "updated_at": "2026-12-01T11:53:32+00:00",
+ "updated_at": "2026-12-02T18:33:28+00:00",
  "items": [
+  {
+   "id": "d71dd00e3af9",
+   "date": "2026-12-02",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Mastercard and Krungthai Bank test account payments for AI agents",
+   "summary": "Mastercard and Krungthai Bank have conducted tests enabling AI agents to initiate account payments directly. The pilot demonstrates a practical use case for agentic AI in automating financial transactions within banking systems.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUN5ZExtUVF5TC1pVklxSDhQOG1YTDItU2RkTHIwTUtyY05GSnNqTEduY18zYUtEenhUaDRZVHVMMElZcndkSU5UX2dIbWw2Mjc5d2pUSmJLV2xzbkh6RGNqTnZPdm01dm93QjQwdERKSDhsWGNXU2FmcldSSW9ZMkN1RXZfQjItMHlaU2x1SUdjNjhrdU1IblFCb1pQY0ZwclBXQw?oc=5",
+   "source_name": "The Paypers",
+   "source_title": "Mastercard and Krungthai Bank test account payments for AI agents",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUN5ZExtUVF5TC1pVklxSDhQOG1YTDItU2RkTHIwTUtyY05GSnNqTEduY18zYUtEenhUaDRZVHVMMElZcndkSU5UX2dIbWw2Mjc5d2pUSmJLV2xzbkh6RGNqTnZPdm01dm93QjQwdERKSDhsWGNXU2FmcldSSW9ZMkN1RXZfQjItMHlaU2x1SUdjNjhrdU1IblFCb1pQY0ZwclBXQw?oc=5",
+     "name": "The Paypers"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-02T18:33:03+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-02"
+   },
+   "pdf_checked": "2026-12-02"
+  },
+  {
+   "id": "f89683a3a702",
+   "date": "2026-12-01",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+   "summary": "The UK financial watchdog has issued guidance on AI-driven cryptography risks affecting banking systems. Banks must prepare for emerging security threats from AI advances in encryption technology.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag?oc=5",
+   "source_name": "Reuters",
+   "source_title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag?oc=5",
+     "name": "Reuters"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-02T18:33:03+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-02"
+   },
+   "pdf_checked": "2026-12-02"
+  },
   {
    "id": "987a05407023",
    "date": "2026-12-01",
@@ -29,6 +87,41 @@
     "checked": "2026-12-01"
    },
    "pdf_checked": "2026-12-01"
+  },
+  {
+   "id": "8dc560c3bd9a",
+   "date": "2026-11-30",
+   "category": "Market Data",
+   "publisher": "Moody's",
+   "countries": [
+    "Global"
+   ],
+   "title": "Moody's Reports One Trillion Dollar AI Spending Boom Raising Lender Risks",
+   "summary": "Moody's forecasts a $1 trillion AI spending boom in the financial sector with rising implications for lender risk. The scale of AI investment presents new stability and operational challenges for banks.",
+   "key_stats": [
+    {
+     "value": "$1 trillion",
+     "label": "AI spending in financial sector",
+     "quote": "$1 Trillion AI Spending Boom"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUtXM0ExNzB4bkNURXhzaHZoUjFpc0dBenR3STVaMDZma2hUbUlpREFzdnNCa3M0Q2NmNzV6T0ZWa0VjMDdoV1EzWWlpaEFzRTVHR2cxX0kzeHhVcW5leEhvRDQwaGE3dU9Gc2pHRTBJT0lXaFdXaElVbE9UMERpR1V5X1J1RUdvMGxSS2lpYjFHb3owNjdpM3hOTUhlbkNhUHo2NGd0MDd6TFJVeXFIVUd3?oc=5",
+   "source_name": "Bloomberg.com",
+   "source_title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUtXM0ExNzB4bkNURXhzaHZoUjFpc0dBenR3STVaMDZma2hUbUlpREFzdnNCa3M0Q2NmNzV6T0ZWa0VjMDdoV1EzWWlpaEFzRTVHR2cxX0kzeHhVcW5leEhvRDQwaGE3dU9Gc2pHRTBJT0lXaFdXaElVbE9UMERpR1V5X1J1RUdvMGxSS2lpYjFHb3owNjdpM3hOTUhlbkNhUHo2NGd0MDd6TFJVeXFIVUd3?oc=5",
+     "name": "Bloomberg.com"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-02T18:33:03+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-02"
+   },
+   "pdf_checked": "2026-12-02"
   },
   {
    "id": "a783aa385209",
