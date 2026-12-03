@@ -1,13 +1,13 @@
 {
  "abk": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/abk.ico",
   "source": "https://abk.eahli.com/static/abk/favicon/favicon.ico"
  },
  "adcb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/adcb.png",
-  "source": "https://www.google.com/s2/favicons?domain=adcb.com&sz=256"
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Dhabi_Commercial_Bank_logo.svg?width=256"
  },
  "adib": {
   "checked": "2026-10-12",
@@ -15,12 +15,12 @@
   "source": "https://www.adib.ae/-/media/project/adib/adibsite/header/brandlogo-mbl.svg?h=30&amp;iar=0&amp;w=153&amp;hash=B4F011C2EBC9A66F17193F2074693252"
  },
  "ahlibankqa": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/ahlibankqa.ico",
   "source": "https://www.ahlibank.com.qa/favicon.ico"
  },
  "ahlioman": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/ahlioman.png",
   "source": "https://ahlibank.om/ahlibank/wp-content/uploads/2025/07/Ahlibank-logo-2.png"
  },
@@ -30,12 +30,12 @@
   "source": "https://www.ajmanbank.ae/site/assets/img/logo/logo-white.png"
  },
  "albilad": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/albilad.png",
   "source": "https://www.bankalbilad.com.sa/az/images/logo.png"
  },
  "alinma": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/alinma.ico",
   "source": "https://www.alinma.com/-/media/Project/AlinmaRevamp/shared/favicon.ico"
  },
@@ -45,32 +45,32 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Aljazira_New_Logo.png?width=256"
  },
  "alrajhi": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/alrajhi.png",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Rajhi_Bank_Logo.svg?width=256"
  },
  "alsalam": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/alsalam.png",
-  "source": "https://www.alsalambank.com/wp-content/uploads/2025/12/cropped-favicon-180x180.png"
+  "source": "https://www.alsalambank.com/wp-content/uploads/2025/11/cropped-Fav-icon-180x180.png"
  },
  "anb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/anb.ico",
   "source": "https://anb.com.sa/o/anb-theme/images/favicon.ico"
  },
  "aub": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/aub.png",
   "source": "https://www.bh.kfh.com/wp-content/uploads/2025/05/KFH_LOGO.png"
  },
  "bankabc": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/bankabc.png",
-  "source": "https://www.google.com/s2/favicons?domain=bank-abc.com&sz=256"
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/BankABCLogo.svg?width=256"
  },
  "bankdhofar": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/bankdhofar.png",
   "source": "https://www.bankdhofar.com/media/wvffurdm/fav-icon.png?width=57&amp;height=57"
  },
@@ -80,22 +80,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/BM_logo.png?width=330"
  },
  "bbk": {
-  "checked": "2026-10-05",
-  "file": "logos/bbk.webp",
+  "checked": "2026-12-04",
+  "file": "logos/bbk.png",
   "source": "https://www.bbkonline.com/wp-content/uploads/2022/11/fav.png?w=74"
  },
  "bisb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/bisb.ico",
   "source": "https://www.bisb.com/themes/custom/bisb_rewamp/favicon.ico"
  },
  "bos": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/bos.png",
   "source": "https://www.google.com/s2/favicons?domain=bankofsharjah.com&sz=256"
  },
  "boubyan": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/boubyan.svg",
   "source": "https://www.bankboubyan.com/logo.svg"
  },
@@ -105,44 +105,44 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Banque_Saudi_Fransi_Logo.svg?width=256"
  },
  "burgan": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/burgan.png",
   "source": "https://burgan.com/static/images/favicon.png"
  },
  "cbb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/cbb.png",
   "source": "https://www.google.com/s2/favicons?domain=cbb.gov.bh&sz=256"
  },
  "cbd": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/cbd.png",
-  "source": "https://www.cbd.ae/Assets/imgs/favicon.png"
+  "source": "https://www.google.com/s2/favicons?domain=cbd.ae&sz=256"
  },
  "cbk": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/cbk.png",
   "source": "https://www.cbk.com/Frontend/images/CBK_LOGO.png"
  },
  "cbkw": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/cbkw.png",
   "source": "https://www.google.com/s2/favicons?domain=cbk.gov.kw&sz=256"
  },
  "cbo": {
-  "checked": "2026-10-05",
-  "file": "logos/cbo.jpg",
-  "source": "https://www.google.com/s2/favicons?domain=cbo.gov.om&sz=256"
+  "checked": "2026-12-04",
+  "file": "logos/cbo.png",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Central_Bank_of_Oman_logo.png?width=256"
  },
  "cbq": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/cbq.png",
   "source": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Cbq.qa-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
  },
  "cbuae": {
-  "checked": "2026-10-05",
-  "file": "logos/cbuae.jpg",
-  "source": "https://www.google.com/s2/favicons?domain=centralbank.ae&sz=256"
+  "checked": "2026-12-04",
+  "file": "logos/cbuae.png",
+  "source": "https://centralbank.ae/media/dvwii0c5/uae-logo-25.png"
  },
  "d360": {
   "checked": "2026-10-12",
@@ -155,7 +155,7 @@
   "source": "https://www.dib.ae/images/default-source/product-finder/question-icons/johara-logo-03.tmb-.png?Culture=en&amp;sfvrsn=1172086a_2"
  },
  "dohabank": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/dohabank.png",
   "source": "https://www.google.com/s2/favicons?domain=dohabank.qa&sz=256"
  },
@@ -165,27 +165,27 @@
   "source": "https://www.dukhanbank.com/themes/db_theme/assets/images/bb2020/dublogo-lg.svg"
  },
  "edb": {
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "ei": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/ei.jpg",
   "source": "https://www.emiratesislamic.ae/-/media/ei/images/header/EI_touch_icon.jpg"
  },
  "enbd": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/enbd.png",
   "source": "https://www.emiratesnbd.com/-/media/enbd/images/logos/favicon.png"
  },
  "fab": {
-  "checked": "2026-10-05",
-  "file": "logos/fab.png",
+  "checked": "2026-12-04",
+  "file": "logos/fab.jpg",
   "source": "https://www.bankfab.com/-/media/fab-uds/common-images/icons/favicon.png"
  },
  "gfh": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/gfh.png",
-  "source": "https://www.google.com/s2/favicons?domain=gfh.com&sz=256"
+  "source": "https://gfh.com/wp-content/uploads/2026/10/cropped-GFH-FAV-180x180.png"
  },
  "gib": {
   "checked": "2026-11-30",
@@ -198,12 +198,12 @@
   "source": "https://www.google.com/s2/favicons?domain=gib.com&sz=256"
  },
  "gulfbank": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/gulfbank.png",
   "source": "https://www.e-gulfbank.com/static/favicons/apple-icon-57x57.png"
  },
  "ibk": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/ibk.ico",
   "source": "https://www.ibkuwt.com/static/img/favicon.ico"
  },
@@ -213,17 +213,17 @@
   "source": "https://www.google.com/s2/favicons?domain=investbank.ae&sz=256"
  },
  "kfh": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/kfh.png",
   "source": "https://www.kfh.com/.resources/kfh-templates/webresources/kfh-theme/images/favicon/apple-touch-icon.png"
  },
  "khcb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/khcb.jpg",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Khcb_logo.jpg?width=256"
  },
  "kib": {
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "lesha": {
   "checked": "2026-10-12",
@@ -231,17 +231,17 @@
   "source": "https://www.leshabank.com/wp-content/uploads/2022/08/LEASHA_LOGO.png"
  },
  "mashreq": {
-  "checked": "2026-10-05",
-  "file": "logos/mashreq.ico",
+  "checked": "2026-12-04",
+  "file": "logos/mashreq.png",
   "source": "https://www.mashreq.com/dist/mashreq-reactjs/favicon.ico"
  },
  "nbb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/nbb.png",
   "source": "https://nbbonline.com/wp-content/uploads/2024/07/cropped-nbbfavicon-180x180.png"
  },
  "nbf": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/nbf.jpg",
   "source": "https://nbf.ae/wp-content/uploads/2024/12/cropped-NBF-Logo-01-300x300.jpg"
  },
@@ -251,7 +251,7 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/NBK.svg?width=256"
  },
  "nbo": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/nbo.png",
   "source": "https://www.nbo.om/Style%20Library/NBO3/images/favicons/apple-touch-icon-57x57.png"
  },
@@ -261,25 +261,25 @@
   "source": "https://www.banknizwa.om/assets/images/favicon.png"
  },
  "oab": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/oab.jpg",
   "source": "https://www.oman-arabbank.com/wp-content/uploads/cropped-OAB_512_icon-180x180.jpg"
  },
  "qcb": {
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "qdb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/qdb.png",
   "source": "https://www.google.com/s2/favicons?domain=qdb.qa&sz=256"
  },
  "qib": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/qib.png",
-  "source": "https://www.qib.com.qa/-/media/project/qib/global/logo/favicon/qiblogo.png?rev=898a3902ff4d4a089ca4e064da4aa19d"
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Qatar_Islamic_Bank.svg?width=256"
  },
  "qiib": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/qiib.ico",
   "source": "https://www.qiib.com.qa/favicon.ico"
  },
@@ -289,22 +289,22 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/QNB_Logo.svg?width=256"
  },
  "rakbank": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/rakbank.ico",
   "source": "https://icons.duckduckgo.com/ip3/rakbank.ae.ico"
  },
  "rayan": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/rayan.png",
   "source": "https://www.alrayan.com/apple-touch-icon.png"
  },
  "riyad": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/riyad.png",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Riyad_Bank_logo.svg?width=256"
  },
  "sab": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/sab.ico",
   "source": "https://www.sab.com/etc.clientlibs/sabpws/clientlibs/clientlib-site/resources/images/favicon.ico"
  },
@@ -314,7 +314,7 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/SAIB_logo.png?width=256"
  },
  "sama": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/sama.svg",
   "source": "https://www.sama.gov.sa/_layouts/15/SAMA.Portal/assets/images/favicon.svg"
  },
@@ -324,41 +324,41 @@
   "source": "https://www.google.com/s2/favicons?domain=sib.ae&sz=256"
  },
  "snb": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/snb.png",
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Saudi_National_Bank_Logo.svg?width=256"
  },
  "sohar": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/sohar.svg",
   "source": "https://res.cloudinary.com/dtqjagydd/image/upload/v1721631135/sohardevelopment/Logo_245331cf55.svg"
  },
  "stcbank": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/stcbank.png",
-  "source": "https://www.google.com/s2/favicons?domain=stcbank.com.sa&sz=256"
+  "source": "https://stcbank.com.sa/o/stc-theme/images/apple-touch-icon.png"
  },
  "uab": {
-  "checked": "2026-12-03"
+  "checked": "2026-12-04"
  },
  "visionbank": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/visionbank.png",
   "source": "https://www.visionbank.com.sa/apple-touch-icon.png"
  },
  "warba": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/warba.svg",
   "source": "https://www.warbabank.com/images/Warbalogo.svg"
  },
  "wio": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/wio.png",
   "source": "https://wio.io/logo.png"
  },
  "zand": {
-  "checked": "2026-10-05",
+  "checked": "2026-12-04",
   "file": "logos/zand.png",
-  "source": "https://www.zand.ae/images/favicon-96x96.png"
+  "source": "https://www.zand.ae/site-assets/favicon.png"
  }
 }

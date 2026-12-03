@@ -1,6 +1,116 @@
 {
- "updated_at": "2026-12-02T22:48:39+00:00",
+ "updated_at": "2026-12-03T22:16:26+00:00",
  "items": [
+  {
+   "id": "b7bd09c28adf",
+   "date": "2026-12-03",
+   "category": "Expert Views",
+   "publisher": "Boston Consulting Group",
+   "countries": [
+    "Global"
+   ],
+   "title": "Winning the AI-first banking customer",
+   "summary": "Boston Consulting Group analysis examines how banks can compete for customers prioritizing AI-powered services. The report explores customer preferences in AI-driven banking.",
+   "key_stats": [
+    {
+     "value": "5x",
+     "label": "AI-first customers more likely to switch banks",
+     "quote": "AI-First Customers Are 5x More Likely to Switch Banks"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNThhaXhHYjVTNTc4T0hTdWp3RUlFR3VybHlpbUpRU0wxRGszaThrVEYwd2I2d0J4RzQ1M19KaFYzNjlhVWRYTno1Z2lKcl9qYW9sQnh3Zmw0aWdMaFFkZTJiUkZjZ2FvNDBBbFhYZjNjRnpncjN3ZzBLRjdGdw?oc=5",
+   "source_name": "Boston Consulting Group",
+   "source_title": "Winning the AI-First Banking Customer",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNThhaXhHYjVTNTc4T0hTdWp3RUlFR3VybHlpbUpRU0wxRGszaThrVEYwd2I2d0J4RzQ1M19KaFYzNjlhVWRYTno1Z2lKcl9qYW9sQnh3Zmw0aWdMaFFkZTJiUkZjZ2FvNDBBbFhYZjNjRnpncjN3ZzBLRjdGdw?oc=5",
+     "name": "Boston Consulting Group"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1hRbmlDcHpoZGVyT2luaGIwQzBDQXNjdk4yVzdFQkZuZGVFVl9pN3NOZUhKeUNVVDR2NGhob2EyWTVndmRXSmREVzcwLVNnVXl4em5CQnQyNXNlSjZhY0N2ZHhVU21qTzBwLWhXOHRkaXB3X0pXTVMwLS1vbnZjMnI3NGZ5NW1yczB2NjRaNUNUUk1veVctbTY4UmxUNmZ3RkdheWhTQmZ2MW1STVBKWTJaOA?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-03T22:15:59+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-04"
+   },
+   "merged": [
+    {
+     "id": "c76e0d6cd715",
+     "date": "2026-12-03",
+     "title": "AI-first customers five times more likely to switch banks than others",
+     "source_title": "BCG Report: AI-First Customers Are 5x More Likely to Switch Banks",
+     "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1hRbmlDcHpoZGVyT2luaGIwQzBDQXNjdk4yVzdFQkZuZGVFVl9pN3NOZUhKeUNVVDR2NGhob2EyWTVndmRXSmREVzcwLVNnVXl4em5CQnQyNXNlSjZhY0N2ZHhVU21qTzBwLWhXOHRkaXB3X0pXTVMwLS1vbnZjMnI3NGZ5NW1yczB2NjRaNUNUUk1veVctbTY4UmxUNmZ3RkdheWhTQmZ2MW1STVBKWTJaOA?oc=5",
+     "source_name": "FF News",
+     "summary": "A Boston Consulting Group study shows that banking customers prioritizing artificial intelligence experience are significantly more likely to change financial institutions than conventional customers. The finding underscores competitive pressure on banks to advance their AI capabilities to retain customers.",
+     "how": "ai",
+     "anchor": "Boston Consulting Group"
+    }
+   ],
+   "pdf_checked": "2026-12-04"
+  },
+  {
+   "id": "dc4224151a0a",
+   "date": "2026-12-03",
+   "category": "Regulation & Guidance",
+   "publisher": "UK Finance",
+   "countries": [
+    "Global"
+   ],
+   "title": "UK Finance warns banks could bear financial liability for agentic AI fraud",
+   "summary": "UK Finance alerts the banking sector that financial institutions may be held responsible for fraudulent activities committed by autonomous AI agents operating on their behalf. The warning highlights emerging legal and liability questions surrounding agentic AI deployment in banking.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
+   "source_name": "The Banker magazine",
+   "source_title": "Banks could foot the bill for agentic AI fraud, warns UK Finance",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
+     "name": "The Banker magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-03T22:15:59+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-04"
+   },
+   "pdf_checked": "2026-12-04"
+  },
+  {
+   "id": "5103da79cb93",
+   "date": "2026-12-03",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "New York regulator scrutinizes agentic AI use by banks and fintech companies",
+   "summary": "New York's financial regulator has begun examining how banks and fintech firms deploy autonomous AI agents in their operations. The scrutiny reflects growing regulatory attention to agentic AI risks and governance in the financial services sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFlRb2tHSGFaSWFWNVJRYmJWMWVMSzBTZW5nUDRJV1lsMl9Yck1tUks1NDRNSnk3ZDZLV1prQ3dEcWpDZDlONmdaSU5hb2kzeUNKeklteFZGcUN2Q1Ytbkl0WV9ONzktTnJQcGxkMXItSUhDUDVPc3BiT3FGMEVSWHlLMDZqYm1LMWtIN0psT19UdnQ2STBFa2NLSVRmcFctSTE1Rjd3?oc=5",
+   "source_name": "Bloomberg Law News",
+   "source_title": "Agentic AI Use by Banks, Fintechs Draws NY Regulator’s Scrutiny",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFlRb2tHSGFaSWFWNVJRYmJWMWVMSzBTZW5nUDRJV1lsMl9Yck1tUks1NDRNSnk3ZDZLV1prQ3dEcWpDZDlONmdaSU5hb2kzeUNKeklteFZGcUN2Q1Ytbkl0WV9ONzktTnJQcGxkMXItSUhDUDVPc3BiT3FGMEVSWHlLMDZqYm1LMWtIN0psT19UdnQ2STBFa2NLSVRmcFctSTE1Rjd3?oc=5",
+     "name": "Bloomberg Law News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-03T22:15:59+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-04"
+   },
+   "pdf_checked": "2026-12-04"
+  },
   {
    "id": "d71dd00e3af9",
    "date": "2026-12-02",
@@ -1160,6 +1270,14 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3gzUHdrUF9aRVNrZ1NRRENpaDFuLVNBMXdLM0QtbnVQaG5wa3N4d3hmVlJkSzROVGYyRWt2T3I5Q2NRZk5GNmdNcTV6MjU1YjJzNnVaZ29KUnpmLUlxekdSd3REeHhWNkZsOERMQVZzQ2gwb0JEX2RKd3FrdklhQUZ5XzduampV?oc=5",
      "name": "Daily Tribune"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdTYUI1Z0lsdXJGMGVyc05XQmxQNFQxdXlBaThNRDBVY0FnVnhsUFdmZEZlQzQ5a1hucHhNS2hmME5kaFhHckp3SkZMd2k2ZDM0SjJnTURnVXIzWGx3MmRCWVcxbWFSRE1OaldaYUUwNEdMekhaTlMtZjdoRGMzSjZlaFdYSHRHNjNlRGh6d1pMZ1JiSmFfVVUxONIBmwFBVV95cUxOYkdTYUI1Z0lsdXJGMGVyc05XQmxQNFQxdXlBaThNRDBVY0FnVnhsUFdmZEZlQzQ5a1hucHhNS2hmME5kaFhHckp3SkZMd2k2ZDM0SjJnTURnVXIzWGx3MmRCWVcxbWFSRE1OaldaYUUwNEdMekhaTlMtZjdoRGMzSjZlaFdYSHRHNjNlRGh6d1pMZ1JiSmFfVVUxOA?oc=5",
+     "name": "Philstar.com"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DR1ZvdzR4bHIwWTdnQTNFMXZQMHc2U25hRnNEd19CSUhyeWIxaTRJUGRfQ2hpRmQzVHhyS1pJc0xkNVRRRHk4Tm9WdHZWaEoxRnh4Tm9MNkl2c1d1U0ZHS3RLMUFtQS1qNUc4NUI1ako5bXlXQnEtamhmWGZ4d2vSAX9BVV95cUxPQ0dWb3c0eGxyMFk3Z0EzRTF2UDB3NlNuYUZzRHdfQklIcnliMWk0SVBkX0NoaUZkM1R4cktaSXNMZDVUUUR5OE5vVnR2VmhKMUZ4eE5vTDZJdnNXdVNGR0t0SzFBbUEtajVHODVCNWpKOW15V0JxLWpoZlhmeHdr?oc=5",
+     "name": "SunStar Publishing Inc."
     }
    ],
    "language": "en",
@@ -1169,7 +1287,20 @@
     "evidence": "headline",
     "checked": "2026-11-19"
    },
-   "pdf_checked": "2026-11-19"
+   "pdf_checked": "2026-11-19",
+   "merged": [
+    {
+     "id": "59826826e2b1",
+     "date": "2026-12-02",
+     "title": "ASEAN banks pursue common AI governance framework",
+     "source_title": "ASEAN banks push common AI governance",
+     "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdTYUI1Z0lsdXJGMGVyc05XQmxQNFQxdXlBaThNRDBVY0FnVnhsUFdmZEZlQzQ5a1hucHhNS2hmME5kaFhHckp3SkZMd2k2ZDM0SjJnTURnVXIzWGx3MmRCWVcxbWFSRE1OaldaYUUwNEdMekhaTlMtZjdoRGMzSjZlaFdYSHRHNjNlRGh6d1pMZ1JiSmFfVVUxONIBmwFBVV95cUxOYkdTYUI1Z0lsdXJGMGVyc05XQmxQNFQxdXlBaThNRDBVY0FnVnhsUFdmZEZlQzQ5a1hucHhNS2hmME5kaFhHckp3SkZMd2k2ZDM0SjJnTURnVXIzWGx3MmRCWVcxbWFSRE1OaldaYUUwNEdMekhaTlMtZjdoRGMzSjZlaFdYSHRHNjNlRGh6d1pMZ1JiSmFfVVUxOA?oc=5",
+     "source_name": "Philstar.com",
+     "summary": "Banks across the Association of Southeast Asian Nations are working to establish unified artificial intelligence governance standards. The initiative aims to harmonize AI oversight and risk management practices across the region.",
+     "how": "ai",
+     "anchor": "ASEAN banks"
+    }
+   ]
   },
   {
    "id": "661937db6b00",
@@ -8326,35 +8457,6 @@
    "added_at": "2026-10-06T02:16:25+00:00",
    "verification": {
     "level": "corroborated",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "cef5ebb4245e",
-   "date": "2025-12-02",
-   "category": "Expert Views",
-   "publisher": "McKinsey & Company",
-   "countries": [
-    "Global"
-   ],
-   "title": "Agentic AI readiness assessment for bank frontline teams",
-   "summary": "McKinsey evaluates whether banks' frontline teams are prepared for agentic AI implementation and deployment. The analysis addresses organizational readiness and capability gaps for autonomous AI agents.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0x2X0tidGVtYVByOE9PN0hNaThUY3JQVjFuMDB6Y0RaSE9wNmoyaGM2cE1RTG85c2d1QUEycF9vSHRPS1g2c0ZfV2pxSXRfZnozbTJsSlE0VzBtTG1WSms5REZOVVd0cDJRS1dmc2ZEM3A0WUJMZ0taWkZ5d2JfNl90SGRyeU5OeXl0V3QzdE81NmN5NjlEbDFpa0hVM0dGb0hVNEZZWUN1SDZ6bUpOUmtIbFhZVnlydk5lUnFB?oc=5",
-   "source_name": "McKinsey & Company",
-   "source_title": "Agentic AI is here. Is your bank’s frontline team ready?",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0x2X0tidGVtYVByOE9PN0hNaThUY3JQVjFuMDB6Y0RaSE9wNmoyaGM2cE1RTG85c2d1QUEycF9vSHRPS1g2c0ZfV2pxSXRfZnozbTJsSlE0VzBtTG1WSms5REZOVVd0cDJRS1dmc2ZEM3A0WUJMZ0taWkZ5d2JfNl90SGRyeU5OeXl0V3QzdE81NmN5NjlEbDFpa0hVM0dGb0hVNEZZWUN1SDZ6bUpOUmtIbFhZVnlydk5lUnFB?oc=5",
-     "name": "McKinsey & Company"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "official",
     "evidence": "headline",
     "checked": "2026-10-06"
    },
