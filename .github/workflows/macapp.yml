@@ -39,18 +39,23 @@ jobs:
           codesign --force --deep --sign - "$APP"     # ad-hoc signature (no Apple developer account)
           codesign --verify --verbose "$APP"
           ditto -c -k --sequesterRsrc --keepParent "$APP" ../AIPulse-mac.zip
+          # disk image: open it and drag the app onto the Applications shortcut (no unzipping needed)
+          mkdir dmg && cp -R "$APP" dmg/ && ln -s /Applications dmg/Applications
+          hdiutil create -volname "AI Pulse Monitor" -srcfolder dmg -ov -format UDZO ../AIPulse-mac.dmg
       - uses: actions/upload-artifact@v4
         with:
           name: AIPulse-mac
-          path: AIPulse-mac.zip
+          path: |
+            AIPulse-mac.dmg
+            AIPulse-mac.zip
       - name: Publish to the mac-app release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          NOTES="Download AIPulse-mac.zip, unzip it and drag 'AI Pulse Monitor' into Applications. First launch: right-click the app and choose Open (it is not signed with an Apple developer ID). Built from ${GITHUB_SHA::7}."
+          NOTES="Download AIPulse-mac.dmg, open it and drag 'AI Pulse Monitor' onto Applications (or use the .zip). First launch: right-click the app and choose Open (it is not signed with an Apple developer ID). Built from ${GITHUB_SHA::7}."
           if gh release view mac-app >/dev/null 2>&1; then
-            gh release upload mac-app AIPulse-mac.zip --clobber
+            gh release upload mac-app AIPulse-mac.dmg AIPulse-mac.zip --clobber
             gh release edit mac-app --notes "$NOTES"
           else
-            gh release create mac-app AIPulse-mac.zip --title "AI Pulse Monitor for Mac" --notes "$NOTES"
+            gh release create mac-app AIPulse-mac.dmg AIPulse-mac.zip --title "AI Pulse Monitor for Mac" --notes "$NOTES"
           fi
