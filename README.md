@@ -217,7 +217,7 @@ The workflow installs Playwright's Chromium (about a minute). `agent/browser.py`
 - menus: View (Reload ⌘R, zoom, Open in Browser ⇧⌘O), Go (Back ⌘[, Forward ⌘], Home ⇧⌘H, sections ⌘1–⌘7: News, Sector, Insights, Use cases, Countries, Banks, Weekly);
 - remembers its window size and position, and shows a friendly message when offline.
 
-`.github/workflows/macapp.yml` builds it on a macOS runner for Apple-silicon and Intel Macs whenever `macapp/` changes, and attaches `AIPulse-mac.zip` to the **mac-app** release. It is ad-hoc signed (no Apple developer ID), so the first launch needs right-click → Open.
+`.github/workflows/macapp.yml` builds it on a macOS runner for Apple-silicon and Intel Macs whenever `macapp/` changes, and attaches `AIPulse-mac.dmg` (open it and drag the app onto Applications) and `AIPulse-mac.zip` to the **mac-app** release. If unzipping fails with error 513, the download folder isn't writable (often an external drive): use the .dmg, or unzip from the Desktop. It is ad-hoc signed (no Apple developer ID), so the first launch needs right-click → Open.
 
 **Without installing anything:** in Safari (macOS 14+), open the dashboard and choose File → Add to Dock.
 
