@@ -19,8 +19,8 @@ jobs:
       - name: Compile (arm64 + x86_64)
         run: |
           cd macapp
-          swiftc -O -target arm64-apple-macos12 -framework Cocoa -framework WebKit AIPulse.swift -o AIPulse-arm64
-          swiftc -O -target x86_64-apple-macos12 -framework Cocoa -framework WebKit AIPulse.swift -o AIPulse-x86_64
+          swiftc -O -parse-as-library -target arm64-apple-macos12 -framework Cocoa -framework WebKit AIPulse.swift -o AIPulse-arm64
+          swiftc -O -parse-as-library -target x86_64-apple-macos12 -framework Cocoa -framework WebKit AIPulse.swift -o AIPulse-x86_64
           lipo -create AIPulse-arm64 AIPulse-x86_64 -output AIPulse
           lipo -info AIPulse
       - name: Build app bundle and icon
