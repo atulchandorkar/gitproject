@@ -211,6 +211,16 @@ It is sent to Telegram and kept on the dashboard's **Weekly** page (`#/weekly`, 
 ## Real browser (headless Chromium)
 The workflow installs Playwright's Chromium (about a minute). `agent/browser.py` uses it only as a fallback, after a plain download failed: up to 60 page loads per run for annual reports and 40 for sector pages. If Chromium can't be installed, everything else runs as before.
 
+## Mac app
+`macapp/` holds a small native macOS app (Swift, AppKit + WebKit, no dependencies) that opens the dashboard in its own window:
+- dashboard pages stay in the app; news sources, reports and PDFs open in the default browser;
+- menus: View (Reload ⌘R, zoom, Open in Browser ⇧⌘O), Go (Back ⌘[, Forward ⌘], Home ⇧⌘H, sections ⌘1–⌘7: News, Sector, Insights, Use cases, Countries, Banks, Weekly);
+- remembers its window size and position, and shows a friendly message when offline.
+
+`.github/workflows/macapp.yml` builds it on a macOS runner for Apple-silicon and Intel Macs whenever `macapp/` changes, and attaches `AIPulse-mac.zip` to the **mac-app** release. It is ad-hoc signed (no Apple developer ID), so the first launch needs right-click → Open.
+
+**Without installing anything:** in Safari (macOS 14+), open the dashboard and choose File → Add to Dock.
+
 ## Project layout
 ```
 config/banks.json            bank universe (names, Arabic names, domains, aliases)
