@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-03T22:16:26+00:00",
+ "updated_at": "2026-12-05T04:25:18+00:00",
  "items": [
+  {
+   "id": "3babda406753",
+   "date": "2026-12-04",
+   "category": "Market Data",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "New U.S. Chip Restrictions Prompt Banks to Tighten Oversight of AI Data Center Financing",
+   "summary": "U.S. chip restrictions prompted banks to tighten oversight of AI data center financing. This reshape banking sector's approach to AI infrastructure investment decisions.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYZFdYTmdqNnNldk1CYThEZ3NhRC1vQkdHc3hVMVdOUGVsc1ZJTmJldVdfX0x4eEhGS1ZZYV9OM2t4OU52M0JHZA?oc=5",
+   "source_name": "جريدة كابيتال",
+   "source_title": "قيود أمريكية جديدة على الرقائق تدفع البنوك لتشديد الرقابة على تمويل مراكز بيانات الذكاء الاصطناعي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYZFdYTmdqNnNldk1CYThEZ3NhRC1vQkdHc3hVMVdOUGVsc1ZJTmJldVdfX0x4eEhGS1ZZYV9OM2t4OU52M0JHZA?oc=5",
+     "name": "جريدة كابيتال"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Yk9nSWxTQ1hDd2NxUF9SOEZoaUdQeVRqN2FwbGlGMUxXT1c5dEhBMUNlRWNNMzFvNTRKNUJNaUZYS00wZXkzeVJkRUVXZU1JcktB?oc=5",
+     "name": "شبكة تواصل الإخبارية"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-05T04:24:52+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-05"
+   },
+   "pdf_checked": "2026-12-05"
+  },
   {
    "id": "b7bd09c28adf",
    "date": "2026-12-03",
@@ -100,6 +133,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFlRb2tHSGFaSWFWNVJRYmJWMWVMSzBTZW5nUDRJV1lsMl9Yck1tUks1NDRNSnk3ZDZLV1prQ3dEcWpDZDlONmdaSU5hb2kzeUNKeklteFZGcUN2Q1Ytbkl0WV9ONzktTnJQcGxkMXItSUhDUDVPc3BiT3FGMEVSWHlLMDZqYm1LMWtIN0psT19UdnQ2STBFa2NLSVRmcFctSTE1Rjd3?oc=5",
      "name": "Bloomberg Law News"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT05MdVB5OFVkWjJnWG1zTGlsNnhBSFFwcTRqY0hvUzBtMUQ3TEVDcXBpdWhuT2x4SnFXaVEyVGt5a3BWRVU0eDF2ZGNLT2hXQkt5SkRzdTNNZkxPRzhJTGp4ZUFwM0VHd19YRTg2SWtxNHNja2NscUZXRVc2UFhTUGtxM0IxTTZpanJHV1ZOQ1J6bGJMR0I1azNQdl9aaUZ0WkxYeDZXZGpGdlVUS252ZVYwRQ?oc=5",
+     "name": "FF News"
     }
    ],
    "language": "en",
@@ -109,7 +146,53 @@
     "evidence": "headline",
     "checked": "2026-12-04"
    },
-   "pdf_checked": "2026-12-04"
+   "pdf_checked": "2026-12-04",
+   "merged": [
+    {
+     "id": "f272cc91a464",
+     "date": "2026-12-04",
+     "title": "New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services",
+     "source_title": "New York DFS Launches Inquiry into Consumer-Facing Agentic AI in Financial Services",
+     "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT05MdVB5OFVkWjJnWG1zTGlsNnhBSFFwcTRqY0hvUzBtMUQ3TEVDcXBpdWhuT2x4SnFXaVEyVGt5a3BWRVU0eDF2ZGNLT2hXQkt5SkRzdTNNZkxPRzhJTGp4ZUFwM0VHd19YRTg2SWtxNHNja2NscUZXRVc2UFhTUGtxM0IxTTZpanJHV1ZOQ1J6bGJMR0I1azNQdl9aaUZ0WkxYeDZXZGpGdlVUS252ZVYwRQ?oc=5",
+     "source_name": "FF News",
+     "summary": "A U.S. financial regulator opened a formal inquiry examining autonomous AI agents deployed in consumer-facing financial services. The investigation assesses regulatory implications and consumer protection risks from agentic AI technologies.",
+     "how": "ai",
+     "anchor": "New York DFS agentic AI inquiry"
+    }
+   ]
+  },
+  {
+   "id": "62b1f9356113",
+   "date": "2026-12-03",
+   "category": "Market Data",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "هيئة المصارف الأوروبية: الذكاء الاصطناعي أصبح عنصرًا أساسيًا في القطاع المصرفي",
+   "summary": "The European Banking Authority states that artificial intelligence has become an essential element in the banking sector, reflecting mainstream adoption across operations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByTzNRTDliM2ZCazVUUVl0TGNlUXdPcTFpYWQwUWZXb0Q3R0MtQWRBNW1yZG9ELXQxYUYzaUd6WDZXWkdKa0lvalAzajc2UQ?oc=5",
+   "source_name": "بوابة روز اليوسف",
+   "source_title": "هيئة المصارف الأوروبية: الذكاء الاصطناعي أصبح عنصرًا أساسيًا في القطاع المصرفي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByTzNRTDliM2ZCazVUUVl0TGNlUXdPcTFpYWQwUWZXb0Q3R0MtQWRBNW1yZG9ELXQxYUYzaUd6WDZXWkdKa0lvalAzajc2UQ?oc=5",
+     "name": "بوابة روز اليوسف"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yckJsMjZ3QUMtdENFTVFRek1xc011c1Nka0FWUHRyV0VLbUdRTnNOTUViMW1yREllbDNKU1JxalY4Yk5jMDNEczByUE1EV0JHWUE?oc=5",
+     "name": "بوابة دار الهلال"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-03T22:15:59+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-04"
+   },
+   "pdf_checked": "2026-12-05"
   },
   {
    "id": "d71dd00e3af9",
@@ -342,6 +425,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZDlabXNJS21EWTFTOHJWSERyMlU1RWNTVzN1VEg2VVE1WWhHNjY0OWQ5a3Fvc0dqWWUzSFNudlZIaXBOSjV5ckdBYWJmWXdRZ3VOc0RZX0Fxdjh4ZWZCel9OQjRNdmNVbGtreHl3bVdzMG1GZWZVNmJoOTBWRU1GTTZ2eVJfbzl5UEwyd1NVTmRuR2xqQWozclRDVFlmUGptSjRMT3pHTEh4RU5PQ2g1M2NXQVVqWGp1R3JWU0lLRXdaeGFJYTdlblY4YVVrdlY0NjV0REs2dHNNS1YyaE9wYWFPTU9tUThkcDJ0TGRYa1MyeTJfY1ZCdjJGUnRRdkJVWEp2WEZNdE9oQkl3bEVmTmkwdmNuYmlJdDRJZ1BTaVdPakRad0p4eGw2Ty1Ba00xVFVPUEctaTRnVjg2bXk1MF9FMExYZktwZUMzd2Rn?oc=5",
      "name": "الاستاد الرياضي"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSG1SNld5OTJQYW93X2NCVWVCRmVjZTdtRFFxeEdfVXVPOXk5bmxlWUlzeXRBTjE2MmJxRFlWd1hIcWhCUk1rdzlEUC1tSjgxRnRCWmZnMXUxUkd1bDYtRVJ4S0tVRjhUd2FRek0xa2pZeVd1RWkxQS1CMUlEWUlONTVpS0VZZHRPanZjeU91aVZBNE1OajhQSy1R?oc=5",
+     "name": "Traders Union"
     }
    ],
    "language": "ar",
@@ -542,6 +629,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGwtd0JrX0RZeE5lWlZhZV9jbjlkTlhtYzU2YzAtdXB4UjlqQUxyaDBGdVNNVlU4ZVJmYUN2ZGZIYWYxczM5bkFqUnBUM3A1NGtfOWdDdHBiTVBwNlFFaTZzWk40ZUlmRmllcC1NMTkycVNKY1ZnQmtUeDRLOFhzTC1iZHFvZGliS3V6SVJmc25PUzJuSVFJTjVENDVnYmJaXzFzT3lFbVdWOFpUVU5JYThHUnNiOExtZ3N4YWhEV2Z5MUMwcUlCU0JhRjNTNVU2Um1PTVNB0gHbAUFVX3lxTE13R0ZLems0YnVQUVItTTFDU0pWWEllRXBaWG5UaFk4VldQeU5yRDZ6b2lTdHoyMXY4THlNQUFLNUd3d0FQOE1MVElyYkRsdVBCMTl0QXRZVTR3SGlKUnRZVFlOdVhGXzhqbjNTd21mYzdRaHJOeGkwai1Yc3UxX0F1cUFuSTVHTXEtN1NIcTNmdE5NRHhYb0RlU1F4RXlsYWY4N0ZhT2RjTTF4QnB4c19kVlVQU2M5SV9sMElROG92RFRhYUhpRWZzUVRUZDFLOFFVS0Y3a0RaM1BnVQ?oc=5",
      "name": "WION"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2pZUVJJLWs4UjhxYVNqb3hjYXZ3QmZQaGRpYmUzQ2Fqa2ZiMkNtRnBsQW5Ec0dYWnVQTkpCOU9kV2pNQzkwVmF5NTNqWllPV01KeHhrSGx2NXpncUN4cjRGMWxmWnhTWWhXZVNMQk1KS3NIZlVIZ09KUE1kYmtwTHJLWGhQYldfZldlUlNQWkh2OUhydlJPSkp6YUlIQ0VBYnRuTWNrOE93ZEJLa3V2OA?oc=5",
+     "name": "IBS Intelligence"
     }
    ],
    "language": "en",
@@ -1224,35 +1315,6 @@
    "pdf_checked": "2026-11-22"
   },
   {
-   "id": "cd576f9c94f5",
-   "date": "2026-11-18",
-   "category": "Case Studies & Use Cases",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "BNP Paribas scales generative AI across banking and mortgage journeys",
-   "summary": "BNP Paribas expands generative AI deployment across retail and mortgage banking processes to improve customer journeys. The case demonstrates enterprise-wide AI scaling in customer-facing operations.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkkwc2k0TklpUW9CNXk1UG9rWVdZRHpSNkJya0VGSjBlMUFKbTc5VS1rbkpQM2ZISHY4V0U1WDAzWlFUSGdrc1BsbkJYSl8yRmpvUWE5b1otVkp1RDB2Rm1NN2JyMndtajZObUQ4RFlDWG9UYVBkaXVBQVJEbDFGZzdvNzgyaTZNaDZIUGF4WElpYWdXYlYwcWZsY1lscWFf?oc=5",
-   "source_name": "The Digital Banker",
-   "source_title": "BNP Paribas scales generative AI across banking and mortgage journeys",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkkwc2k0TklpUW9CNXk1UG9rWVdZRHpSNkJya0VGSjBlMUFKbTc5VS1rbkpQM2ZISHY4V0U1WDAzWlFUSGdrc1BsbkJYSl8yRmpvUWE5b1otVkp1RDB2Rm1NN2JyMndtajZObUQ4RFlDWG9UYVBkaXVBQVJEbDFGZzdvNzgyaTZNaDZIUGF4WElpYWdXYlYwcWZsY1lscWFf?oc=5",
-     "name": "The Digital Banker"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-19T04:16:21+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-11-19"
-   },
-   "pdf_checked": "2026-11-19"
-  },
-  {
    "id": "96d8c6900a00",
    "date": "2026-11-18",
    "category": "Events & Initiatives",
@@ -1301,6 +1363,35 @@
      "anchor": "ASEAN banks"
     }
    ]
+  },
+  {
+   "id": "cd576f9c94f5",
+   "date": "2026-11-18",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "BNP Paribas scales generative AI across banking and mortgage journeys",
+   "summary": "BNP Paribas expands generative AI deployment across retail and mortgage banking processes to improve customer journeys. The case demonstrates enterprise-wide AI scaling in customer-facing operations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkkwc2k0TklpUW9CNXk1UG9rWVdZRHpSNkJya0VGSjBlMUFKbTc5VS1rbkpQM2ZISHY4V0U1WDAzWlFUSGdrc1BsbkJYSl8yRmpvUWE5b1otVkp1RDB2Rm1NN2JyMndtajZObUQ4RFlDWG9UYVBkaXVBQVJEbDFGZzdvNzgyaTZNaDZIUGF4WElpYWdXYlYwcWZsY1lscWFf?oc=5",
+   "source_name": "The Digital Banker",
+   "source_title": "BNP Paribas scales generative AI across banking and mortgage journeys",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkkwc2k0TklpUW9CNXk1UG9rWVdZRHpSNkJya0VGSjBlMUFKbTc5VS1rbkpQM2ZISHY4V0U1WDAzWlFUSGdrc1BsbkJYSl8yRmpvUWE5b1otVkp1RDB2Rm1NN2JyMndtajZObUQ4RFlDWG9UYVBkaXVBQVJEbDFGZzdvNzgyaTZNaDZIUGF4WElpYWdXYlYwcWZsY1lscWFf?oc=5",
+     "name": "The Digital Banker"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-11-19T04:16:21+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-11-19"
+   },
+   "pdf_checked": "2026-11-19"
   },
   {
    "id": "661937db6b00",
