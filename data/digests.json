@@ -1,6 +1,91 @@
 {
  "digests": [
   {
+   "id": "2026-12-05",
+   "start": "2026-11-29",
+   "end": "2026-12-05",
+   "created_at": "2026-12-06T04:07:18+00:00",
+   "counts": {
+    "news": 1,
+    "banks": 1,
+    "annual_report_items": 0,
+    "annual_report_banks": 0,
+    "studies": 16
+   },
+   "countries": {
+    "BH": 1
+   },
+   "themes": [
+    [
+     "Tech Vendor Partnerships",
+     1
+    ],
+    [
+     "Customer-Facing AI",
+     1
+    ]
+   ],
+   "partners": [
+    [
+     "meAI",
+     1
+    ]
+   ],
+   "banks": [
+    [
+     "bisb",
+     1
+    ]
+   ],
+   "top": [
+    "2618d0101a7a"
+   ],
+   "studies_top": [
+    "71d53fce7fa0",
+    "946cd0a20e7b",
+    "3babda406753",
+    "7886485a5788",
+    "b7bd09c28adf"
+   ],
+   "report_banks": [],
+   "takeaways": [
+    {
+     "text": "GCC banks are exploring AI applications in retail banking, with Bahrain Islamic Bank partnering with meAI for innovation initiatives.",
+     "ids": [
+      "2618d0101a7a"
+     ]
+    },
+    {
+     "text": "Banks globally deploy AI to detect and prevent fraud in real time, while Saudi banks accelerate adoption amid rising cybersecurity threats.",
+     "ids": [
+      "71d53fce7fa0",
+      "946cd0a20e7b"
+     ]
+    },
+    {
+     "text": "Agentic AI deployment is expanding globally, with regulatory scrutiny increasing in New York and UK Finance warning of potential bank liability for AI-driven fraud.",
+     "ids": [
+      "5103da79cb93",
+      "dc4224151a0a",
+      "d71dd00e3af9"
+     ]
+    },
+    {
+     "text": "U.S. chip restrictions are prompting banks to tighten oversight of AI data center financing decisions.",
+     "ids": [
+      "3babda406753"
+     ]
+    },
+    {
+     "text": "European banks view AI as essential sector infrastructure, while UK regulators urge preparation for AI-driven cryptography risks.",
+     "ids": [
+      "62b1f9356113",
+      "f89683a3a702"
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-11-28",
    "start": "2026-11-22",
    "end": "2026-11-28",

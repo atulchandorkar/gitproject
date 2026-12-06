@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T04:25:18+00:00",
+ "updated_at": "2026-12-06T04:07:17+00:00",
  "items": [
   {
    "id": "3babda406753",
@@ -33,6 +33,39 @@
     "checked": "2026-12-05"
    },
    "pdf_checked": "2026-12-05"
+  },
+  {
+   "id": "7886485a5788",
+   "date": "2026-12-04",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "AI in Indian Banking: How Agentic AI Is Transforming Banks",
+   "summary": "Industry analysis examines how autonomous artificial intelligence systems are reshaping banking operations and business models across the sector. The assessment covers adoption patterns and strategic implications of agentic AI for banks.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTVEXzExTDdNQ3JGdnY4TzFLVktDN0ZnMk94RnoyempyeFdZQUMzY1dNejV0QzBQMnhqT1g0VWhMNVI2UHlkUGZWekZaRk8zZ3pkZVV2SEJVTU9rYXVMak95TF85Y2d3N0VWUkxFd0hDNVloTFpRMTg3N3RZYTQtSjJBQndaU2FFUmFVSFBwTHk?oc=5",
+   "source_name": "Elets BFSI",
+   "source_title": "AI in Indian Banking: How Agentic AI Is Transforming Banks",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTVEXzExTDdNQ3JGdnY4TzFLVktDN0ZnMk94RnoyempyeFdZQUMzY1dNejV0QzBQMnhqT1g0VWhMNVI2UHlkUGZWekZaRk8zZ3pkZVV2SEJVTU9rYXVMak95TF85Y2d3N0VWUkxFd0hDNVloTFpRMTg3N3RZYTQtSjJBQndaU2FFUmFVSFBwTHk?oc=5",
+     "name": "Elets BFSI"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVktPWERVOG5OQUF2aGh0cENUVklCSmUxbEF2N2NyV1pUYTBETzU2cGtLd1FKaWhNM055YUJvTVMxOTRlSlBMSTBHQ0M0ZmlmakJVVGpqZmViWkFvN0dqN3FaaWh2ZEZjQ2tVRUhRM1dFOWtqQTNQNUE4cjRIamIxdS1JY1hBZGtMVGw0NjFWYTBkOXJSYzJfZzc2V1RtQUg1aDVrbXJtRm5VbG9Sd1ZRaWNwZG5qNUp3bTZCVFdBU240dw?oc=5",
+     "name": "Oliver Wyman"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-05T04:24:52+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-05"
+   },
+   "pdf_checked": "2026-12-06"
   },
   {
    "id": "b7bd09c28adf",
@@ -87,35 +120,6 @@
    "pdf_checked": "2026-12-04"
   },
   {
-   "id": "dc4224151a0a",
-   "date": "2026-12-03",
-   "category": "Regulation & Guidance",
-   "publisher": "UK Finance",
-   "countries": [
-    "Global"
-   ],
-   "title": "UK Finance warns banks could bear financial liability for agentic AI fraud",
-   "summary": "UK Finance alerts the banking sector that financial institutions may be held responsible for fraudulent activities committed by autonomous AI agents operating on their behalf. The warning highlights emerging legal and liability questions surrounding agentic AI deployment in banking.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
-   "source_name": "The Banker magazine",
-   "source_title": "Banks could foot the bill for agentic AI fraud, warns UK Finance",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
-     "name": "The Banker magazine"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-03T22:15:59+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-12-04"
-   },
-   "pdf_checked": "2026-12-04"
-  },
-  {
    "id": "5103da79cb93",
    "date": "2026-12-03",
    "category": "Regulation & Guidance",
@@ -160,6 +164,35 @@
      "anchor": "New York DFS agentic AI inquiry"
     }
    ]
+  },
+  {
+   "id": "dc4224151a0a",
+   "date": "2026-12-03",
+   "category": "Regulation & Guidance",
+   "publisher": "UK Finance",
+   "countries": [
+    "Global"
+   ],
+   "title": "UK Finance warns banks could bear financial liability for agentic AI fraud",
+   "summary": "UK Finance alerts the banking sector that financial institutions may be held responsible for fraudulent activities committed by autonomous AI agents operating on their behalf. The warning highlights emerging legal and liability questions surrounding agentic AI deployment in banking.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
+   "source_name": "The Banker magazine",
+   "source_title": "Banks could foot the bill for agentic AI fraud, warns UK Finance",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iY0UtelRsTXkzOU5EbDdLblAwLUtzSEtDTE95ejBmTTQtbXJodTE2d3JMTG9wcE5ob3MxZXAxRVBEeXpTNHpxSzg3QVprNldVVzZ1WER4eXZHRVNfMjA5dGNWQkNGNUlFUVZiblNlandEZGhoREptV0h3?oc=5",
+     "name": "The Banker magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-03T22:15:59+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-04"
+   },
+   "pdf_checked": "2026-12-04"
   },
   {
    "id": "62b1f9356113",
