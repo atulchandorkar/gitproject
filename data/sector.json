@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T04:07:17+00:00",
+ "updated_at": "2026-12-07T04:22:31+00:00",
  "items": [
   {
    "id": "3babda406753",
@@ -8548,39 +8548,6 @@
    "added_at": "2026-10-06T02:16:25+00:00",
    "verification": {
     "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "b737f5bab60d",
-   "date": "2025-12-05",
-   "category": "Events & Initiatives",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Islamic Development Bank Institute and Arab Monetary Fund deliver AI training for Islamic finance",
-   "summary": "The Islamic Development Bank Institute and Arab Monetary Fund conducted training programs on AI applications to advance the Islamic financial industry. The initiative supports capacity building for AI adoption in Islamic banking across the region.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SZW1vMGJJNE5vYzFpMzZmSk14TFpRNUc5T0tmY093VE9kSEtxdXd2SnFXRC1DNWJXYi1JWVNpLS1Xd0lCQ0VZbkE5RUFmX0JlQ1dFNEJFbG1tRE1KZGpB?oc=5",
-   "source_name": "SKNVibes",
-   "source_title": "The Islamic Development Bank Institute (IsDBI) and Arab Monetary Fund (AMF) Deliver Training on Using Artificial Intelligence to Foster the Islamic Financial Industry",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SZW1vMGJJNE5vYzFpMzZmSk14TFpRNUc5T0tmY093VE9kSEtxdXd2SnFXRC1DNWJXYi1JWVNpLS1Xd0lCQ0VZbkE5RUFmX0JlQ1dFNEJFbG1tRE1KZGpB?oc=5",
-     "name": "SKNVibes"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNER5SWdtaWk5Y1NIWjRhRGZxZTJGLW1fclcyNW94azRpYkZTQVBDc05xNk1iT0p5UWpNeFJNVTktWlY5bTZlV0Izcm41bGF1ZXhzeHg2cnNQUTJfVm1yZXhfekZqNDNSTUJIN2p5c3ktSWxpYzRlbFhQWEZkTXY3M0F1SVYzZnpBdWNDOU5XaDZjMDZCM2xESDRFVGZNdGp2enRLRWtNV0FPd3M4QWJCUUh0SzU0RkFvb2kyR0ZpOEl2U2lucHJQQ0V5V0hLWGVMNTZUWlA1S1ZLVmVhQWFuTGlDVEdRa2RVZWd1X3JHVWhOX3NjWTRCTjZaR1EyZTh4VjhxVTdVV3ZMQ3lTSHJjNldrRFI?oc=5",
-     "name": "Africa24 TV"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "corroborated",
     "evidence": "headline",
     "checked": "2026-10-06"
    },
