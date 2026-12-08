@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-07T04:22:31+00:00",
+ "updated_at": "2026-12-08T08:19:36+00:00",
  "items": [
+  {
+   "id": "8d8a0763955b",
+   "date": "2026-12-04",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Capital reform, tokenisation and AI reshape the UK banking landscape",
+   "summary": "Report examines how capital reform, tokenisation and artificial intelligence are transforming UK banking operations and structure. The analysis covers regulatory changes and emerging technology adoption in the sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWt4Y1hfZjBmbjRsblRhR2JJYjVVcXpiT3JyLWRjYXlHOXZuSHpGVnIyOTA0Uk5JRzJFTElzNTZPTE5Da0c3NFV2cWIwb1B2eTNyUHltWUZVTVNjUG1aZHdZdDFEYm1paE52bG5XVE42REhiNDlva3ROcTE3aDZfMlJTdGE4bnVRQXkyNzZ2cl9JaEZmZDI5ckdBYVM4dw?oc=5",
+   "source_name": "FF News",
+   "source_title": "How Capital Reform, Tokenisation, and AI are Reshaping the UK Banking Landscape",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWt4Y1hfZjBmbjRsblRhR2JJYjVVcXpiT3JyLWRjYXlHOXZuSHpGVnIyOTA0Uk5JRzJFTElzNTZPTE5Da0c3NFV2cWIwb1B2eTNyUHltWUZVTVNjUG1aZHdZdDFEYm1paE52bG5XVE42REhiNDlva3ROcTE3aDZfMlJTdGE4bnVRQXkyNzZ2cl9JaEZmZDI5ckdBYVM4dw?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-08T08:19:03+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-08"
+   },
+   "pdf_checked": "2026-12-08"
+  },
   {
    "id": "3babda406753",
    "date": "2026-12-04",
@@ -435,6 +464,45 @@
     "checked": "2026-11-30"
    },
    "pdf_checked": "2026-11-30"
+  },
+  {
+   "id": "5eb025e5e4d7",
+   "date": "2026-11-27",
+   "category": "Expert Views",
+   "publisher": "Oliver Wyman",
+   "countries": [
+    "Global"
+   ],
+   "title": "Banks must rethink their role as AI agents increasingly interact with customers",
+   "summary": "Oliver Wyman explores how the rise of AI agents in customer interactions is forcing banks to reconsider their operational models and customer engagement strategies. The analysis addresses the shifting dynamics between traditional banking roles and autonomous AI systems.",
+   "key_stats": [
+    {
+     "value": "54%",
+     "label": "would consider unfamiliar brand if AI recommended it",
+     "quote": "More than half (54%) would consider an unfamiliar brand if AI recommended it as the best match for their needs"
+    }
+   ],
+   "source_url": "https://www.oliverwyman.com/en/insights/how-personal-ai-agents-could-reshape-banking/",
+   "source_name": "Oliver Wyman",
+   "source_title": "When customers send AI agents, banks must rethink their role",
+   "sources": [
+    {
+     "url": "https://www.oliverwyman.com/en/insights/how-personal-ai-agents-could-reshape-banking/",
+     "name": "Oliver Wyman"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-08T08:19:03+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "article",
+    "checked": "2026-12-08"
+   },
+   "pdf": {
+    "url": "https://www.oliverwyman.com/content/dam/ow/uploads/2026-insights/agentic-ai-in-banking.pdf",
+    "host": "oliverwyman.com"
+   },
+   "pdf_checked": "2026-12-08"
   },
   {
    "id": "44c1dec0789b",
@@ -1731,6 +1799,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52Q210VEFzZW1wVHBVbXh3d0U3cFdkMVN0WTZHZVNkem5qUWx1X29yZktBTmloOVlOQjNkNHlqZ0o3MXZwY0Q4V0FCS2lJcV9pajNXRWw3NERfOWhlX3hkMnYyc1VKOXhCSGp3ZjlVam1EM21XYVFJ?oc=5",
      "name": "Bain & Company"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXM3MGoybkMtalIwQi1xY1FQZTg3U0Izd25YOWptZjV1bGU0SnNVNXBTSVlDVXZsUnFnczRIMWZ1Y0lJTmk4SS02RnRvY1ZyckM3RjkyZHRMQ0tsVTB0ckZPVk5TbFhJVUMzYlZOV25zb28zRXBLYzF3TEc5ZG9oSjlVNHlTSHJRVWpwNG11ZUQtWXNBV0JiZlJyU2lhamljZWJTTDhfZ1ZwcGthcUtvaXNEZTZYNGVTajNzM0VobUtPeXZDbUg2a2tDNTh2OEVEREZKWDM2LXdXY2g1ZDA5ZE44SWJ3YlpXMnhGU1R0LXZhNm9HcmtkVmR3?oc=5",
+     "name": "Bain & Company"
     }
    ],
    "language": "en",
@@ -1740,7 +1812,20 @@
     "evidence": "headline",
     "checked": "2026-11-13"
    },
-   "pdf_checked": "2026-11-13"
+   "pdf_checked": "2026-11-13",
+   "merged": [
+    {
+     "id": "9f367c6f29b9",
+     "date": "2026-11-12",
+     "title": "AI could reshape where banks make money, with market leadership positions deciding outcomes",
+     "source_title": "AI could reshape where banks make money. Market leadership positions will decide who keeps it—Bain",
+     "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTXM3MGoybkMtalIwQi1xY1FQZTg3U0Izd25YOWptZjV1bGU0SnNVNXBTSVlDVXZsUnFnczRIMWZ1Y0lJTmk4SS02RnRvY1ZyckM3RjkyZHRMQ0tsVTB0ckZPVk5TbFhJVUMzYlZOV25zb28zRXBLYzF3TEc5ZG9oSjlVNHlTSHJRVWpwNG11ZUQtWXNBV0JiZlJyU2lhamljZWJTTDhfZ1ZwcGthcUtvaXNEZTZYNGVTajNzM0VobUtPeXZDbUg2a2tDNTh2OEVEREZKWDM2LXdXY2g1ZDA5ZE44SWJ3YlpXMnhGU1R0LXZhNm9HcmtkVmR3?oc=5",
+     "source_name": "Bain & Company",
+     "summary": "Bain & Company analysis examines how artificial intelligence is transforming revenue streams and competitive positioning in banking. Market leadership positions will determine which banks maintain advantages in an AI-driven financial services landscape.",
+     "how": "ai",
+     "anchor": "Bain & Company"
+    }
+   ]
   },
   {
    "id": "ba034262a2bf",
