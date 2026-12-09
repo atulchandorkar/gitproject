@@ -1,6 +1,134 @@
 {
- "updated_at": "2026-12-08T08:19:36+00:00",
+ "updated_at": "2026-12-09T07:48:30+00:00",
  "items": [
+  {
+   "id": "e32b59d6ebfe",
+   "bank_id": "dib",
+   "country": "AE",
+   "date": "2026-12-09",
+   "title": "DIB advances AI adoption across banking operations through Microsoft and HCLTech partnership",
+   "summary": "Dubai Islamic Bank is advancing AI adoption in its banking operations through strategic collaborations with Microsoft and HCLTech.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "Strategic partnership",
+    "Microsoft",
+    "HCLTech"
+   ],
+   "partners": [
+    "Microsoft",
+    "HCLTech"
+   ],
+   "impact": "",
+   "source_url": "https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech?type=news",
+   "source_name": "DIB newsroom",
+   "source_title": "DIB Advances AI Adoption Across Its Banking Operations Through Strategic Collaboration with Microsoft and HCLTech",
+   "sources": [
+    {
+     "url": "https://www.dib.ae/about-us/news/2026/12/09/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-and-hcltech?type=news",
+     "name": "DIB newsroom"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-09T07:44:12+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "article",
+    "checked": "2026-12-09"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "750c49de5757",
+   "bank_id": "nbb",
+   "country": "BH",
+   "date": "2026-12-08",
+   "title": "NBB Group staff build AI solutions for real banking challenges",
+   "summary": "National Bank of Bahrain's staff are developing AI solutions to address real banking challenges.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations",
+    "AI Skills & Talent"
+   ],
+   "tags": [
+    "AI solutions",
+    "Banking operations"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbTJsYkRpUW9uTVJQcVcxcU9HWWpkQmJZV0h6VEt0ZU91dlhCanFLR19Odmx4ZDVVYkpINUdYVTdtbDJ1VnBrWXA4STRCWEpqSXk5eHRWOXVXb3ZTcm03azlmMnh0UUNQbWhSWVBhNk9CSk5waE42R3o0ZDMxaEVKS0RUa0NremtCZ0VBZWN4WnRHYjlWdm5DZGFkQzBmSjFONFFuR3NrUlQ?oc=5",
+   "source_name": "Gulf Daily News (Bahrain)",
+   "source_title": "Bahrain Business: NBB Group staff build AI solutions for real banking challenges",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbTJsYkRpUW9uTVJQcVcxcU9HWWpkQmJZV0h6VEt0ZU91dlhCanFLR19Odmx4ZDVVYkpINUdYVTdtbDJ1VnBrWXA4STRCWEpqSXk5eHRWOXVXb3ZTcm03azlmMnh0UUNQbWhSWVBhNk9CSk5waE42R3o0ZDMxaEVKS0RUa0NremtCZ0VBZWN4WnRHYjlWdm5DZGFkQzBmSjFONFFuR3NrUlQ?oc=5",
+     "name": "Gulf Daily News (Bahrain)"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOEhLU241TjVjSFo2OURJaF9TM3BmQ3hDem5lQzYyQVFUTENFaUstMXF0NzB1dDI2NkxxelJjeG9YYnhPLTBqQ1Y4TXB4QzJrUDlTa0JMS0I1UGpxQTI0a1lfNzhkVlBfem5GUDJXQzh5YkNHZVVYd1hLcmFNTTFLbnB2SFo5WjNaYlJn?oc=5",
+     "name": "Al-Bawaba"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-09T07:44:12+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "e1d7c926e891",
+   "bank_id": "cbb",
+   "country": "BH",
+   "date": "2026-12-08",
+   "title": "Central Bank of Bahrain Supports AI Deployment in Financial Services",
+   "summary": "The Central Bank of Bahrain supports the use of artificial intelligence in financial services.",
+   "category": "AI Regulation & Policy",
+   "topics": [
+    "AI Regulation & Policy",
+    "Fraud, Risk & Compliance"
+   ],
+   "tags": [
+    "Regulatory support",
+    "AI in fintech"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNMENiUm0zNmtvSFpFQW9UQ2lVYVp6ZncxUGFuYVliUkRjeDZIOXBQalJuU0RGNl9HSVZJcWZ0YXplRVRKUkVMejVKQUZ5UzlQVjZ1TXVzMEVfRUg2M05uRHllVE5MR1pXVXVXVU9hRWJvZ1pwYWRkbUtnbzdfZ3hDa0dTNVdtVk9leFEyUkxtRnBFQUlHNTFtRURQbUtyZ0JLSzh4Q2tYZVk3b1pham1wQzJHZU5hMG5JeHpwTDdwQk55UHZGQVFpRVIzdmdScDJMT0pWQTU1bVVxRWJjenBLOFBOdGx4bURVSGYzd3pEVEVXaXVqVDRhS1VlcmllU1BDSFFadWdBTlNrM1U3NzZwR0t6NmpOWHFfUjMyanVrcnFBeUh1Y2djXzZja1JxTFdJY1liekJzZm9FVE9IN2xjWFZTZTEzTTBHNFY2NGRLa0dnZlAyUDBqbW5uaDJFR19KRTh3T3FLQmRESWRHaXhMSzdtbnZCdlpOanNVZlBpUVRGbnRMR0Q5VDA5ZF85MmVJRkVSRVF6cmNRelJFSU00RXppVUpMSFdjOV9tVGctaERjY3g3Y3lrMUlWbmVkSk5iaDhfQnY2THpnUHZUeWhuRzRSRHJlXzRub3lfZWk1OGVycjVNZnpidXliMjNYTDZhN1RTaTg0Q1loc3EzUmo0Mmg1eEw5dVFPb3JWZWdQdF83UHhqOXJQdEhHaC1tOEZfR1pLakU1djlmVTFyWmc?oc=5",
+   "source_name": "مباشر",
+   "source_title": "مصرف البحرين المركزي يدعم توظيف الذكاء الاصطناعي في الخدمات المالية",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNMENiUm0zNmtvSFpFQW9UQ2lVYVp6ZncxUGFuYVliUkRjeDZIOXBQalJuU0RGNl9HSVZJcWZ0YXplRVRKUkVMejVKQUZ5UzlQVjZ1TXVzMEVfRUg2M05uRHllVE5MR1pXVXVXVU9hRWJvZ1pwYWRkbUtnbzdfZ3hDa0dTNVdtVk9leFEyUkxtRnBFQUlHNTFtRURQbUtyZ0JLSzh4Q2tYZVk3b1pham1wQzJHZU5hMG5JeHpwTDdwQk55UHZGQVFpRVIzdmdScDJMT0pWQTU1bVVxRWJjenBLOFBOdGx4bURVSGYzd3pEVEVXaXVqVDRhS1VlcmllU1BDSFFadWdBTlNrM1U3NzZwR0t6NmpOWHFfUjMyanVrcnFBeUh1Y2djXzZja1JxTFdJY1liekJzZm9FVE9IN2xjWFZTZTEzTTBHNFY2NGRLa0dnZlAyUDBqbW5uaDJFR19KRTh3T3FLQmRESWRHaXhMSzdtbnZCdlpOanNVZlBpUVRGbnRMR0Q5VDA5ZF85MmVJRkVSRVF6cmNRelJFSU00RXppVUpMSFdjOV9tVGctaERjY3g3Y3lrMUlWbmVkSk5iaDhfQnY2THpnUHZUeWhuRzRSRHJlXzRub3lfZWk1OGVycjVNZnpidXliMjNYTDZhN1RTaTg0Q1loc3EzUmo0Mmg1eEw5dVFPb3JWZWdQdF83UHhqOXJQdEhHaC1tOEZfR1pLakU1djlmVTFyWmc?oc=5",
+     "name": "مباشر"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-09T07:44:12+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "2618d0101a7a",
    "bank_id": "bisb",

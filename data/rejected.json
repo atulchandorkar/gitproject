@@ -2428,5 +2428,23 @@
   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcUJYdktwTC15VXJHM0YyZWFxVGt1Yk1GY002S1YwM1ZWTjVhZ2tPM2Q1dkxabl9OQXdMS0RTWUE1QTFqanJfSV9qZTdidGdRVk9PODNCd0JIZHZ0MmFpczM1eFJZVi00NjQxc01iOFdHSEN1V1R6a0QzdDJWZEJpc0dLT04weTE0dHZJZHpvOFJuaC1NVTRmajVRalZMc0ZjQ0I3WTBwWWFVWUpwYkE?oc=5",
   "source": "Citywire",
   "reason": "fact-check: The summary claims the appointment 'indicates the bank's prior involvement in AI innovation leadership' but the evidence only shows an ex-employee was hired by another company; it does not support claims about Emirates NBD's own AI activities or leadership."
+ },
+ {
+  "checked": "2026-12-09",
+  "bank_id": "cbuae",
+  "date": "2026-12-08",
+  "title": "الإمارات تنظم استخدام الذكاء الاصطناعي في العمل الحكومي",
+  "source_url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxPS0w1THNDek90c0pTOUdiand0VTdYc2ZWOEY1aUR0SlM0NDZDaTNhSzhsVXJpZGN3RzE4Wkk2TWYxVmpxQnc0SlQ1WktDRTk1bDR0VWo1Rk1tSTRwUk05TFJTX1dJNHg0Q2s3QWpibTZ2c1d6OVpoUnJOeUF3emtic3prX3FUeU4yVnhlUDhQbmpWLThiVmhfbjU1NkJKR19aNng2WEpQX0NnNFFfZVZUdlhidnhza29oQjdzSjBWcVV6WWlrdUFpUUZjN1gxbFhlaGpyQkZKX0VHSy04Mjh4U2pzcW9MdTUtNUlOQ1dIcFhwcXBPLWYwbEo0Z0R5bzdta2llZ3dXMGRsckVrWFd1NmhLSGg3YnowX0xoVERrMktMT0FIcEZsSUJGZS1LS0RFZG1VbzM2eHNOMERTSHk0NFBIVHkyVERjVGdsOVItclVDSXVZQUl4aUVRVUsxMm5YSENxV2VyWTlkZVNWbGhSVERQMTZhbFFyXzNxaG1hbnlDR0RmOUQ3MjRVZjZ3QTRPQzhkRGdSS3RkR1ZEWDlpRlZ1c1JyclIzdEpEbTNMTTBIYW0xdGRteDNUV0hmTUNoeTFNLWNtT18taWxhODdlOUNXdzdUbFZIaGtj?oc=5",
+  "source": "مباشر",
+  "reason": "CBUAE is not named in the source"
+ },
+ {
+  "checked": "2026-12-09",
+  "bank_id": "mashreq",
+  "date": "2026-12-08",
+  "title": "Vipul Kapur, Head Of Private Banking, Mashreq: The Rise Of AI-Powered Wealth Advisory In Private Banking",
+  "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeHdISEJsUC1YYW9QOERwVU5PUHVDS3VIYWpJNDl1T2NvbTdoMnRZOFBtNjBhQlV2aWUwc0FUSHY0RTRMNXF1dHVtOEZYU3BTYnNSOGFoMjBPNHBoRlgyeFNmTUE1VGVjZ2otU3hObmpEc2g3My1sZmE3dXhwc0hGU19ndGVpQjdKSXZvM3R1RlVnaUZzMUdmMzdiMGpKX1owcFd1NnQ4bFRMZWZ3b1Q5cWU4MWlEdDRDTWtqaUlWTkE1dnd4SzNJb29iVUc4RmRRa3BjM1AyRzdkRTlXZFRjQ1dEcGJUZw?oc=5",
+  "source": "Forbes Middle East",
+  "reason": "fact-check: Evidence is a headline only mentioning an executive discussion topic; no evidence Mashreq itself is deploying or developing AI-powered wealth advisory."
  }
 ]

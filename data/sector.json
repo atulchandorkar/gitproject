@@ -1,6 +1,122 @@
 {
- "updated_at": "2026-12-08T08:19:36+00:00",
+ "updated_at": "2026-12-09T07:48:30+00:00",
  "items": [
+  {
+   "id": "3b104e726a07",
+   "date": "2026-12-08",
+   "category": "Expert Views",
+   "publisher": "Oliver Wyman",
+   "countries": [
+    "Global"
+   ],
+   "title": "Retail banking consulting for profitable growth in an AI era",
+   "summary": "Oliver Wyman provides consulting insights on how retail banks can achieve profitable growth by leveraging artificial intelligence. The analysis addresses strategies for integrating AI into retail banking operations for competitive advantage.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURWZEZGYTNvSWFKLWtSY1RXRnZMY1J1MFhaTjhIQVZmbVlhQ0YtWDZzcVUwWVJhcDhPclJ1SnlCbjhuLWk0aWVsRzV2bUItRE0tNGNXMmNLMmNYLS05QVFSczBWXzduVm1xUmlkQUNMZThtRG5ZYVpGVmQ0a0g4cmpB?oc=5",
+   "source_name": "Oliver Wyman",
+   "source_title": "Retail banking consulting for profitable growth in an AI era",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUURWZEZGYTNvSWFKLWtSY1RXRnZMY1J1MFhaTjhIQVZmbVlhQ0YtWDZzcVUwWVJhcDhPclJ1SnlCbjhuLWk0aWVsRzV2bUItRE0tNGNXMmNLMmNYLS05QVFSczBWXzduVm1xUmlkQUNMZThtRG5ZYVpGVmQ0a0g4cmpB?oc=5",
+     "name": "Oliver Wyman"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-09T07:48:08+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "pdf_checked": "2026-12-09"
+  },
+  {
+   "id": "011f4767ec41",
+   "date": "2026-12-08",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Do banks' cybersecurity spending keep pace with artificial intelligence-driven attacks?",
+   "summary": "Banks face questions about whether their cybersecurity spending is sufficient to counter AI-enabled attacks. The analysis examines the adequacy of defensive investment against new threats.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPT0hMbEZpdFgxQTJTeWhLS2ZTcXNlMXFzTUVSYVFqLV9oZGE1S1FQUzZMMkxBOUpvZ0xmeHhMVmVEZXVINldyeEFBblhsdHIzeVVTeV9kLUcyUVJjUVFEVVJYZ2lXRUdDRnFmUWMyOG41ODgtX0VZcGY1bjFvMnJBMlBtaTF6Y2R4eFNpNVVNSGpJYXFzUUJOZ2gtb1FJTFRub0pCLVMzMFFXOS1LdlNBTWFnNHFUa1N5eXV4dHVyWkxJWENJMXBvcFlaZTJHQkNCRXdKcWtZS0Q2QkthbEhRWXcxUzltVzFfb25JUHlDNjFqc214bU5XcjJUNTZDTXRsUV9EMlhmQkNWLUZodFdaa2VHLVJvV2VaU2o0SlEzc2FJN25wS3pNN0I2N0ZKY180R19MWUdPd0RfYlVjUDlDQjludTVCN0VmMFlTTG1oTlcwVFR5ZnpRM2pnZmtKa3Mwa1JMU3hZT3pjb1VhMHJ0d1Y4R0dRcDl4N01nNG9fMklfelNSd3ZscWRoOGZnSzVZMGpFSnNNZTBTS1hBSmJKNWFrOTVtMXlzNWwzZG5lQnJnaDhkTEZpV052dF80ZmJrT2tBNWtHQmtHeUdwQ1lwRGJtOFBYVnpEbG9tS0Zkb1VodGNramNjclYtNG9xcmVCTGdVOVNMMEZZSm9HMTlkbXpiMTc3R2ZQZUNub0FQM0tQUXd5QUtXU2JiSjloQjctVVE?oc=5",
+   "source_name": "CNN الاقتصادية",
+   "source_title": "هل يواكب إنفاق البنوك على الأمن السيبراني هجمات الذكاء الاصطناعي؟",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPT0hMbEZpdFgxQTJTeWhLS2ZTcXNlMXFzTUVSYVFqLV9oZGE1S1FQUzZMMkxBOUpvZ0xmeHhMVmVEZXVINldyeEFBblhsdHIzeVVTeV9kLUcyUVJjUVFEVVJYZ2lXRUdDRnFmUWMyOG41ODgtX0VZcGY1bjFvMnJBMlBtaTF6Y2R4eFNpNVVNSGpJYXFzUUJOZ2gtb1FJTFRub0pCLVMzMFFXOS1LdlNBTWFnNHFUa1N5eXV4dHVyWkxJWENJMXBvcFlaZTJHQkNCRXdKcWtZS0Q2QkthbEhRWXcxUzltVzFfb25JUHlDNjFqc214bU5XcjJUNTZDTXRsUV9EMlhmQkNWLUZodFdaa2VHLVJvV2VaU2o0SlEzc2FJN25wS3pNN0I2N0ZKY180R19MWUdPd0RfYlVjUDlDQjludTVCN0VmMFlTTG1oTlcwVFR5ZnpRM2pnZmtKa3Mwa1JMU3hZT3pjb1VhMHJ0d1Y4R0dRcDl4N01nNG9fMklfelNSd3ZscWRoOGZnSzVZMGpFSnNNZTBTS1hBSmJKNWFrOTVtMXlzNWwzZG5lQnJnaDhkTEZpV052dF80ZmJrT2tBNWtHQmtHeUdwQ1lwRGJtOFBYVnpEbG9tS0Zkb1VodGNramNjclYtNG9xcmVCTGdVOVNMMEZZSm9HMTlkbXpiMTc3R2ZQZUNub0FQM0tQUXd5QUtXU2JiSjloQjctVVE?oc=5",
+     "name": "CNN الاقتصادية"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-09T07:48:08+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "pdf_checked": "2026-12-09"
+  },
+  {
+   "id": "918b01854493",
+   "date": "2026-12-07",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Bank for International Settlements welcomes decline in AI stocks as healthy market development",
+   "summary": "The Bank for International Settlements comments on the correction in AI equity valuations, viewing it as a positive development for market maturity. The perspective reflects on how market cycles affect AI investment in financial services.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNbTNFYzdtbU84RUpfMk45SjZkand5OE8xaEZxQklZdElydWpEMnNtMnhaeEVtam90bGhSZHpXOVFDYjQ3VzN5VjB5YWUtMk9maTlrR0pQbDgwR2tZYWRYYUFueEh0ZGtTbWdPc0dPVlBybjdDQkRScW5acnQwMHpyR1VSRDV5LTZEZFlEYk5pSEFpcGVwaTRVOUl6dUdlZXBQeVhoRzk4S0o1VEZjblEwTGlqTnRGbjNyQ1E5bkdKejJ6b1NaaVJYaV9tZXQ1czdtVkxIQU1RWmtYOWdHX0R3MHhFN05laUs3d09lS2pXV1pic0pfcm44cXZ1am9WQ3EzMTRfUWljY1RtcFdXNHRIbzB1a0xJMkZxTTBIOGRLSzZlM3hXVlgwc3g2MC1tN3NkdmltWWhVNzMwX3BRR21Pb1dpUXYwb1dXOVBZVHZ6X0tMUFNoM3JvX25xYVA0ZVFnOTVXT0NYWm1sUHlaczZabFM4ZmhfLVlEU2tnRHdtOTRNQW5zTUNwOF9ucEMxZVJvMEc4Qnh0YXVYZzJFSUppYnVmRXUxUm9GbkNNYXRSLUxzQThBSU0zM3dUdTF4N1hTM2VsUnhGSERrTDJVYk9nOHJzaVgtR2NtVmtUMGdRQUZKZExMT24zX1IwSHhOWVFSVU1HbDBjX1ZDTUN0bzgwS2tVanh0S0tYWWt2MEVZSWxkajNiMG9RZlRDbVpmZUFPeXp6WFdOel92eVpETlFjbjdnYlJjeGQ5dWpJVlV0MEJyRTVneWJrdjhBN1Z0SjA?oc=5",
+   "source_name": "CNBC عربية",
+   "source_title": "بنك التسويات الدولية يرحب بتراجع أسهم الذكاء الاصطناعي: تطور صحي للأسواق",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNbTNFYzdtbU84RUpfMk45SjZkand5OE8xaEZxQklZdElydWpEMnNtMnhaeEVtam90bGhSZHpXOVFDYjQ3VzN5VjB5YWUtMk9maTlrR0pQbDgwR2tZYWRYYUFueEh0ZGtTbWdPc0dPVlBybjdDQkRScW5acnQwMHpyR1VSRDV5LTZEZFlEYk5pSEFpcGVwaTRVOUl6dUdlZXBQeVhoRzk4S0o1VEZjblEwTGlqTnRGbjNyQ1E5bkdKejJ6b1NaaVJYaV9tZXQ1czdtVkxIQU1RWmtYOWdHX0R3MHhFN05laUs3d09lS2pXV1pic0pfcm44cXZ1am9WQ3EzMTRfUWljY1RtcFdXNHRIbzB1a0xJMkZxTTBIOGRLSzZlM3hXVlgwc3g2MC1tN3NkdmltWWhVNzMwX3BRR21Pb1dpUXYwb1dXOVBZVHZ6X0tMUFNoM3JvX25xYVA0ZVFnOTVXT0NYWm1sUHlaczZabFM4ZmhfLVlEU2tnRHdtOTRNQW5zTUNwOF9ucEMxZVJvMEc4Qnh0YXVYZzJFSUppYnVmRXUxUm9GbkNNYXRSLUxzQThBSU0zM3dUdTF4N1hTM2VsUnhGSERrTDJVYk9nOHJzaVgtR2NtVmtUMGdRQUZKZExMT24zX1IwSHhOWVFSVU1HbDBjX1ZDTUN0bzgwS2tVanh0S0tYWWt2MEVZSWxkajNiMG9RZlRDbVpmZUFPeXp6WFdOel92eVpETlFjbjdnYlJjeGQ5dWpJVlV0MEJyRTVneWJrdjhBN1Z0SjA?oc=5",
+     "name": "CNBC عربية"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-09T07:48:08+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "pdf_checked": "2026-12-09"
+  },
+  {
+   "id": "10e99e0b5c3b",
+   "date": "2026-12-04",
+   "category": "Expert Views",
+   "publisher": "The Asian Banker",
+   "countries": [
+    "Global"
+   ],
+   "title": "How should banks measure the returns on agentic AI investment?",
+   "summary": "The Asian Banker discusses how banks should measure returns on agentic AI investments. The analysis helps banks evaluate the financial impact of their AI agent deployments.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDMwdmRORE1EazVxd0tCb3lPUTBfSkV2bXcwN0JQcmV0ZVpObHN4dkUzc2VDUW5WQkxlZW9QbTZqbW93YTk3Vkc4TnNhN0I5U3ljcE0wZUdobmFsSkx5NW95cjVzMVZfVEZnZlBMUDBGXzBKWEtIMXVKcGs3ajg2MGs0ZlFFN1QyWkQ2cDZTT08yS2oxMkt5Y2NUNGNwbnZQSFBLeUp1V1QxOGlMT3lGU1RnWQ?oc=5",
+   "source_name": "The Asian Banker",
+   "source_title": "How should banks measure the returns on agentic AI investment?",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDMwdmRORE1EazVxd0tCb3lPUTBfSkV2bXcwN0JQcmV0ZVpObHN4dkUzc2VDUW5WQkxlZW9QbTZqbW93YTk3Vkc4TnNhN0I5U3ljcE0wZUdobmFsSkx5NW95cjVzMVZfVEZnZlBMUDBGXzBKWEtIMXVKcGs3ajg2MGs0ZlFFN1QyWkQ2cDZTT08yS2oxMkt5Y2NUNGNwbnZQSFBLeUp1V1QxOGlMT3lGU1RnWQ?oc=5",
+     "name": "The Asian Banker"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-09T07:48:08+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-09"
+   },
+   "pdf_checked": "2026-12-09"
+  },
   {
    "id": "8d8a0763955b",
    "date": "2026-12-04",
