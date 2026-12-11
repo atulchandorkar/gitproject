@@ -1,6 +1,103 @@
 {
- "updated_at": "2026-12-10T11:25:22+00:00",
+ "updated_at": "2026-12-11T12:09:44+00:00",
  "items": [
+  {
+   "id": "bbd19349df3c",
+   "date": "2026-12-11",
+   "category": "Market Data",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Rogo raises $400m for financial services AI OS",
+   "summary": "Rogo raised $400 million for a financial services AI operating system. The funding reflects investor confidence in AI infrastructure for banking and financial services sectors.",
+   "key_stats": [
+    {
+     "value": "$400m",
+     "label": "Capital raised by Rogo",
+     "quote": "Rogo raises $400m for financial services AI OS"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlpsaTNJSllUdEw2Zl9OTExUX3BDZGRNMkl2dHlXdFBBRXcyTU9VVjlFall1RmVRRlJGYWkwMjdadmJNOE9uVkdQOUI3LVdMVDk5Nm4yTGhWelZEQkdnektuWDdjajdkWi1UZEFQLVFzS2x2QjU4XzNlWXd4cTVXaUtqMktBT1VDSEgzSVlFWXhkdw?oc=5",
+   "source_name": "Finextra Research",
+   "source_title": "Rogo raises $400m for financial services AI OS",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTlpsaTNJSllUdEw2Zl9OTExUX3BDZGRNMkl2dHlXdFBBRXcyTU9VVjlFall1RmVRRlJGYWkwMjdadmJNOE9uVkdQOUI3LVdMVDk5Nm4yTGhWelZEQkdnektuWDdjajdkWi1UZEFQLVFzS2x2QjU4XzNlWXd4cTVXaUtqMktBT1VDSEgzSVlFWXhkdw?oc=5",
+     "name": "Finextra Research"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:09:16+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "pdf_checked": "2026-12-11"
+  },
+  {
+   "id": "d8f3949b304b",
+   "date": "2026-12-11",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "ECB Vice-Chair warns of triple challenge from AI and quantum threats",
+   "summary": "A senior European central bank official warned that artificial intelligence and quantum computing pose coordinated risks to banking stability. The statement calls for urgent action to address converging technological threats.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDNSTmpGVUMxY010aHNCNVpXemgzODlEbGYwS2M2YnI5RGdUR0ZzUTBEc1JXLWx3OFNteWF4M2k3YlRoYWRnbEJJOWc1aG1BM0Z1WUhobnhJSEF1YzNLTDhDT0NqSzRVNTRGWDYzQ1JwS2xRanVKTXQ0QWFQZThLUHN0YmtsajhxOEowMkY3WFc0WllvaFNDRlB0UFk5ME9VOVE?oc=5",
+   "source_name": "FF News",
+   "source_title": "ECB Vice-Chair Warns Banks: AI and Quantum Threats Demand Urgent 'Triple Challenge' Response",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcDNSTmpGVUMxY010aHNCNVpXemgzODlEbGYwS2M2YnI5RGdUR0ZzUTBEc1JXLWx3OFNteWF4M2k3YlRoYWRnbEJJOWc1aG1BM0Z1WUhobnhJSEF1YzNLTDhDT0NqSzRVNTRGWDYzQ1JwS2xRanVKTXQ0QWFQZThLUHN0YmtsajhxOEowMkY3WFc0WllvaFNDRlB0UFk5ME9VOVE?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:09:16+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "pdf_checked": "2026-12-11"
+  },
+  {
+   "id": "a0edf96dc134",
+   "date": "2026-12-10",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank issues AI framework for financial sector",
+   "summary": "India's central bank released a comprehensive AI framework governing financial institutions as adoption grows. The guidance signals intent to develop formal regulations managing AI risks.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbUhncURERUo1alZGc1M1S2oxZ2hDLWRKclAtWkdfZXFfdW1paFFBeDN6TzJjQUNPSjJmM3Z6YU5GNDM3RklTVnI1MnBnMHBXRWRJNjhYYUM0ZnRBQjdJb3owVG5IQ1dkTm5BV1ZwcWFhM04xRVR0TjF1cmdmQWI0Q2hfRk11U1hGeVNjVW52ZUdiWG9TVTFBRU1IRE9FbTc0TktnSmlXaDlDWkZ1UmJhOHRjZWllNUxYV19TckNweW9IYl9lZUE5am94MkVQeVlDTUNPaGxjUWhOajg?oc=5",
+   "source_name": "ANI News",
+   "source_title": "RBI issues AI framework for financial sector, signals possible regulations as adoption grows",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbUhncURERUo1alZGc1M1S2oxZ2hDLWRKclAtWkdfZXFfdW1paFFBeDN6TzJjQUNPSjJmM3Z6YU5GNDM3RklTVnI1MnBnMHBXRWRJNjhYYUM0ZnRBQjdJb3owVG5IQ1dkTm5BV1ZwcWFhM04xRVR0TjF1cmdmQWI0Q2hfRk11U1hGeVNjVW52ZUdiWG9TVTFBRU1IRE9FbTc0TktnSmlXaDlDWkZ1UmJhOHRjZWllNUxYV19TckNweW9IYl9lZUE5am94MkVQeVlDTUNPaGxjUWhOajg?oc=5",
+     "name": "ANI News"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdDBMbHc0WlhERXFac3EyUzFkX1RCaXN4Y2ttdlM5SWF4a2tyck1NZC1aZmthVEhCWHQxUnVXVG80bEd4ZXlNUmFPTTg5SFFETDFoYTBCTC1KMnh1bVktRnp3Nmh3UXRNMkM4UHhoanlRRlhJaHR3Q3ZJU3ZpLUNLV2w1ckVVMnBSMF9DS0M5ckpPZVJTMW53QjFKOVlyeFpNUFZwTGd2b3N6ck5SaU1YbHlyLVNKT3A5QUVmZDFNSzBLS0Y1d1NENXZIRkVvaXhJcjV6R2JB0gHjAUFVX3lxTFAtakdPMlVaX00wY0JDM3FmRlk3SHUxRmYxZWllNHNjNk9mRE9uSTZ5VHZfUXZ0QjRaMW9uTGV0eHJnMzNnZmhCLVVWWVdkSE5sU01BcVFRUFJSQWVQVUZXOGVkUGNiM3RuUmZXbktyWE1sWnlleUFzal9nOThvUVhLcXpzd2hOYnRiUVdlYVZ2T3k0S19tRzFtNTFaS0VDWkMwaFZCeXBhY1hWLVZqTVVXX0xhX3I0RGItVVJSb0x0U0pnak4zd2lrN1hvRWlHSUlzWUpOM015SHFreTNDM1hPazFR?oc=5",
+     "name": "Fortune India"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:09:16+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "pdf_checked": "2026-12-11"
+  },
   {
    "id": "72ced5571047",
    "date": "2026-12-10",
@@ -89,6 +186,35 @@
    "pdf_checked": "2026-12-10"
   },
   {
+   "id": "eba50ef130f1",
+   "date": "2026-12-08",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Deutsche Bank partners with AlphaSense on AI research",
+   "summary": "Deutsche Bank and AlphaSense signed an AI research collaboration to advance analytical capabilities. The partnership aims to deploy AI technologies in financial analysis and decision-making.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczNyX3REdkJLcnQzWURVRFUxZWNnczM4aTBRRzhiZldRZFhsd3B0MkhVUjNlUjh4bU1nUlE3QWpRMEdsb1J2Sm9kZEFHY1k2YXNWWXBURmJyZ3dwa0FEeHU2OFJsR2RMSkJPLUNJd2lNdDVXTXhxZjNYSVZqOV8tZjloVG9WVVdES2d2UmQxaUJtM2RGS2dsdWg2LXFsRTQ?oc=5",
+   "source_name": "The Paypers",
+   "source_title": "AlphaSense signs AI research deal with Deutsche Bank",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczNyX3REdkJLcnQzWURVRFUxZWNnczM4aTBRRzhiZldRZFhsd3B0MkhVUjNlUjh4bU1nUlE3QWpRMEdsb1J2Sm9kZEFHY1k2YXNWWXBURmJyZ3dwa0FEeHU2OFJsR2RMSkJPLUNJd2lNdDVXTXhxZjNYSVZqOV8tZjloVG9WVVdES2d2UmQxaUJtM2RGS2dsdWg2LXFsRTQ?oc=5",
+     "name": "The Paypers"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:09:16+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "pdf_checked": "2026-12-11"
+  },
+  {
    "id": "3b104e726a07",
    "date": "2026-12-08",
    "category": "Expert Views",
@@ -145,6 +271,35 @@
     "checked": "2026-12-09"
    },
    "pdf_checked": "2026-12-09"
+  },
+  {
+   "id": "32276964258d",
+   "date": "2026-12-07",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "How a major Australian bank built agentic data lineage with AI",
+   "summary": "Commonwealth Bank of Australia deployed AI agents to manage data lineage across its systems. The solution demonstrates practical implementation of autonomous AI in banking infrastructure.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5",
+   "source_name": "Amazon Web Services (AWS)",
+   "source_title": "How Commonwealth Bank of Australia built agentic data lineage | Amazon Web Services",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5",
+     "name": "Amazon Web Services (AWS)"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:09:16+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "pdf_checked": "2026-12-11"
   },
   {
    "id": "653dc974de5b",
@@ -8826,39 +8981,6 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzYxeXNNZS1EMHZfNDR2dmo3Wk5UQTZFLXdPS3ozcXNsOGdJZjN2WDE3MThPUFRuZU1CTEtlSDFRLXpuOUppZDlPUWhtYjVCdWhlVEFueDlTZGdOajBoVUZsYWpiLWowUTljUGhuNF9WTkw2dm5iX1RrQ2xPOFlSYXhxUzBLWld4QzJRY183VTlObGY4Y1E4Y2tOUmJQSWRQRmtiSHduRWRDSVlWOW5wOER0VQ?oc=5",
      "name": "Bloomberg.com"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "00111d1493e6",
-   "date": "2025-12-09",
-   "category": "Expert Views",
-   "publisher": "Reuters",
-   "countries": [
-    "Global"
-   ],
-   "title": "US bank executives forecast AI productivity gains and employment impacts",
-   "summary": "US bank executives expect AI to boost productivity while acknowledging potential job reductions. The views reflect industry consensus on AI's transformative impact on banking employment.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2FMcFhFc3FaQjRTTlBpOGM5bzdNQlRfNTVfWlBMVWx0dzhxalZoUmllb0dSVDR2S2pNWnAzbUJ3YmFpOWI0U1duVFA3M2RYMUtCWTZsT2ZSZjFUNTM1Z2V1NzM3OW5GcEZXRkZZbG9yLS1TM1loWEEtVkcwZFhuVlNTMUg4NUxaQ3hib29vRTEwd2JLMXV1WHRPcG10OVdaZGxSZG8xT2FORVFBdUpLOA?oc=5",
-   "source_name": "Reuters",
-   "source_title": "US bank executives say AI will boost productivity, cut jobs",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2FMcFhFc3FaQjRTTlBpOGM5bzdNQlRfNTVfWlBMVWx0dzhxalZoUmllb0dSVDR2S2pNWnAzbUJ3YmFpOWI0U1duVFA3M2RYMUtCWTZsT2ZSZjFUNTM1Z2V1NzM3OW5GcEZXRkZZbG9yLS1TM1loWEEtVkcwZFhuVlNTMUg4NUxaQ3hib29vRTEwd2JLMXV1WHRPcG10OVdaZGxSZG8xT2FORVFBdUpLOA?oc=5",
-     "name": "Reuters"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdUhyR1puN0VQdmNHOWh4VloxMXBKN3FybTFHS01wa0JfNEpHZ1ZXcHdnS0MySEVYQVRkQ1ZQcks3dmo0Y3dqSnAyb21sWF9uMUR2cXY0RE9iUGdtUlBwQnNjMWF2Tm9zMzRRSnhFVG02ZGtkY1otcTJNd0xxNGcyZmRvLTNnY1E3d0hJMWR3ZzFnODA0N28wX1RXV0VsU0dMU2c4Rm1WalowWWhsU0NtdHRsdHJrMDJNSnQtVjhqbXFHYTVyOFlWME1lakFzeHV6djVVeWF3aTVmQVZDZUVR0gHkAUFVX3lxTFBnVVhId1h6cWNGTGdYZmg5OVFaTjExc3ZXc0NuaXNrUE9GcFZqQUpnaExMamdRckFrc1BMQWJnU2lITGZPRGZ1eHY4UkhPeUNqaFBlbHRJZTFuNkwyMndUaHdLd1lpQzdhNWM0YWZVcEg1cTRtcG1HR1FKU19MSldYRmhBR3RWN2trbGI3ZHVldVJ5R1g3aGtScEJ5M1VVcF9pdzVIdk9ZanhLTUhkV0VnQkFjSEFnZEJSLWF4UnBxZHdRWWVTMm91MkNXWkNZVGU3TmtQeXYxQU9sWXNJMzB5d2kweQ?oc=5",
-     "name": "ET Enterprise AI"
     }
    ],
    "language": "en",

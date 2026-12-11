@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-10T11:25:22+00:00",
+ "updated_at": "2026-12-11T12:09:44+00:00",
  "items": [
+  {
+   "id": "ca798d93724d",
+   "bank_id": "boubyan",
+   "country": "KW",
+   "date": "2026-12-10",
+   "title": "Boubyan Bank Celebrates AI Programme Graduates with Microsoft Certification",
+   "summary": "Boubyan Bank is celebrating graduates of its artificial intelligence programme who have earned Microsoft certification.",
+   "category": "AI Skills & Talent",
+   "topics": [
+    "AI Skills & Talent"
+   ],
+   "tags": [
+    "AI training",
+    "Talent development",
+    "Microsoft"
+   ],
+   "partners": [
+    "Microsoft"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zdVQybUhTN0Vid2t0NHRMaldHOVZWQXpOTEVveDlvczV3TVZlbmFZX0NBdDdBWFdTNktVYVljTHQ4WW15TVllSQ?oc=5",
+   "source_name": "جريدة الأنباء الكويتية",
+   "source_title": "\"بوبيان\" يحتفي بخريجي برنامج الذكاء الاصطناعي وحصولهم على شهادة Microsoft",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zdVQybUhTN0Vid2t0NHRMaldHOVZWQXpOTEVveDlvczV3TVZlbmFZX0NBdDdBWFdTNktVYVljTHQ4WW15TVllSQ?oc=5",
+     "name": "جريدة الأنباء الكويتية"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-11T12:05:30+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "e32b59d6ebfe",
    "bank_id": "dib",

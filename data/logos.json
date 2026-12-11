@@ -10,7 +10,7 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Dhabi_Commercial_Bank_logo.svg?width=256"
  },
  "adib": {
-  "checked": "2026-10-12",
+  "checked": "2026-12-11",
   "file": "logos/adib.svg",
   "source": "https://www.adib.ae/-/media/project/adib/adibsite/header/brandlogo-mbl.svg?h=30&amp;iar=0&amp;w=153&amp;hash=B4F011C2EBC9A66F17193F2074693252"
  },
@@ -25,7 +25,7 @@
   "source": "https://ahlibank.om/ahlibank/wp-content/uploads/2025/07/Ahlibank-logo-2.png"
  },
  "ajman": {
-  "checked": "2026-10-12",
+  "checked": "2026-12-11",
   "file": "logos/ajman.png",
   "source": "https://www.ajmanbank.ae/site/assets/img/logo/logo-white.png"
  },
@@ -145,12 +145,12 @@
   "source": "https://centralbank.ae/media/dvwii0c5/uae-logo-25.png"
  },
  "d360": {
-  "checked": "2026-10-12",
+  "checked": "2026-12-11",
   "file": "logos/d360.svg",
   "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/D360_Bank.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
  },
  "dib": {
-  "checked": "2026-10-12",
+  "checked": "2026-12-11",
   "file": "logos/dib.png",
   "source": "https://www.dib.ae/images/default-source/product-finder/question-icons/johara-logo-03.tmb-.png?Culture=en&amp;sfvrsn=1172086a_2"
  },
@@ -160,12 +160,12 @@
   "source": "https://www.google.com/s2/favicons?domain=dohabank.qa&sz=256"
  },
  "dukhan": {
-  "checked": "2026-10-12",
+  "checked": "2026-12-11",
   "file": "logos/dukhan.svg",
   "source": "https://www.dukhanbank.com/themes/db_theme/assets/images/bb2020/dublogo-lg.svg"
  },
  "edb": {
-  "checked": "2026-12-10"
+  "checked": "2026-12-11"
  },
  "ei": {
   "checked": "2026-12-04",
@@ -223,12 +223,12 @@
   "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Khcb_logo.jpg?width=256"
  },
  "kib": {
-  "checked": "2026-12-10"
+  "checked": "2026-12-11"
  },
  "lesha": {
-  "checked": "2026-10-12",
-  "file": "logos/lesha.png",
-  "source": "https://www.leshabank.com/wp-content/uploads/2022/08/LEASHA_LOGO.png"
+  "checked": "2026-12-11",
+  "file": "logos/lesha.svg",
+  "source": "https://www.leshabank.com/wp-content/themes/lesha/assets/images/main-logo.svg"
  },
  "mashreq": {
   "checked": "2026-12-04",
@@ -266,7 +266,7 @@
   "source": "https://www.oman-arabbank.com/wp-content/uploads/cropped-OAB_512_icon-180x180.jpg"
  },
  "qcb": {
-  "checked": "2026-12-10"
+  "checked": "2026-12-11"
  },
  "qdb": {
   "checked": "2026-12-04",
@@ -339,7 +339,7 @@
   "source": "https://stcbank.com.sa/o/stc-theme/images/apple-touch-icon.png"
  },
  "uab": {
-  "checked": "2026-12-10"
+  "checked": "2026-12-11"
  },
  "visionbank": {
   "checked": "2026-12-04",
