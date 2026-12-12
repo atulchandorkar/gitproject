@@ -1,6 +1,98 @@
 {
- "updated_at": "2026-12-11T12:09:44+00:00",
+ "updated_at": "2026-12-12T12:27:06+00:00",
  "items": [
+  {
+   "id": "e171850a24ff",
+   "bank_id": "cbb",
+   "country": "BH",
+   "date": "2026-12-11",
+   "title": "Central Bank of Bahrain signs agreement to develop AI-powered financial supervision systems",
+   "summary": "The Central Bank of Bahrain has signed an agreement to develop financial supervision systems using artificial intelligence.",
+   "category": "AI Regulation & Policy",
+   "topics": [
+    "AI Regulation & Policy",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "Supervisory AI",
+    "Financial regulation",
+    "AI systems"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQeEVwVEdSLWxCY013QlhLUW9wOHFLcmNMS0hsbkNFVnBCQmpQTUxPaExOM216QktKOHVCLUppV3YxbEdPN09kamFsd3pPWlV4S3NEempvZmtDMnJJVENlMnlXeEhvNndBRHlNa0V0cUlPdC1BY0Z3c2NaV1ptTFBLTmE2MU9wVVNGY0dtZ0ZCYk1BcXVFa0wwX3ZXS3dJR3FsdDA0NUk1OEprUzhYQmxhemIxcTRla0dxVFlpMlJDQnJTdFlNeHZEOHNzN3ViT3YwWElxOU41YWJhelMtQ1ozcktOS0dkTGQwTDlBd2lha2RhZDRhWGNLQ2ZnR0ppX1oxWHVjdGdmOGh1T3pmRWlTQWF3QW5MQ08zOFE0akJPXzl0TkZIaEQ1UENxMl9BRG1nNjU0d0tJN2pZZDZEaTVqWV9DNWFoQ2JSQ1BBWlBNb21FeVo3cGR5TFJUeXBJNU83OWlMaGdaUEdCWWptT1VMS25MMExuTk9ta2paYUpQQ2FfT2dfTktySzE5UUh5Zkllcy1lcXltcWFjQ1AwNEdzTWVkcDVZNUwxNjhjbEt3Q3JxMTA4eURHS1c0Slg2SlZMeTNGX0t2SWFxNmxXQnhWN01IRlBxU2NmMGY4UnVwdWM5WHAyNUZVdVBtVFdwR0NzRXN3VGlqVTQ1bjBtN2hldjJobXZQc3paRGxkTUdoa0h0VnVITkpfZ2U4OHdfX3VLMXVLZ1l6S2huRDVSWHhpQmJ2N1lkRmRvUVFCdTd6bkNlVjk0X2ZnNE5rallWVzZyMldIdUdOMmFiN3drS3MxM2pPdG5lQQ?oc=5",
+   "source_name": "مباشر",
+   "source_title": "\"البحرين المركزي\" يبرم اتفاقاً لتطوير أنظمة الرقابة المالية بالذكاء الاصطناعي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQeEVwVEdSLWxCY013QlhLUW9wOHFLcmNMS0hsbkNFVnBCQmpQTUxPaExOM216QktKOHVCLUppV3YxbEdPN09kamFsd3pPWlV4S3NEempvZmtDMnJJVENlMnlXeEhvNndBRHlNa0V0cUlPdC1BY0Z3c2NaV1ptTFBLTmE2MU9wVVNGY0dtZ0ZCYk1BcXVFa0wwX3ZXS3dJR3FsdDA0NUk1OEprUzhYQmxhemIxcTRla0dxVFlpMlJDQnJTdFlNeHZEOHNzN3ViT3YwWElxOU41YWJhelMtQ1ozcktOS0dkTGQwTDlBd2lha2RhZDRhWGNLQ2ZnR0ppX1oxWHVjdGdmOGh1T3pmRWlTQWF3QW5MQ08zOFE0akJPXzl0TkZIaEQ1UENxMl9BRG1nNjU0d0tJN2pZZDZEaTVqWV9DNWFoQ2JSQ1BBWlBNb21FeVo3cGR5TFJUeXBJNU83OWlMaGdaUEdCWWptT1VMS25MMExuTk9ta2paYUpQQ2FfT2dfTktySzE5UUh5Zkllcy1lcXltcWFjQ1AwNEdzTWVkcDVZNUwxNjhjbEt3Q3JxMTA4eURHS1c0Slg2SlZMeTNGX0t2SWFxNmxXQnhWN01IRlBxU2NmMGY4UnVwdWM5WHAyNUZVdVBtVFdwR0NzRXN3VGlqVTQ1bjBtN2hldjJobXZQc3paRGxkTUdoa0h0VnVITkpfZ2U4OHdfX3VLMXVLZ1l6S2huRDVSWHhpQmJ2N1lkRmRvUVFCdTd6bkNlVjk0X2ZnNE5rallWVzZyMldIdUdOMmFiN3drS3MxM2pPdG5lQQ?oc=5",
+     "name": "مباشر"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-12T12:22:43+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "bce111e80fd3",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-11",
+   "title": "Emirates NBD accelerates AI-native software engineering with Anthropic",
+   "summary": "Emirates NBD is accelerating AI-native software engineering by partnering with Anthropic.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI-native engineering",
+    "Partnership",
+    "Generative AI"
+   ],
+   "partners": [
+    "Anthropic"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3pqYUF0Mkd6NWpfR0tYN2RCSEsta1BOMjVSYlFiS0o0T3hweTNpWjlzMVB4amZTUlVwdF91N3gtMGhzOTZNQTJvWWo0aDctUmZudkRSbEdHTnJucjZoOV9fTV81bEhCQkIxdTF3OXJZRXFyRVBta0E0WHBkSC1OU2RJTEJJeFI5aXM4NEtkQThMQ1E4RGFYOVF6SGxFVi1mVmp2TFozaGRhTGFlT3d5TXNJSlpISHc?oc=5",
+   "source_name": "Big News Network.com",
+   "source_title": "Emirates NBD accelerates AI-native software engineering with Anthropic",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3pqYUF0Mkd6NWpfR0tYN2RCSEsta1BOMjVSYlFiS0o0T3hweTNpWjlzMVB4amZTUlVwdF91N3gtMGhzOTZNQTJvWWo0aDctUmZudkRSbEdHTnJucjZoOV9fTV81bEhCQkIxdTF3OXJZRXFyRVBta0E0WHBkSC1OU2RJTEJJeFI5aXM4NEtkQThMQ1E4RGFYOVF6SGxFVi1mVmp2TFozaGRhTGFlT3d5TXNJSlpISHc?oc=5",
+     "name": "Big News Network.com"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXVfRFVnNV84T3E2OEdPbEJ5eGFKaFU1QjJMQ0pTODAzU3RVX2N0T3JJN3FmUlJhU1l2RzlPUE0yUDJpb0pJMDBwUGw2bUpTRXRXazIweVpVSFB0YUFMeDcwcUR2LS14aDQ5Nl90dGlnM0FlbnVubWQzYnJ2Mk9XYTVGWFYtLTBXSTZITGhHRkxGMDRMOXBRM0QzNS05SGc0RVJCeUstbnBUVGpZdlh5WERwZWI3RDJvcGRfMWN3?oc=5",
+     "name": "TechAfrica News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-11T12:05:30+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-11"
+   },
+   "use_cases": [
+    "dev_ai"
+   ],
+   "channels": [
+    "internal"
+   ],
+   "uc_status": "planned",
+   "uc_note": "AI-native software engineering acceleration with Anthropic",
+   "uc_v": 1
+  },
   {
    "id": "ca798d93724d",
    "bank_id": "boubyan",

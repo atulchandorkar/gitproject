@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-11T12:05:33+00:00",
+ "last_update": "2026-12-12T12:22:48+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -2699,7 +2699,50 @@
   "ea032dc1fd41b3": "2026-12-11",
   "be2a08eb847c4c": "2026-12-11",
   "aff32dbe72da42": "2026-12-11",
-  "f665496365e920": "2026-12-11"
+  "f665496365e920": "2026-12-11",
+  "06328c95aceeef": "2026-12-07",
+  "1524f79fe4a31c": "2026-12-08",
+  "f677f3ef485ab9": "2026-12-08",
+  "72127f0862ed1e": "2026-12-09",
+  "9fc049c34d9297": "2026-12-09",
+  "9007f1e96fdaa3": "2026-12-09",
+  "f85474e54c0930": "2026-12-09",
+  "9db4802b5ff129": "2026-12-10",
+  "e052f006e77f90": "2026-12-10",
+  "f1e6922a66d367": "2026-12-10",
+  "2811b6f4d6b463": "2026-12-10",
+  "a1423fc34148f2": "2026-12-11",
+  "911c57293af4f6": "2026-12-11",
+  "bcc916b0a79371": "2026-12-11",
+  "6f4c2cbf794c7d": "2026-12-11",
+  "b07fc846a1413e": "2026-12-11",
+  "88a5e91e8cfecc": "2026-12-11",
+  "022d9185601ffd": "2026-12-11",
+  "1c2ddd293d7b11": "2026-12-11",
+  "b362167008f638": "2026-12-11",
+  "47fdc6e66dc01c": "2026-12-11",
+  "13bdf533cd43cd": "2026-12-11",
+  "15c1f63a574a86": "2026-12-11",
+  "d3283940d17a7f": "2026-12-11",
+  "45474dbafa6bcf": "2026-12-11",
+  "f886e3edeadfa8": "2026-12-11",
+  "12f13a6d85b221": "2026-12-11",
+  "f1d9242e383d94": "2026-12-11",
+  "e7d13e67ca3928": "2026-12-11",
+  "38debee9cce379": "2026-12-11",
+  "1e03825031ea13": "2026-12-11",
+  "d9ab95c8cbd6b1": "2026-12-11",
+  "e1b3beed675cfa": "2026-12-11",
+  "6ec19a34514251": "2026-12-11",
+  "fb30966349b0a3": "2026-12-11",
+  "558b40f9610845": "2026-12-11",
+  "a29209b68a8d0e": "2026-12-11",
+  "9850adce44b7c9": "2026-12-12",
+  "16f8d1a266183f": "2026-12-12",
+  "334a4f77ce8eb0": "2026-12-12",
+  "13415a61e7d556": "2026-12-12",
+  "a5af1a880b2c36": "2026-12-12",
+  "8c1a5a73589d45": "2026-12-12"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -3142,70 +3185,32 @@
     "evidence": "headline",
     "checked": "2026-12-11"
    }
-  },
-  {
-   "id": "bce111e80fd3",
-   "bank_id": "enbd",
-   "country": "AE",
-   "date": "2026-12-11",
-   "title": "Emirates NBD accelerates AI-native software engineering with Anthropic",
-   "summary": "Emirates NBD is accelerating AI-native software engineering by partnering with Anthropic.",
-   "category": "Tech Vendor Partnerships",
-   "topics": [
-    "Tech Vendor Partnerships",
-    "AI Adoption in Operations"
-   ],
-   "tags": [
-    "AI-native engineering",
-    "Partnership",
-    "Generative AI"
-   ],
-   "partners": [
-    "Anthropic"
-   ],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3pqYUF0Mkd6NWpfR0tYN2RCSEsta1BOMjVSYlFiS0o0T3hweTNpWjlzMVB4amZTUlVwdF91N3gtMGhzOTZNQTJvWWo0aDctUmZudkRSbEdHTnJucjZoOV9fTV81bEhCQkIxdTF3OXJZRXFyRVBta0E0WHBkSC1OU2RJTEJJeFI5aXM4NEtkQThMQ1E4RGFYOVF6SGxFVi1mVmp2TFozaGRhTGFlT3d5TXNJSlpISHc?oc=5",
-   "source_name": "Big News Network.com",
-   "source_title": "Emirates NBD accelerates AI-native software engineering with Anthropic",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3pqYUF0Mkd6NWpfR0tYN2RCSEsta1BOMjVSYlFiS0o0T3hweTNpWjlzMVB4amZTUlVwdF91N3gtMGhzOTZNQTJvWWo0aDctUmZudkRSbEdHTnJucjZoOV9fTV81bEhCQkIxdTF3OXJZRXFyRVBta0E0WHBkSC1OU2RJTEJJeFI5aXM4NEtkQThMQ1E4RGFYOVF6SGxFVi1mVmp2TFozaGRhTGFlT3d5TXNJSlpISHc?oc=5",
-     "name": "Big News Network.com"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-11T12:05:30+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-12-11"
-   }
   }
  ],
  "retry": [],
  "newsrooms": {
   "rakbank": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "adcb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "mashreq": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "sib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "ei": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3222,12 +3227,12 @@
    ]
   },
   "enbd": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "investbank": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3236,7 +3241,7 @@
    "url": "https://www.dib.ae/about-us/media-centre",
    "status": "ok",
    "links": 19,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "37301954a376",
     "311c59ccb934",
@@ -3260,7 +3265,7 @@
    ]
   },
   "cbd": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found",
    "links": 4,
@@ -3273,42 +3278,42 @@
    ]
   },
   "nbf": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "edb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "cbuae": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "wio": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "adib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "alrajhi": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "snb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "ajman": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3317,7 +3322,7 @@
    "url": "https://www.zand.ae/en/news",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "beb166c6b910",
     "837760b162de",
@@ -3351,42 +3356,42 @@
    ]
   },
   "aljazira": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "sab": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "anb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "gibsa": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "bsf": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "d360": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "fab": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "visionbank": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3395,7 +3400,7 @@
    "status": "unreachable (HTTPError)"
   },
   "saib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3404,7 +3409,7 @@
    "url": "https://www.alinma.com/About-the-Bank/The-Bank/News",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "7c529d6c946b",
     "ca10ea15a45c",
@@ -3443,7 +3448,7 @@
    "url": "https://www.alrayan.com/en/press-release",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "1722b361feb0",
     "8eea57958b29",
@@ -3451,17 +3456,17 @@
    ]
   },
   "dohabank": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "sama": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "cbq": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3470,7 +3475,7 @@
    "url": "https://www.dukhanbank.com/media-center/press-release",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "d543362eee07",
     "a0fb678fb9d8",
@@ -3504,12 +3509,12 @@
    ]
   },
   "albilad": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "qdb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3518,7 +3523,7 @@
    "url": "https://www.uab.ae/en/media-center/awards",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "4465122501be",
     "6dba8d618990",
@@ -3538,7 +3543,7 @@
    ]
   },
   "qcb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3547,7 +3552,7 @@
    "url": "https://www.qiib.com.qa/Press/List/Announcements",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "452f6107a821",
     "98394071c36b",
@@ -3559,7 +3564,7 @@
   "riyad": {
    "checked": "2026-12-09",
    "url": "https://www.riyadbank.com/personal-banking/media-center",
-   "status": "ok",
+   "status": "unreachable (URLError)",
    "links": 11,
    "scanned": "2026-12-11",
    "known": [
@@ -3577,7 +3582,7 @@
    ]
   },
   "qib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3586,7 +3591,7 @@
    "url": "https://www.leshabank.com/media-center/news/",
    "status": "ok",
    "links": 7,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "fbf0b63c4045",
     "340537802f35",
@@ -3598,14 +3603,14 @@
    ]
   },
   "boubyan": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "ahlibankqa": {
    "checked": "2026-11-22",
    "url": "https://www.ahlibank.com.qa/en/media-center/news-press-releases/al-rayyan-sc-and-ahlibank-sign-sponsorship-agreement",
-   "status": "ok",
+   "status": "unreachable (URLError)",
    "links": 4,
    "scanned": "2026-12-11",
    "known": [
@@ -3620,8 +3625,9 @@
    "url": "https://www.kfh.com/home/Personal/news.html",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
+    "5c08e2870f32",
     "5a09dbdb78b5",
     "6b4c37ba79ad",
     "e7f3261263ea",
@@ -3635,12 +3641,11 @@
     "e3b48aa76d8a",
     "9edeed3c5838",
     "9b302565b8a5",
-    "86dbd3215f51",
-    "9a0adddae251"
+    "86dbd3215f51"
    ]
   },
   "warba": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found",
    "links": 12,
@@ -3661,12 +3666,12 @@
    ]
   },
   "kib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "cbkw": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3675,7 +3680,7 @@
    "url": "https://www.cbk.com/Media-Library/Press-Releases",
    "status": "ok",
    "links": 109,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "75cd1915c04a",
     "a8804e34fd8a",
@@ -3793,7 +3798,7 @@
    "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/",
    "status": "ok",
    "links": 9,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "dd8fee42a508",
     "ad573810d1de",
@@ -3807,42 +3812,42 @@
    ]
   },
   "sohar": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "bankdhofar": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "ibk": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "bankmuscat": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "burgan": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "nizwa": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "cbo": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "abk": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3851,7 +3856,7 @@
    "url": "https://www.nbk.com/news-and-insights/Media-Relations.html",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "52da315c2d2f",
     "610cdb1a375d",
@@ -3861,27 +3866,27 @@
    ]
   },
   "oab": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "gib": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "stcbank": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "bankabc": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "khcb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3890,7 +3895,7 @@
    "url": "https://gfh.com/",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "62bc1a26ac92",
     "30505311abe1",
@@ -3900,7 +3905,7 @@
    ]
   },
   "aub": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -3909,7 +3914,7 @@
    "url": "https://www.nbo.om/en/Pages/News/Home.aspx",
    "status": "ok",
    "links": 57,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "1ce4089663e9",
     "d644291877af",
@@ -3975,7 +3980,7 @@
    "url": "https://www.alsalambank.com/press-releases/",
    "status": "ok",
    "links": 8,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "4fa841176a90",
     "40b0463de4ea",
@@ -3988,12 +3993,12 @@
    ]
   },
   "cbb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "bbk": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
@@ -4002,7 +4007,7 @@
    "url": "https://nbbonline.com/about/news/",
    "status": "ok",
    "links": 16,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-12",
    "known": [
     "245733299cbb",
     "9e9ed4ac8849",
@@ -4023,12 +4028,12 @@
    ]
   },
   "bisb": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found"
   },
   "ahlioman": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "url": null,
    "status": "not found",
    "links": 9,
@@ -6215,7 +6220,28 @@
   "db1d97281ed9bf": "2026-12-11",
   "9755ff62e76ef4": "2026-12-11",
   "ec809bc09d60ca": "2026-12-11",
-  "b20bb6ab9a1415": "2026-12-11"
+  "b20bb6ab9a1415": "2026-12-11",
+  "a3ad8b605f483f": "2026-12-03",
+  "91f1447a94cecc": "2026-12-07",
+  "ca4b6289de9de4": "2026-12-08",
+  "4353c753e715ed": "2026-12-09",
+  "c69475e534c4e4": "2026-12-10",
+  "00b7f027ac825f": "2026-12-11",
+  "f2b8a71237142e": "2026-12-11",
+  "cd42e7fa6d0dee": "2026-12-11",
+  "8438a124f4313e": "2026-12-11",
+  "a31ae5ab869b73": "2026-12-11",
+  "1eb62d0c80d9e5": "2026-12-11",
+  "b1a1ebc8b90164": "2026-12-11",
+  "999a0a73492cbd": "2026-12-11",
+  "74ce2efb4c638f": "2026-12-11",
+  "fcd94da04e3f4b": "2026-12-11",
+  "f1a05215713b71": "2026-12-11",
+  "2668ea8b9352c9": "2026-12-11",
+  "05decc4746cb36": "2026-12-11",
+  "7de6c6dd73d363": "2026-12-12",
+  "195c4f6ab632aa": "2026-12-12",
+  "16f8d1a266183f": "2026-12-12"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -6225,146 +6251,6 @@
   "https://www.oliverwyman.com/en/insights/agentic-ai-embedded-finance-discoverability/": "2026-12-10"
  },
  "sector_pending": [
-  {
-   "id": "9bdf432d302d",
-   "date": "2026-11-19",
-   "category": "Expert Views",
-   "publisher": "The Banker",
-   "countries": [
-    "Global"
-   ],
-   "title": "How banks are managing agentic risks",
-   "summary": "The Banker examines how banks manage risks from agentic AI systems, addressing governance and control frameworks. The analysis covers oversight of autonomous AI agents in banking operations.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoeUY0UTNOY2NmWTJDWHQ4Ym5lMDVGU1Y5UnY2WlEycTl4eDd1dmk4ckdocWxSRUVGMlR5cExLWFdoQV9ZVUZVTlhyaVZQeWppTHBIM3c5NWNYNVJkLW9XLTZidWJEUnJ5bHFfTkwxWG9RRGFJTjNhTGFR?oc=5",
-   "source_name": "TheBanker.com",
-   "source_title": "‘Interns’ or ‘rogue traders’? How banks are managing agentic risks",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoeUY0UTNOY2NmWTJDWHQ4Ym5lMDVGU1Y5UnY2WlEycTl4eDd1dmk4ckdocWxSRUVGMlR5cExLWFdoQV9ZVUZVTlhyaVZQeWppTHBIM3c5NWNYNVJkLW9XLTZidWJEUnJ5bHFfTkwxWG9RRGFJTjNhTGFR?oc=5",
-     "name": "TheBanker.com"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-20T04:07:00+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-20"
-   }
-  },
-  {
-   "id": "95a870a9e124",
-   "date": "2026-11-19",
-   "category": "Regulation & Guidance",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "South Korea's financial regulator asks banks and insurers to report AI exposure",
-   "summary": "South Korea's financial watchdog issued requirements for banks and insurers to disclose their artificial intelligence exposure. The directive aims to enhance regulatory visibility into AI adoption in financial institutions.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRHZ4Q2R3c3pXNlFPSFhhOEhTaHpZcHNJbGYxa19MZ25JZkFDTHRZc1NCMVhWTzE3OHZ1cGwzZEcyOWNRN2FLWWw2YVdQdXhsQVgxSk4tYjZvZ3M3WjdLTkp1UklLLWdWaUpQSzV4WXItTjhOclVGV1pqSHZGUXFMWWVNdVp3SDczUGxwX1pWb0JaTl9Gdm5jMUhzbw?oc=5",
-   "source_name": "The Next Web",
-   "source_title": "South Korea’s watchdog asks banks and insurers to report AI exposure",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRHZ4Q2R3c3pXNlFPSFhhOEhTaHpZcHNJbGYxa19MZ25JZkFDTHRZc1NCMVhWTzE3OHZ1cGwzZEcyOWNRN2FLWWw2YVdQdXhsQVgxSk4tYjZvZ3M3WjdLTkp1UklLLWdWaUpQSzV4WXItTjhOclVGV1pqSHZGUXFMWWVNdVp3SDczUGxwX1pWb0JaTl9Gdm5jMUhzbw?oc=5",
-     "name": "The Next Web"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-20T04:07:00+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-20"
-   }
-  },
-  {
-   "id": "7e4e6df6aa3d",
-   "date": "2026-11-19",
-   "category": "Studies & Surveys",
-   "publisher": "10x Banking",
-   "countries": [
-    "Global"
-   ],
-   "title": "AI reshapes core banking",
-   "summary": "A 10x Banking white paper examines how AI transforms core banking systems and operations. The research explores AI's impact on modernizing legacy banking infrastructure.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTJCU3p1TE9qcmJYOGtGeXhaWkZYNXVFQWN5MGpDY3ZCNTZuYklFOGJLQm1JRWVqT0RHa0FMd29CT1oyWTVXWFllcXRYY2ZYOGdZTjRUOE9XOXhwUmRHVERnSkJUdWctZXpUMER4VThWdEQxVDBhMVBuNVVtS0lXdkRQVi1rWnNqNEJTVjF4Rk9iVEpPSXJXSkdDT0VrSlQ1?oc=5",
-   "source_name": "Enterprise Times",
-   "source_title": "AI Reshapes Core Banking says 10x Banking White Paper -",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTJCU3p1TE9qcmJYOGtGeXhaWkZYNXVFQWN5MGpDY3ZCNTZuYklFOGJLQm1JRWVqT0RHa0FMd29CT1oyWTVXWFllcXRYY2ZYOGdZTjRUOE9XOXhwUmRHVERnSkJUdWctZXpUMER4VThWdEQxVDBhMVBuNVVtS0lXdkRQVi1rWnNqNEJTVjF4Rk9iVEpPSXJXSkdDT0VrSlQ1?oc=5",
-     "name": "Enterprise Times"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-20T04:07:00+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-20"
-   }
-  },
-  {
-   "id": "4853682d5ba4",
-   "date": "2026-11-19",
-   "category": "Expert Views",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "AI boom presents five credit risks for global banks",
-   "summary": "An analysis outlines five credit risk challenges that the artificial intelligence boom poses to banks worldwide. The piece examines how rapid AI adoption could affect lending quality and risk management.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBZTJINHpzNG5kWlBMZFNUSE0teTZHY1o3RzFOMU96VFRmX0hBZ3F3Mi1tTEdqbjVTelkyMWhDYUZUQ3ZVaUpVMENuS3dVazRaNWJJ?oc=5",
-   "source_name": "شبكة تواصل الإخبارية",
-   "source_title": "طفرة الذكاء الاصطناعي تضع البنوك العالمية أمام 5 مخاطر ائتمانية",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBZTJINHpzNG5kWlBMZFNUSE0teTZHY1o3RzFOMU96VFRmX0hBZ3F3Mi1tTEdqbjVTelkyMWhDYUZUQ3ZVaUpVMENuS3dVazRaNWJJ?oc=5",
-     "name": "شبكة تواصل الإخبارية"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-20T04:07:00+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-20"
-   }
-  },
-  {
-   "id": "4deeb9343e86",
-   "date": "2026-11-20",
-   "category": "Expert Views",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Agentic AI and institutional intelligence to define banking in 2027",
-   "summary": "Expert forecasts show agentic AI and institutional intelligence will define banking by 2027. Autonomous AI agents are expected to reshape the industry's evolution significantly.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHZrbzUwWFg5ZWtNNzN6SjN4WF8xUlJ4STlUclQwdTdiR1RQZXdNeGNfcHZjaVVpelRoYmRYV0w5cTNjeTFjYUR2RDZuUXdNdnVmOFE1blpsYThYM1VjaHBnY0UwMk44QXIyMzVTUmtkbkVGV2c2RnhKVGNJMVRWc1ZVQV9OQVFDZ1pURUd0V2VWZXNoQ2lBLXJBTHhJaWx6SWJwS1F3?oc=5",
-   "source_name": "FintechNews CH",
-   "source_title": "Agentic AI, Institutional Intelligence to Define Banking in 2027",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHZrbzUwWFg5ZWtNNzN6SjN4WF8xUlJ4STlUclQwdTdiR1RQZXdNeGNfcHZjaVVpelRoYmRYV0w5cTNjeTFjYUR2RDZuUXdNdnVmOFE1blpsYThYM1VjaHBnY0UwMk44QXIyMzVTUmtkbkVGV2c2RnhKVGNJMVRWc1ZVQV9OQVFDZ1pURUd0V2VWZXNoQ2lBLXJBTHhJaWx6SWJwS1F3?oc=5",
-     "name": "FintechNews CH"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-20T04:07:00+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-20"
-   }
-  },
   {
    "id": "bac997abf775",
    "date": "2026-11-20",
@@ -9941,6 +9827,208 @@
     "evidence": "headline",
     "checked": "2026-12-11"
    }
+  },
+  {
+   "id": "026ff35876c2",
+   "date": "2026-12-07",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "قام مهندسو شركة FPT بحل مشكلة \"هل الذكاء الاصطناعي آمن؟\" لكسب ثقة البنوك الآسيوية الكبرى.",
+   "summary": "FPT engineers addressed AI safety concerns for Asian banking institutions. The work demonstrates fintech vendors tackling safety barriers to AI adoption in banking sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFJkVXpTX0lkbTN6TnRUUjA0RlJUQ1NlMTk2U184Um03YzR5Q3BzeHM0YV9pY0lDd0lCT2hUdHdsNGhHZVloTjFuNWRGVU1SeHlxZnBjcS1ZTmdBZmk0WjZ2d0szcTEtVlBfX2xFWFBNUHhHNDdST2NzN0VPR1o1ZklRZXlZRGxad0x2WV9qU2J2ajduWE1Mcy1XQV91dUlIaFdxdE9PYw?oc=5",
+   "source_name": "Vietnam.vn",
+   "source_title": "قام مهندسو شركة FPT بحل مشكلة \"هل الذكاء الاصطناعي آمن؟\" لكسب ثقة البنوك الآسيوية الكبرى.",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFJkVXpTX0lkbTN6TnRUUjA0RlJUQ1NlMTk2U184Um03YzR5Q3BzeHM0YV9pY0lDd0lCT2hUdHdsNGhHZVloTjFuNWRGVU1SeHlxZnBjcS1ZTmdBZmk0WjZ2d0szcTEtVlBfX2xFWFBNUHhHNDdST2NzN0VPR1o1ZklRZXlZRGxad0x2WV9qU2J2ajduWE1Mcy1XQV91dUlIaFdxdE9PYw?oc=5",
+     "name": "Vietnam.vn"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "871321be95d5",
+   "date": "2026-12-11",
+   "category": "Case Studies & Use Cases",
+   "publisher": "NTT Data",
+   "countries": [
+    "Global"
+   ],
+   "title": "Technology provider deploys generative AI across dozens of Japanese regional banks",
+   "summary": "NTT Data implemented generative AI solutions across 42 shinkin banks in Japan. The deployment demonstrates scaled AI adoption among regional financial institutions in Asia.",
+   "key_stats": [
+    {
+     "value": "42",
+     "label": "shinkin banks receiving generative AI deployment",
+     "quote": "NTT Data brings generative AI to 42 shinkin banks"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDNFR3hUX05Ya25rZU9LTGRzNWUxSHlhQ1NNdWFMTkRVbzZ2amZ1SEtRT3ZLUkgzbmpYRE9sTEl2OEpjdFdHTVBoRFUwQXVtQzRjN2tJUTg4QUQ2a3diN0lMZHRack1Ja0JqczRnXzk0c1RTNkxlQ1VmYWt3RlFwYzRB?oc=5",
+   "source_name": "International Business Times",
+   "source_title": "NTT Data brings generative AI to 42 shinkin banks",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDNFR3hUX05Ya25rZU9LTGRzNWUxSHlhQ1NNdWFMTkRVbzZ2amZ1SEtRT3ZLUkgzbmpYRE9sTEl2OEpjdFdHTVBoRFUwQXVtQzRjN2tJUTg4QUQ2a3diN0lMZHRack1Ja0JqczRnXzk0c1RTNkxlQ1VmYWt3RlFwYzRB?oc=5",
+     "name": "International Business Times"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "691f0737e3b3",
+   "date": "2026-12-11",
+   "category": "Expert Views",
+   "publisher": "Federal Reserve",
+   "countries": [
+    "Global"
+   ],
+   "title": "Federal Reserve official identifies banks' AI-related financing exposure as principal concern",
+   "summary": "A Federal Reserve official stated that banks' exposure to AI financing is a top worry for financial stability. The comment reflects regulatory focus on systemic risks from AI investment concentration.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdGRPNS1wcXoyWWw5Ql9pRGhua1VfWHlIOWVwWXM3RW9nWjVQZF9TOGpIN1ZoS3ZrRXhzb0tJblRuOE1INmFtWXJXZU5wckdfZ19DZWR0QmNpNC00R014blFLYVdtR25wYk1hZUNsSy11b3FQ?oc=5",
+   "source_name": "Crypto Briefing",
+   "source_title": "Fed’s Waller says banks’ AI financing exposure is his biggest worry",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FdGRPNS1wcXoyWWw5Ql9pRGhua1VfWHlIOWVwWXM3RW9nWjVQZF9TOGpIN1ZoS3ZrRXhzb0tJblRuOE1INmFtWXJXZU5wckdfZ19DZWR0QmNpNC00R014blFLYVdtR25wYk1hZUNsSy11b3FQ?oc=5",
+     "name": "Crypto Briefing"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "d1265d83d51f",
+   "date": "2026-12-11",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "AI risk management vendors integrate tools with bank customer onboarding systems",
+   "summary": "Feedzai and Ciklum combined AI risk assessment tools with bank account opening migration systems. The integration shows how risk and compliance AI is being embedded into core banking workflows.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnVXME5INTg3RHRxb3JZN2F1UjZKd19seXdjaU5KdHdEcjliS2FIcG9xYmVaazZfLThiWlVWSDZ4dl9UOUdobGRZNDBNYXltQW1WQkk4Y3lfeDExOHh3NWtENDBXLU9VblB2Y0lXYjN2TVNOS2k4OXZTbEZRZklYMlF1NUpuM2xDSS1Vc0NlYXcyYzlE?oc=5",
+   "source_name": "Unite.AI",
+   "source_title": "Feedzai and Ciklum Pair AI Risk Tools with Bank Onboarding Migration",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnVXME5INTg3RHRxb3JZN2F1UjZKd19seXdjaU5KdHdEcjliS2FIcG9xYmVaazZfLThiWlVWSDZ4dl9UOUdobGRZNDBNYXltQW1WQkk4Y3lfeDExOHh3NWtENDBXLU9VblB2Y0lXYjN2TVNOS2k4OXZTbEZRZklYMlF1NUpuM2xDSS1Vc0NlYXcyYzlE?oc=5",
+     "name": "Unite.AI"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "a419e72fb533",
+   "date": "2026-12-11",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "ECB warns AI and quantum computing pose threats to banking cryptography security",
+   "summary": "ECB leadership cautioned that artificial intelligence and quantum computing threaten banking encryption security. The warning highlights emerging cybersecurity risks from advanced technologies to financial sector infrastructure.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQZTNuZWNxck9RRURGNUZycmJqSmdRTGxsNUJrQjNPNUxEU2w3MG9na1BhbjVhaVFVX3lUYm02cERhLWFkSm45dU9jbWt6M3kwZ2k5NkNwaTREQmZ4Mkx6YnVtU3M3SVhiR2szUVZTVW12T1FqQnplXzJjUmtTRVBmaXhtejExU3ZpamkxLWo1dlZkbWlueDBxbzZ3bXQzdDFJSTV6YWRydDNrTlc3Tjl5bXZWYTQ5WFNTQjNNSzVoQm1hakVsbE1NR2tPaV9IT1lwc2Z0UnJQMXo5Y2UzVXBuZUFvbEZ5N2xZWjQzczlJclJ3NzFCVGJ4dVcwU2txWnBHelhrNDRfZ3RwcmlHZ3JfMjNGcG53a0gtYjJqQUdLQlBXLWJOLUVwVnZkc2ljR0FsVV9CQ3dLZnR0MDJKM1ByUWNqdnN1cDhLemtj?oc=5",
+   "source_name": "magasisplatform.com",
+   "source_title": "كريستين لاغارد تحذر من تهديد الذكاء الاصطناعي والحوسبة الكمية للتشفير المصرفي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQZTNuZWNxck9RRURGNUZycmJqSmdRTGxsNUJrQjNPNUxEU2w3MG9na1BhbjVhaVFVX3lUYm02cERhLWFkSm45dU9jbWt6M3kwZ2k5NkNwaTREQmZ4Mkx6YnVtU3M3SVhiR2szUVZTVW12T1FqQnplXzJjUmtTRVBmaXhtejExU3ZpamkxLWo1dlZkbWlueDBxbzZ3bXQzdDFJSTV6YWRydDNrTlc3Tjl5bXZWYTQ5WFNTQjNNSzVoQm1hakVsbE1NR2tPaV9IT1lwc2Z0UnJQMXo5Y2UzVXBuZUFvbEZ5N2xZWjQzczlJclJ3NzFCVGJ4dVcwU2txWnBHelhrNDRfZ3RwcmlHZ3JfMjNGcG53a0gtYjJqQUdLQlBXLWJOLUVwVnZkc2ljR0FsVV9CQ3dLZnR0MDJKM1ByUWNqdnN1cDhLemtj?oc=5",
+     "name": "magasisplatform.com"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "498912db7b62",
+   "date": "2026-12-12",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Agentic AI is transforming cybersecurity approaches in banking and payments",
+   "summary": "Analysis examines how autonomous AI agents are reshaping cybersecurity strategies in financial services. The piece explores AI-driven security innovations reshaping banking and payments protection.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalVFZDRiOEEzRW9mMktyenJrOWFNaUpnTVNhUkU1RUxpV2NkZ1NwaTRldEtRbEZZQXBQVjJpa3Fnb1V3dDdzYndkalZmYjNUal9XeWpIZ2Y0S24tdTAwSHV2UmlJNVFOUDJKbGFsYllmZVpOSW9KN0VrTnlEM1R2bHJHeHRRMHd3VlFpdUFlam1JZkpVazBNbG9pSWtHbjZ3N1dxYTZ5T1dsS3pNOXdpYzd2RkRudnBQbjN3?oc=5",
+   "source_name": "ET Edge Insights",
+   "source_title": "How agentic AI is changing cybersecurity in banking and payments",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalVFZDRiOEEzRW9mMktyenJrOWFNaUpnTVNhUkU1RUxpV2NkZ1NwaTRldEtRbEZZQXBQVjJpa3Fnb1V3dDdzYndkalZmYjNUal9XeWpIZ2Y0S24tdTAwSHV2UmlJNVFOUDJKbGFsYllmZVpOSW9KN0VrTnlEM1R2bHJHeHRRMHd3VlFpdUFlam1JZkpVazBNbG9pSWtHbjZ3N1dxYTZ5T1dsS3pNOXdpYzd2RkRudnBQbjN3?oc=5",
+     "name": "ET Edge Insights"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "4c3d2b1ad942",
+   "date": "2026-12-12",
+   "category": "Market Data",
+   "publisher": "Arab Monetary Fund",
+   "countries": [
+    "Global"
+   ],
+   "title": "Arab Monetary Fund explores advancing financial innovation and AI adoption across Arab financial sector",
+   "summary": "The Arab Monetary Fund is examining ways to promote financial innovation and AI deployment in Arab financial services. The initiative reflects regional focus on leveraging AI for banking sector modernization.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DbE92dDF4dTFJZmtCZGR4M1ZDZ09wbl9kUzVzakduMkE1TVFHTld2ZW5CUUhFV1RsZUF5cWlUTjJadUNkOHVn?oc=5",
+   "source_name": "بنكي",
+   "source_title": "صندوق النقد العربي يبحث تعزيز الابتكار المالي وتوظيف الذكاء الاصطناعي في القطاع المالي العربي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DbE92dDF4dTFJZmtCZGR4M1ZDZ09wbl9kUzVzakduMkE1TVFHTld2ZW5CUUhFV1RsZUF5cWlUTjJadUNkOHVn?oc=5",
+     "name": "بنكي"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   }
   }
  ],
  "sector_retry": [],
@@ -11902,6 +11990,12 @@
    "same": true
   },
   "v2|34a4c6c1fedd|de2e577ab297": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "medium",
+   "same": false
+  },
+  "v2|e171850a24ff|e1d7c926e891": {
    "merge": false,
    "anchor": "",
    "confidence": "medium",
@@ -18437,6 +18531,36 @@
    "merge": false,
    "anchor": "",
    "confidence": "medium",
+   "same": false
+  },
+  "v2|306d18798dae|b7bd09c28adf": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "medium",
+   "same": false
+  },
+  "v2|23fad9e91a2d|306d18798dae": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "medium",
+   "same": false
+  },
+  "v2|306d18798dae|5103da79cb93": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|306d18798dae|dc4224151a0a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|306d18798dae|62b1f9356113": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
    "same": false
   }
  }

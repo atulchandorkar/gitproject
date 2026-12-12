@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T12:09:44+00:00",
+ "updated_at": "2026-12-12T12:27:06+00:00",
  "items": [
   {
    "id": "bbd19349df3c",
@@ -482,6 +482,35 @@
     "checked": "2026-12-05"
    },
    "pdf_checked": "2026-12-06"
+  },
+  {
+   "id": "306d18798dae",
+   "date": "2026-12-03",
+   "category": "Market Data",
+   "publisher": "Boston Consulting Group",
+   "countries": [
+    "Global"
+   ],
+   "title": "Customers using AI for financial decisions are significantly more likely to switch banks",
+   "summary": "A study finds that customers who employ AI tools for financial decision-making show markedly higher propensity to change banking providers. The research suggests AI adoption among consumers is reshaping banking customer loyalty and competitive dynamics.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0tCZmlKU0lSWGJmTlY0R2RXa09kMkgyRXJnbjRGaHRPZnNLMUNKQ1R4b0dhMjdua2FuelJGS2R0UkpjLVZma1hiZ2VTTWRYRE5lNVJna2RSaGpoUEh0OXpLaUVWc2lXeHJvLVlVY050VlE4ZW4xX1VKOU12Nnk2VA?oc=5",
+   "source_name": "Boston Consulting Group",
+   "source_title": "Customers Who Use AI for Financial Decisions Are up to Five Times as Likely to Switch Banks",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0tCZmlKU0lSWGJmTlY0R2RXa09kMkgyRXJnbjRGaHRPZnNLMUNKQ1R4b0dhMjdua2FuelJGS2R0UkpjLVZma1hiZ2VTTWRYRE5lNVJna2RSaGpoUEh0OXpLaUVWc2lXeHJvLVlVY050VlE4ZW4xX1VKOU12Nnk2VA?oc=5",
+     "name": "Boston Consulting Group"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-12T12:26:47+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-12"
+   },
+   "pdf_checked": "2026-12-12"
   },
   {
    "id": "b7bd09c28adf",
@@ -8958,35 +8987,6 @@
    "added_at": "2026-10-06T02:16:25+00:00",
    "verification": {
     "level": "official",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "2a84fba0b6b8",
-   "date": "2025-12-10",
-   "category": "Case Studies & Use Cases",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Wall Street banks build deal datasets for AI-powered investment banking applications",
-   "summary": "Wall Street banks are building specialized datasets to train AI models for investment banking functions. This demonstrates industry preparation for AI-driven transformation in capital markets.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzYxeXNNZS1EMHZfNDR2dmo3Wk5UQTZFLXdPS3ozcXNsOGdJZjN2WDE3MThPUFRuZU1CTEtlSDFRLXpuOUppZDlPUWhtYjVCdWhlVEFueDlTZGdOajBoVUZsYWpiLWowUTljUGhuNF9WTkw2dm5iX1RrQ2xPOFlSYXhxUzBLWld4QzJRY183VTlObGY4Y1E4Y2tOUmJQSWRQRmtiSHduRWRDSVlWOW5wOER0VQ?oc=5",
-   "source_name": "Bloomberg.com",
-   "source_title": "Wall Street Builds Deal Datasets for AI Investment Banking Era",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRzYxeXNNZS1EMHZfNDR2dmo3Wk5UQTZFLXdPS3ozcXNsOGdJZjN2WDE3MThPUFRuZU1CTEtlSDFRLXpuOUppZDlPUWhtYjVCdWhlVEFueDlTZGdOajBoVUZsYWpiLWowUTljUGhuNF9WTkw2dm5iX1RrQ2xPOFlSYXhxUzBLWld4QzJRY183VTlObGY4Y1E4Y2tOUmJQSWRQRmtiSHduRWRDSVlWOW5wOER0VQ?oc=5",
-     "name": "Bloomberg.com"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "trusted",
     "evidence": "headline",
     "checked": "2026-10-06"
    },
