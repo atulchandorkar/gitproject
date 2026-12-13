@@ -1,6 +1,131 @@
 {
  "digests": [
   {
+   "id": "2026-12-12",
+   "start": "2026-12-06",
+   "end": "2026-12-12",
+   "created_at": "2026-12-13T10:07:38+00:00",
+   "counts": {
+    "news": 6,
+    "banks": 5,
+    "annual_report_items": 0,
+    "annual_report_banks": 0,
+    "studies": 16
+   },
+   "countries": {
+    "BH": 3,
+    "AE": 2,
+    "KW": 1
+   },
+   "themes": [
+    [
+     "AI Adoption in Operations",
+     4
+    ],
+    [
+     "Tech Vendor Partnerships",
+     2
+    ],
+    [
+     "AI Skills & Talent",
+     2
+    ],
+    [
+     "AI Regulation & Policy",
+     2
+    ],
+    [
+     "Fraud, Risk & Compliance",
+     1
+    ]
+   ],
+   "partners": [
+    [
+     "Microsoft",
+     2
+    ],
+    [
+     "HCLTech",
+     1
+    ],
+    [
+     "Anthropic",
+     1
+    ]
+   ],
+   "banks": [
+    [
+     "cbb",
+     2
+    ],
+    [
+     "dib",
+     1
+    ],
+    [
+     "nbb",
+     1
+    ],
+    [
+     "boubyan",
+     1
+    ],
+    [
+     "enbd",
+     1
+    ]
+   ],
+   "top": [
+    "e32b59d6ebfe",
+    "750c49de5757",
+    "e171850a24ff",
+    "ca798d93724d",
+    "e1d7c926e891",
+    "bce111e80fd3"
+   ],
+   "studies_top": [
+    "6f44019ef106",
+    "a0edf96dc134",
+    "bbd19349df3c",
+    "d8f3949b304b",
+    "72ced5571047"
+   ],
+   "report_banks": [],
+   "takeaways": [
+    {
+     "text": "GCC banks are building internal AI capabilities through staff training programmes and partnerships with major AI vendors including Microsoft and Anthropic.",
+     "ids": [
+      "ca798d93724d",
+      "e32b59d6ebfe",
+      "bce111e80fd3",
+      "750c49de5757"
+     ]
+    },
+    {
+     "text": "Central Bank of Bahrain is actively supporting AI adoption in financial services through regulatory agreements and frameworks for AI-powered supervision systems.",
+     "ids": [
+      "e171850a24ff",
+      "e1d7c926e891",
+      "6f44019ef106"
+     ]
+    },
+    {
+     "text": "Global regulators are developing formal AI governance frameworks, with India's central bank issuing comprehensive AI guidance while European officials warn of coordinated AI and quantum risks.",
+     "ids": [
+      "a0edf96dc134",
+      "d8f3949b304b"
+     ]
+    },
+    {
+     "text": "Banks globally are deploying agentic AI in production systems, with Starling Bank launching autonomous payment agents and Commonwealth Bank implementing AI-driven data management.",
+     "ids": [
+      "801a8af07757",
+      "32276964258d"
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-05",
    "start": "2026-11-29",
    "end": "2026-12-05",

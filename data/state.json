@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-12T12:22:48+00:00",
+ "last_update": "2026-12-13T10:04:06+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -205,7 +205,6 @@
   "7e5f115f18a9e1": "2026-09-27",
   "8efdcc09c76051": "2026-09-27",
   "944afd39777cbb": "2026-09-27",
-  "2724af639bf1a5": "2024-10-03",
   "7c0f9b666d07ab": "2024-12-20",
   "93ab41c70a5784": "2025-01-03",
   "6ea04f0e35c257": "2025-04-07",
@@ -2742,7 +2741,27 @@
   "334a4f77ce8eb0": "2026-12-12",
   "13415a61e7d556": "2026-12-12",
   "a5af1a880b2c36": "2026-12-12",
-  "8c1a5a73589d45": "2026-12-12"
+  "8c1a5a73589d45": "2026-12-12",
+  "6ef229f1f4cf23": "2026-12-07",
+  "bc468e7ebc5c92": "2026-12-07",
+  "565cdbbcbb8e27": "2026-12-08",
+  "7c6a170ba81add": "2026-12-09",
+  "b77f615c1cda66": "2026-12-11",
+  "aaac6e9431cc2f": "2026-12-12",
+  "fd94c30dbdfade": "2026-12-12",
+  "046c7ef5b08eae": "2026-12-12",
+  "9cb7a82d8587cb": "2026-12-12",
+  "35186f2ad56cd8": "2026-12-12",
+  "b2a6d158ed403c": "2026-12-12",
+  "b4dff63bacc70a": "2026-12-12",
+  "e1662633e99921": "2026-12-12",
+  "3f82deae8bb8dd": "2026-12-12",
+  "1aff809aff1c57": "2026-12-12",
+  "eeed1bb74ad434": "2026-12-13",
+  "cfd3f222a9c9bc": "2026-12-13",
+  "f0aa0f1f24fa62": "2026-12-13",
+  "74536900572a75": "2026-12-13",
+  "9bc04bc64e7361": "2026-12-13"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -3001,41 +3020,6 @@
    }
   },
   {
-   "id": "9b5a0c4a9207",
-   "bank_id": "nbb",
-   "country": "BH",
-   "date": "2026-12-08",
-   "title": "NBB Group empowers staff to innovate banking solutions with artificial intelligence",
-   "summary": "National Bank of Bahrain is enabling its staff to develop artificial intelligence-based banking solutions.",
-   "category": "AI Adoption in Operations",
-   "topics": [
-    "AI Adoption in Operations",
-    "AI Skills & Talent"
-   ],
-   "tags": [
-    "AI solutions",
-    "Banking operations"
-   ],
-   "partners": [],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNlRGWFYyQk9BblRMSEFkdVBrWjEtNFpYU0Z6em1xVGZYQkx4WVZNZVpIWkhxRFRJaEg2WEptQ25LZjM3bFN2YndNempQQUs0eG1LdkhqemFfbTcxR3dOR0pJWQ?oc=5",
-   "source_name": "جريدة البلاد",
-   "source_title": "مجموعة بنك البحرين الوطني تُمكن كوادرها من ابتكار حلول مصرفية بالذكاء الاصطناعي",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNlRGWFYyQk9BblRMSEFkdVBrWjEtNFpYU0Z6em1xVGZYQkx4WVZNZVpIWkhxRFRJaEg2WEptQ25LZjM3bFN2YndNempQQUs0eG1LdkhqemFfbTcxR3dOR0pJWQ?oc=5",
-     "name": "جريدة البلاد"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-12-09T07:44:12+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-12-09"
-   }
-  },
-  {
    "id": "67c1e8f2b104",
    "bank_id": "nbb",
    "country": "BH",
@@ -3190,27 +3174,27 @@
  "retry": [],
  "newsrooms": {
   "rakbank": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "adcb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "mashreq": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "sib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "ei": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3227,12 +3211,12 @@
    ]
   },
   "enbd": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "investbank": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3241,7 +3225,7 @@
    "url": "https://www.dib.ae/about-us/media-centre",
    "status": "ok",
    "links": 19,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "37301954a376",
     "311c59ccb934",
@@ -3265,7 +3249,7 @@
    ]
   },
   "cbd": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found",
    "links": 4,
@@ -3278,42 +3262,42 @@
    ]
   },
   "nbf": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "edb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "cbuae": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "wio": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "adib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "alrajhi": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "snb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "ajman": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3322,7 +3306,7 @@
    "url": "https://www.zand.ae/en/news",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "beb166c6b910",
     "837760b162de",
@@ -3356,42 +3340,42 @@
    ]
   },
   "aljazira": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "sab": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "anb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "gibsa": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "bsf": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "d360": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "fab": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "visionbank": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3400,7 +3384,7 @@
    "status": "unreachable (HTTPError)"
   },
   "saib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3409,7 +3393,7 @@
    "url": "https://www.alinma.com/About-the-Bank/The-Bank/News",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "7c529d6c946b",
     "ca10ea15a45c",
@@ -3448,7 +3432,7 @@
    "url": "https://www.alrayan.com/en/press-release",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "1722b361feb0",
     "8eea57958b29",
@@ -3456,17 +3440,17 @@
    ]
   },
   "dohabank": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "sama": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "cbq": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3475,7 +3459,7 @@
    "url": "https://www.dukhanbank.com/media-center/press-release",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "d543362eee07",
     "a0fb678fb9d8",
@@ -3509,12 +3493,12 @@
    ]
   },
   "albilad": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "qdb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3523,7 +3507,7 @@
    "url": "https://www.uab.ae/en/media-center/awards",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "4465122501be",
     "6dba8d618990",
@@ -3543,7 +3527,7 @@
    ]
   },
   "qcb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3552,7 +3536,7 @@
    "url": "https://www.qiib.com.qa/Press/List/Announcements",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "452f6107a821",
     "98394071c36b",
@@ -3582,7 +3566,7 @@
    ]
   },
   "qib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3591,7 +3575,7 @@
    "url": "https://www.leshabank.com/media-center/news/",
    "status": "ok",
    "links": 7,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "fbf0b63c4045",
     "340537802f35",
@@ -3603,16 +3587,16 @@
    ]
   },
   "boubyan": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "ahlibankqa": {
    "checked": "2026-11-22",
    "url": "https://www.ahlibank.com.qa/en/media-center/news-press-releases/al-rayyan-sc-and-ahlibank-sign-sponsorship-agreement",
-   "status": "unreachable (URLError)",
+   "status": "ok",
    "links": 4,
-   "scanned": "2026-12-11",
+   "scanned": "2026-12-13",
    "known": [
     "5cfa4a46c75f",
     "fab7c5937f60",
@@ -3625,8 +3609,9 @@
    "url": "https://www.kfh.com/home/Personal/news.html",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
+    "075f713ebb3c",
     "5c08e2870f32",
     "5a09dbdb78b5",
     "6b4c37ba79ad",
@@ -3640,12 +3625,11 @@
     "e39cdc53f343",
     "e3b48aa76d8a",
     "9edeed3c5838",
-    "9b302565b8a5",
-    "86dbd3215f51"
+    "9b302565b8a5"
    ]
   },
   "warba": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found",
    "links": 12,
@@ -3666,12 +3650,12 @@
    ]
   },
   "kib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "cbkw": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3680,7 +3664,7 @@
    "url": "https://www.cbk.com/Media-Library/Press-Releases",
    "status": "ok",
    "links": 109,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "75cd1915c04a",
     "a8804e34fd8a",
@@ -3798,7 +3782,7 @@
    "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/",
    "status": "ok",
    "links": 9,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "dd8fee42a508",
     "ad573810d1de",
@@ -3812,42 +3796,42 @@
    ]
   },
   "sohar": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "bankdhofar": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "ibk": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "bankmuscat": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "burgan": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "nizwa": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "cbo": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "abk": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3856,7 +3840,7 @@
    "url": "https://www.nbk.com/news-and-insights/Media-Relations.html",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "52da315c2d2f",
     "610cdb1a375d",
@@ -3866,27 +3850,27 @@
    ]
   },
   "oab": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "gib": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "stcbank": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "bankabc": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "khcb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3895,7 +3879,7 @@
    "url": "https://gfh.com/",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "62bc1a26ac92",
     "30505311abe1",
@@ -3905,7 +3889,7 @@
    ]
   },
   "aub": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -3914,7 +3898,7 @@
    "url": "https://www.nbo.om/en/Pages/News/Home.aspx",
    "status": "ok",
    "links": 57,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "1ce4089663e9",
     "d644291877af",
@@ -3980,7 +3964,7 @@
    "url": "https://www.alsalambank.com/press-releases/",
    "status": "ok",
    "links": 8,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "4fa841176a90",
     "40b0463de4ea",
@@ -3993,12 +3977,12 @@
    ]
   },
   "cbb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "bbk": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
@@ -4007,7 +3991,7 @@
    "url": "https://nbbonline.com/about/news/",
    "status": "ok",
    "links": 16,
-   "scanned": "2026-12-12",
+   "scanned": "2026-12-13",
    "known": [
     "245733299cbb",
     "9e9ed4ac8849",
@@ -4028,12 +4012,12 @@
    ]
   },
   "bisb": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found"
   },
   "ahlioman": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "url": null,
    "status": "not found",
    "links": 9,
@@ -6241,7 +6225,15 @@
   "05decc4746cb36": "2026-12-11",
   "7de6c6dd73d363": "2026-12-12",
   "195c4f6ab632aa": "2026-12-12",
-  "16f8d1a266183f": "2026-12-12"
+  "16f8d1a266183f": "2026-12-12",
+  "03e456a80b772b": "2026-12-08",
+  "f978bb0d521f24": "2026-12-10",
+  "537d2f94ca7cd6": "2026-12-11",
+  "47d76208023a8e": "2026-12-11",
+  "46dc00bb4091ca": "2026-12-12",
+  "23b08975a1ebe9": "2026-12-12",
+  "e451edf3f49c8a": "2026-12-13",
+  "eeed1bb74ad434": "2026-12-13"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -6251,90 +6243,6 @@
   "https://www.oliverwyman.com/en/insights/agentic-ai-embedded-finance-discoverability/": "2026-12-10"
  },
  "sector_pending": [
-  {
-   "id": "bac997abf775",
-   "date": "2026-11-20",
-   "category": "Maturity & Rankings",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Top European AI and machine learning vendors for banks",
-   "summary": "A ranking of leading AI and machine learning vendors serving European banks in 2027. The analysis identifies key technology providers in the banking AI market.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmFpVnNoRFNmNGVzZDFkOF9YUzlCVmx3cTBCbFNKclhWTkpsR09rMVFZTkZ4V3JkMjY0RU5PclY1NDJNLUNrWXlWWmZsdWsxcmJpdWFrNi10TWJPZUtlMjBSX2tDemZDdE9YSzQ2bUE1eE9pUU1sRGVjcnVxQjViT2w4Z3d0TmRKblJ0c2lidnQtelk1QTc4LTBPYw?oc=5",
-   "source_name": "London Business News",
-   "source_title": "Top 10 European AI and machine learning vendors for banks (2027)",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmFpVnNoRFNmNGVzZDFkOF9YUzlCVmx3cTBCbFNKclhWTkpsR09rMVFZTkZ4V3JkMjY0RU5PclY1NDJNLUNrWXlWWmZsdWsxcmJpdWFrNi10TWJPZUtlMjBSX2tDemZDdE9YSzQ2bUE1eE9pUU1sRGVjcnVxQjViT2w4Z3d0TmRKblJ0c2lidnQtelk1QTc4LTBPYw?oc=5",
-     "name": "London Business News"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-21T04:04:38+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-21"
-   }
-  },
-  {
-   "id": "43ba0c69616c",
-   "date": "2026-11-20",
-   "category": "Regulation & Guidance",
-   "publisher": "European Central Bank",
-   "countries": [
-    "Global"
-   ],
-   "title": "Central bank report on artificial intelligence threats to financial security",
-   "summary": "The European Central Bank issued a report assessing threats posed by artificial intelligence to financial system security. The guidance highlights regulatory concerns about AI risks in banking.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMikgZBVV95cUxPXzdnaG1fd2JlWF84dzNCQ0x1Y29wSlpxY3FxUGVadGZJVlY4QmpoYUlaMVpxekQ0YUVuejQyYWwtRUJlZ3RHc1ZucHp0azQxLWY1aVhESDQwalRoa0xzbkdjLTRBREt4UXJHTm55VE9adVBNYlFBLTQtQmNsWmZYbGZUcjMtN2RkTGFKREVzMC05R05NZVZQbEVqN3J0X21aQU9kR21rZ05KSlc3UFdMSnpuUVpJdnU4Nm03Qm5ySENPcnVobWJKZFpoQUFNSV91Qm5vNXpGaGxLV2RwdXo3d3M4Um84TWVSSHBhUzlkbHNJR1FsaS1ReDhZNHdjSms3Y2xJdGlXOFhFTXg3WThoZkhKZmdmWGVFTG9SazhBUDlDTEVEeU9SQW1JMVU4dlpUVXViMnNJLVZ2cGI3RjVWRUVwcWNWQ2xsZTVYYmw2MGZuXzE5Skdjc29maWNadlo2OGtqbzgxTkRjdEtMLXRzSVpWaVFFWGQyR19hUWpOdUFJc0JsMGQ2dVhXVWxrX0FoYjlXaXNQWGJNdklRN0VQdXhLT2VUSFhjNFNLM3Y0R0l6UG5WTDNpam9OcUhDUFF0LURpbnY0MC1ONmN5cXZWMVRsVE9VMDFMTHpteVlWMVJEOWVPOVFtdkFYRG1KYWt0WjdjOTN4M0JzOUxxZktWNnRKOHFwbWhhVzQzeTFNa25HZUtfQU1BRGtnd1FpSXJYNzBINEZHSW9FNjZlSXhTTUk0Rlk1RFA1UnBObnVtUzUxMW9PTVEzWXREWXZyTElNcVN4MEwyb0RZSFdUYW4zOWN4N21WVW5Memh5Q19xMHNrc1phZG51TUdWWFJ5eC1IeFF0LTRkbjBlam5abkNwZUJybGc2UW1QR2dFV2VDc0VZRW0xM3padjZITldtOVdMeVkxdUpFc2d2U2pUMmFBN0hvOFpzelpJbnFtNTE5dXdac1Y5b21wa1RWdW9UeC1Yc2J6T0k2YTdteUYxaHpnWlF1NXpmLWtrb0ZCZm40QV91NlhXS3dXaHN4RE1CVjFvSkE?oc=5",
-   "source_name": "annahar.com",
-   "source_title": "تقرير البنك المركزي الأوروبي: تهديدات الذكاء الاصطناعي للأمن المالي",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMikgZBVV95cUxPXzdnaG1fd2JlWF84dzNCQ0x1Y29wSlpxY3FxUGVadGZJVlY4QmpoYUlaMVpxekQ0YUVuejQyYWwtRUJlZ3RHc1ZucHp0azQxLWY1aVhESDQwalRoa0xzbkdjLTRBREt4UXJHTm55VE9adVBNYlFBLTQtQmNsWmZYbGZUcjMtN2RkTGFKREVzMC05R05NZVZQbEVqN3J0X21aQU9kR21rZ05KSlc3UFdMSnpuUVpJdnU4Nm03Qm5ySENPcnVobWJKZFpoQUFNSV91Qm5vNXpGaGxLV2RwdXo3d3M4Um84TWVSSHBhUzlkbHNJR1FsaS1ReDhZNHdjSms3Y2xJdGlXOFhFTXg3WThoZkhKZmdmWGVFTG9SazhBUDlDTEVEeU9SQW1JMVU4dlpUVXViMnNJLVZ2cGI3RjVWRUVwcWNWQ2xsZTVYYmw2MGZuXzE5Skdjc29maWNadlo2OGtqbzgxTkRjdEtMLXRzSVpWaVFFWGQyR19hUWpOdUFJc0JsMGQ2dVhXVWxrX0FoYjlXaXNQWGJNdklRN0VQdXhLT2VUSFhjNFNLM3Y0R0l6UG5WTDNpam9OcUhDUFF0LURpbnY0MC1ONmN5cXZWMVRsVE9VMDFMTHpteVlWMVJEOWVPOVFtdkFYRG1KYWt0WjdjOTN4M0JzOUxxZktWNnRKOHFwbWhhVzQzeTFNa25HZUtfQU1BRGtnd1FpSXJYNzBINEZHSW9FNjZlSXhTTUk0Rlk1RFA1UnBObnVtUzUxMW9PTVEzWXREWXZyTElNcVN4MEwyb0RZSFdUYW4zOWN4N21WVW5Memh5Q19xMHNrc1phZG51TUdWWFJ5eC1IeFF0LTRkbjBlam5abkNwZUJybGc2UW1QR2dFV2VDc0VZRW0xM3padjZITldtOVdMeVkxdUpFc2d2U2pUMmFBN0hvOFpzelpJbnFtNTE5dXdac1Y5b21wa1RWdW9UeC1Yc2J6T0k2YTdteUYxaHpnWlF1NXpmLWtrb0ZCZm40QV91NlhXS3dXaHN4RE1CVjFvSkE?oc=5",
-     "name": "annahar.com"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-21T04:04:38+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-21"
-   }
-  },
-  {
-   "id": "6c5cbd13eb14",
-   "date": "2026-11-20",
-   "category": "Regulation & Guidance",
-   "publisher": "Federal Reserve",
-   "countries": [
-    "Global"
-   ],
-   "title": "Federal Reserve official states central bank monitoring AI sector financing methods",
-   "summary": "A Federal Reserve official confirmed the central bank is monitoring financing practices and structures in the AI industry. The statement reflects regulatory oversight of AI-related financial activities.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPTXlLMzNjVW1iUVJwUU1xeUhkM0VNNWNvWERlaGV3ajdSYzFrM2RDVXhoaURFaHUwUGdRczEwQzhFenFmN3dSb2xxeW9ISWpqUWhEbV9FR0Y2eFloODFBWGdEQkZZbDI5QmZWV0ZkNEZnM1BGLVY5Qk5mTDlwQ1RyRlViRE5yVGJEeUEzalU4bDRqV2NWaGc4X3lzSHEtYXRZaXBGb1NQR3hsalNSemhyNHk0VzJHLW9VbThNX21XQUQ2TXgxVEduNUZnc1hCdmV1SVNHMHdwNzBUMnZLWUdqY1YzRlo3V1hyUDA1RnZzaWx1LVdncGVTY3FjM1lnU0ZDUVlQNU9ILV9NSUtjZHpqRVN4RjBYMUhtRkpUbjlLWkN0VG85bFhRc2pURFkwT21NTUxRUktVSE9pTmNqak9WSkZuM3dNXzZ4RHJxVThFcU1IX0xpVExydW1QZ3drUmgxd2YtQTBJWlZOREEzbjRxS2VKQ1F2SlE4WmpUdVdwcURJZ1FsVGV4SWpMMEIwMEEzQnJ1S1YyWjU2Vm9fV0Vsb0E4SlF3NGJGb08xTTZkVm52SzNvNWRDYml1WG5PTVpUZlg1OGU4Q2Y5Tl9XaW5DSzVvcTFCanhueWFkN3loNG50alRJRmhqY0R0ZlBndmt4cVhqWklqVUJZdFFYVml0STVwX0t5TnR3elZ6RU1SQzN1N0tudUZ4M09JNDRJRUVGUzIyTzZyUGVlYkN5SVZ3UnhRcFVTaGpURG5EREFMMXQ4dndwaDVadzJ1b3V6YUYwcEYyb19TQWluNl9iZ2dqcUR1VFJ2OG5IQnNlZmdn?oc=5",
-   "source_name": "المتداول العربي",
-   "source_title": "مسؤولة بالفيدرالي: البنك المركزي يراقب أساليب تمويل قطاع الذكاء الاصطناعي",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPTXlLMzNjVW1iUVJwUU1xeUhkM0VNNWNvWERlaGV3ajdSYzFrM2RDVXhoaURFaHUwUGdRczEwQzhFenFmN3dSb2xxeW9ISWpqUWhEbV9FR0Y2eFloODFBWGdEQkZZbDI5QmZWV0ZkNEZnM1BGLVY5Qk5mTDlwQ1RyRlViRE5yVGJEeUEzalU4bDRqV2NWaGc4X3lzSHEtYXRZaXBGb1NQR3hsalNSemhyNHk0VzJHLW9VbThNX21XQUQ2TXgxVEduNUZnc1hCdmV1SVNHMHdwNzBUMnZLWUdqY1YzRlo3V1hyUDA1RnZzaWx1LVdncGVTY3FjM1lnU0ZDUVlQNU9ILV9NSUtjZHpqRVN4RjBYMUhtRkpUbjlLWkN0VG85bFhRc2pURFkwT21NTUxRUktVSE9pTmNqak9WSkZuM3dNXzZ4RHJxVThFcU1IX0xpVExydW1QZ3drUmgxd2YtQTBJWlZOREEzbjRxS2VKQ1F2SlE4WmpUdVdwcURJZ1FsVGV4SWpMMEIwMEEzQnJ1S1YyWjU2Vm9fV0Vsb0E4SlF3NGJGb08xTTZkVm52SzNvNWRDYml1WG5PTVpUZlg1OGU4Q2Y5Tl9XaW5DSzVvcTFCanhueWFkN3loNG50alRJRmhqY0R0ZlBndmt4cVhqWklqVUJZdFFYVml0STVwX0t5TnR3elZ6RU1SQzN1N0tudUZ4M09JNDRJRUVGUzIyTzZyUGVlYkN5SVZ3UnhRcFVTaGpURG5EREFMMXQ4dndwaDVadzJ1b3V6YUYwcEYyb19TQWluNl9iZ2dqcUR1VFJ2OG5IQnNlZmdn?oc=5",
-     "name": "المتداول العربي"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-21T04:04:38+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-21"
-   }
-  },
   {
    "id": "b6a6df5cdd69",
    "date": "2026-11-22",
@@ -10029,6 +9937,34 @@
     "evidence": "headline",
     "checked": "2026-12-12"
    }
+  },
+  {
+   "id": "c2029bcdc4df",
+   "date": "2026-12-10",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "ECB intensifies probe into banks' AI exposure",
+   "summary": "The ECB is investigating banks' exposure to AI risks and implications. The probe examines regulatory and financial stability dimensions of AI adoption.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbm5YbC1yXzlIRXp3MXdPaS05NkxUcW5PUlQzVEV2b2djVkhFanhnV2tmeGdIWWJJVkhqS1Y3N1BKRWM1a0ZYcDdYdUNBU2l1bmx0RFQ2cjIxSFJ3ZFl0MTVvWmQ3SXRoaHNZNE5jYWl1YzZOc3IzOU9LMFNld1ZzR21fSWdzNjV5LVN1ODN1Q1d2MERkSGNxWmZaMWVsQmsxTVNDYWYyN0h1bmVPWmttVERhRXo?oc=5",
+   "source_name": "TradingView",
+   "source_title": "ECB intensifies probe into banks' AI exposure - report",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbm5YbC1yXzlIRXp3MXdPaS05NkxUcW5PUlQzVEV2b2djVkhFanhnV2tmeGdIWWJJVkhqS1Y3N1BKRWM1a0ZYcDdYdUNBU2l1bmx0RFQ2cjIxSFJ3ZFl0MTVvWmQ3SXRoaHNZNE5jYWl1YzZOc3IzOU9LMFNld1ZzR21fSWdzNjV5LVN1ODN1Q1d2MERkSGNxWmZaMWVsQmsxTVNDYWYyN0h1bmVPWmttVERhRXo?oc=5",
+     "name": "TradingView"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-13T10:07:32+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-13"
+   }
   }
  ],
  "sector_retry": [],
@@ -12000,6 +11936,12 @@
    "anchor": "",
    "confidence": "medium",
    "same": false
+  },
+  "v2|750c49de5757|9b5a0c4a9207": {
+   "merge": true,
+   "anchor": "National Bank of Bahrain staff developing AI banking solutions",
+   "confidence": "high",
+   "same": true
   }
  },
  "annual_reports": {

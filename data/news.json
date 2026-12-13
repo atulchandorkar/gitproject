@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T12:27:06+00:00",
+ "updated_at": "2026-12-13T10:07:38+00:00",
  "items": [
   {
    "id": "e171850a24ff",
@@ -74,6 +74,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXVfRFVnNV84T3E2OEdPbEJ5eGFKaFU1QjJMQ0pTODAzU3RVX2N0T3JJN3FmUlJhU1l2RzlPUE0yUDJpb0pJMDBwUGw2bUpTRXRXazIweVpVSFB0YUFMeDcwcUR2LS14aDQ5Nl90dGlnM0FlbnVubWQzYnJ2Mk9XYTVGWFYtLTBXSTZITGhHRkxGMDRMOXBRM0QzNS05SGc0RVJCeUstbnBUVGpZdlh5WERwZWI3RDJvcGRfMWN3?oc=5",
      "name": "TechAfrica News"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOakZ3YXpNTm1mZ3U0a1NLTzl5Nm1NaXR2R2M4N3RHZXNJeDhEcHMzR1hDc056djB2X2lEWWRYaFJCWUZjdWlCMEhOLXF6b2U2d29WVVc4V0ZEeFVBVGgxVnkxNkpJX0VqbXI0aGpHQ1VmNmdIaHA1ZXc2U284VkhRUzZRaTA5S0Jtc1NqVWhGOF9admUxT3dpQlRJTGhsblc1Q0VYUHlOWm94MDZ5QUxDSjRGVkV5Ync2aUtNeFBON2ppejF2NEZzYXViMUJ0YUo1RUVJcUxYN08tU3VCQTl3bllmYUpMdnAwR25qZ01DaUlCU3JiZ2NNZTJuR293UUstNUh1LVNMQ0VRVTZNMGJQZlZUWFVyMVZmZUJucU1hLTlMemZ3RkxmTUVzMUwwN1BmT3UxNnJ6RnAycFZEaHVaTjlUOHMxX0tRaWRBRnJmNXpvdEc5N2o4WTlDRzRrVDF6SlFaY25iMGxTc0hPbWFlX3kyeDg?oc=5",
+     "name": "البوابة"
     }
    ],
    "language": "en",
@@ -220,6 +224,14 @@
     {
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmpzcE03Z1dLMzMtUlpVcTBXck9GbXZfSGF3d0xuSmtpRUtEcmRZbkxlbzVGOUZGdDlxSV9haER1T1FEQ1pTTXhnS2d1bV9rekhPRURsaUhvYVYzS0w4dEpMb2RTQmVIMDZjQ1hxNHpFSnZlbVF3UzFzSXJxb2wzdF9wd18ycmFObnBPTUFHcVdYU1hjaVNWT3AxUklzQVRNMllPOVNKQkNIb2pOdVdaYmpXdWNtSTR0c2swUg?oc=5",
      "name": "News of Bahrain"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNlRGWFYyQk9BblRMSEFkdVBrWjEtNFpYU0Z6em1xVGZYQkx4WVZNZVpIWkhxRFRJaEg2WEptQ25LZjM3bFN2YndNempQQUs0eG1LdkhqemFfbTcxR3dOR0pJWQ?oc=5",
+     "name": "جريدة البلاد"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxORUVOdWJvQ0xkMFRtXzdTZHpZc3BZSUtuYU9WdXhXS0JXVU5lRUdaZEk2Q0c5U2NLX1FBRW1jZUdIMklESVlxYU0xaWhTTTg2ZjV5YjZqYWN5eUVIN0J0bGhmTnpITnVBdUFqcW1JaGNTRHRua0g3ZnVfelltZHZpcWlfanhsYm5ILVdyaXlSU3kzMnJSVnN4N1poZHFIWTFVZTdjNm1aRUx5OU9Wa2F2UV8tMUlVS2FrYUN2TzlhWURSOHRWM1VIR2FPRDJpeUdZTm5XVVpMbFZ3X2YyN2J2NnB6aWJfSkJscUpYVElvbEFGUjhGdHJMUXVQUlhTeTdjV2JBSVlGSGFMckRRa0VFVDlHS3N1WU5tQWVjcVdGdHV2cFZ4a0xhMVJjY2RGbmMxWTNUX1k0M0p2Q3RldWNpVzJocGkxOUpUNEFHTElnYWN2cFg2OWQ4MFFYNVpROFlSd3lnNkZHQlEwQm1NcjlVLWxXT1YtNFN0Z0oxNnNuV0t1S0pYdDFGdWRLSjZwQ0lWUmtSRXNtU0tFanhXT0E?oc=5",
+     "name": "البوابة"
     }
    ],
    "language": "en",
@@ -233,7 +245,20 @@
    "channels": [],
    "uc_status": "unknown",
    "uc_note": "",
-   "uc_v": 1
+   "uc_v": 1,
+   "merged": [
+    {
+     "id": "9b5a0c4a9207",
+     "date": "2026-12-08",
+     "title": "NBB Group empowers staff to innovate banking solutions with artificial intelligence",
+     "source_title": "مجموعة بنك البحرين الوطني تُمكن كوادرها من ابتكار حلول مصرفية بالذكاء الاصطناعي",
+     "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNlRGWFYyQk9BblRMSEFkdVBrWjEtNFpYU0Z6em1xVGZYQkx4WVZNZVpIWkhxRFRJaEg2WEptQ25LZjM3bFN2YndNempQQUs0eG1LdkhqemFfbTcxR3dOR0pJWQ?oc=5",
+     "source_name": "جريدة البلاد",
+     "summary": "National Bank of Bahrain is enabling its staff to develop artificial intelligence-based banking solutions.",
+     "how": "ai",
+     "anchor": "National Bank of Bahrain staff developing AI banking solutions"
+    }
+   ]
   },
   {
    "id": "e1d7c926e891",
