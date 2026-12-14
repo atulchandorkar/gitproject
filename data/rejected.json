@@ -2482,5 +2482,41 @@
   "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZThMTDV6SnBra3RqQnZlcER3WmhhMGZlUE5IRkdkNmNnaXN2M2hNLXFhNjFiTzhQWmdETEVTckxiM05xR3loc1kxNVdFT2Z5a2RPTkJRc0N5QXAwSFlQbFdROUc3WElvVEd2TEhpSWJNWW5aNlR0ajZyanhlMERYV2VXY20zSHVMU1ZoOTZiZU9yR0FuSGxJ?oc=5",
   "source": "TechAfrica News",
   "reason": "CBB is not named in the source"
+ },
+ {
+  "checked": "2026-12-14",
+  "bank_id": "edb",
+  "date": "2026-12-11",
+  "title": "UAE issues first AI-powered industrial registry and permit through ‘Mira’",
+  "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3RtbEJYUHJjQVFHOVRmM1ZsX1lud3NFN1ZXT2JvV1NvRFdwREJkZzRfdjQtYldXM3lFYUxHN0M4bUdyVXNrUWtPcFI1bVZJNTlaX3hEWEZQNk9QcVJFSVh4Z1VoZzhGelBIc09idlBfUzRnOWZJMlVwNFhabWpfUEE0MmpHSzR1VHh4aHZ4QTRGclN4OXBScDd2MkR1Z1Jab0JxZHpuZngtOHZt0gHHAUFVX3lxTE1CN054ekxRRnZ2VUxKSks0WHpXOG5ZQTlGeXRCX1VUODNDbl9FOEhKS0w3aE1QaTdnYmc1bjQwcG1Ub3hiZ3BzbnBrZE9GZGNaMDdBNDdTV29lZV93ZFN1eEZRd2YzY0R1bkJYVFZYaDNzbkJTMmd6THM1Ylp0cXhkdmNXcF9PSGJHVHFxWkFwVElTTWlYazg5cEFqUF96c2tzRXZZcWc3SmdOOFhvUnk1QVVRLTZ3X0lSM19vVklveXpqWnJLc1E?oc=5",
+  "source": "Emirates 24|7",
+  "reason": "EDB is not named in the source"
+ },
+ {
+  "checked": "2026-12-14",
+  "bank_id": "kfh",
+  "date": "2026-12-13",
+  "title": "«مصارف البحرين» تعلن إطلاق مسرّعة الذكاء الاصطناعي للخدمات المالية والمصرفية",
+  "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjYTFvWHVMUHppb1BmTFdQT0JwbzNQb3NJVWp1YmpmSl9EQmNqRzdBb2l0N3RTNTlUYkV3XzVlRENvWi1oWEdEQk5iV2hZU19qQlZvVFRQOFJ6NDF2RFFTTmE4QQ?oc=5",
+  "source": "Alayam.com",
+  "reason": "KFH is not named in the source"
+ },
+ {
+  "checked": "2026-12-14",
+  "bank_id": "nbb",
+  "date": "2026-12-13",
+  "title": "«مصارف البحرين» تعلن إطلاق مسرّعة الذكاء الاصطناعي للخدمات المالية والمصرفية",
+  "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjYTFvWHVMUHppb1BmTFdQT0JwbzNQb3NJVWp1YmpmSl9EQmNqRzdBb2l0N3RTNTlUYkV3XzVlRENvWi1oWEdEQk5iV2hZU19qQlZvVFRQOFJ6NDF2RFFTTmE4QQ?oc=5",
+  "source": "Alayam.com",
+  "reason": "NBB is not named in the source"
+ },
+ {
+  "checked": "2026-12-14",
+  "bank_id": "enbd",
+  "date": "2026-12-14",
+  "title": "الإمارات دبي أول بنك يتيح التسوق عبر وكلاء الذكاء الاصطناعي",
+  "source_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZ2ZRYTNxV1M3LW1Oci1mdTFqQ05TQlhBVjhzLTdnYnUwbkxxYUdFSTVJS1VpU1lYU1VkaUhXTU1leHFJd21NTVlkMUxRbjFFaWFXSnpiX2NTdnVnblgtZHZKWW5OU0xUazlsOGF4UHFXa1BDaVRVR0lBR0NjdWRYaW1scjlkNndLbk56d1Q5WkdTcklQOUhHMHB3cVVSWHRWR2VqdGt0ZUVHdEo1U0lrYm13cTRZeUpINzljWWdtQjdZUjdXVXRlZDE0eEkwQlY3TXRDVlN1WmU4d0RVV2pVazgtRk5yelF1THBVb3kyNnRxb3hsRTlfVmhOMUtlakxpY2pZbjh0QlRkcUdZNWtnV0xJa0o5T0ZHVG1mekxiMTRBT1R5dk1CMmNOWEtpcXp0cDdrWVNLS2J6eG83NTg3d1JQNzVzUQ?oc=5",
+  "source": "شبكة رؤية الإخبارية",
+  "reason": "Emirates NBD is not named in the source"
  }
 ]

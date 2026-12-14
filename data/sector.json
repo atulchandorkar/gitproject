@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-13T10:07:38+00:00",
+ "updated_at": "2026-12-14T10:49:50+00:00",
  "items": [
+  {
+   "id": "06dbc3c8fc22",
+   "date": "2026-12-11",
+   "category": "Regulation & Guidance",
+   "publisher": "Dubai Financial Services Authority",
+   "countries": [
+    "Global"
+   ],
+   "title": "DFSA advances AI-enabled regulation with deployment of agentic AI across regulatory functions",
+   "summary": "The Dubai Financial Services Authority deployed agentic AI across its regulatory functions to enhance supervisory capabilities. This represents a regulator's adoption of advanced AI technology to strengthen financial oversight.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNWtsbHQxYXEtVUhpeERVQ0twYWhvOFBXU2Q2V1loc0NaZ2htODNDWU9PNW5qRE4wVnIyMHFMb2Z5UGF1YUs4RGpyZnVYdHlYX1lsdWZmMTNEaElwMFF3dDFNOUk5TGpjRElKeGREREo3cXAwWmQtajhQS1ZGWHUwcTNYaDQzSUt5bEdjb0thaHB3SE5YRFppczBVTlEyT0pkOUxidEpwX2pacElPQ050T01fRFc4Z3QyR3B4QnNFc3lQSzEwUm1xYnVGZEU2UndvdEJlZ1JKTEJRRlMtRUlHcG5FUTVpMUM5T3ZFcg?oc=5",
+   "source_name": "Zawya",
+   "source_title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNWtsbHQxYXEtVUhpeERVQ0twYWhvOFBXU2Q2V1loc0NaZ2htODNDWU9PNW5qRE4wVnIyMHFMb2Z5UGF1YUs4RGpyZnVYdHlYX1lsdWZmMTNEaElwMFF3dDFNOUk5TGpjRElKeGREREo3cXAwWmQtajhQS1ZGWHUwcTNYaDQzSUt5bEdjb0thaHB3SE5YRFppczBVTlEyT0pkOUxidEpwX2pacElPQ050T01fRFc4Z3QyR3B4QnNFc3lQSzEwUm1xYnVGZEU2UndvdEJlZ1JKTEJRRlMtRUlHcG5FUTVpMUM5T3ZFcg?oc=5",
+     "name": "Zawya"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-14T10:49:39+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "pdf_checked": "2026-12-14"
+  },
   {
    "id": "bbd19349df3c",
    "date": "2026-12-11",
@@ -8960,35 +8989,6 @@
     "level": "corroborated",
     "evidence": "headline",
     "checked": "2026-10-05"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "958a7422d509",
-   "date": "2025-12-12",
-   "category": "Expert Views",
-   "publisher": "McKinsey & Company",
-   "countries": [
-    "Global"
-   ],
-   "title": "Agentic AI reimagining banking operations across Asia",
-   "summary": "McKinsey examines how agentic AI is transforming banking operations throughout Asia. The analysis highlights implementation patterns and strategic implications for regional institutions.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTk13UmZoX2VRbU44cE14MVhfcms2ZUxjak9rajhWcVNqUTdwZ1kyakFuczFOTVU3ZU14cmlqS090bDlXcGZuSkRFYWNabTRvTm04RHZsTnU0V012cWFyNl9KVndNb01Id2lCYnJqVlcxRnlLTl93czhrUFd3bWdiRE9IcHFhZnRGdVZYanBKRDZoWkFnX3NfZExRZDBqR1EtM1Q1bVJ2LUdWenhoeGZoQWhXUGRtT0lBWGprTklKUQ?oc=5",
-   "source_name": "McKinsey & Company",
-   "source_title": "AI in Asia: Reimagining banking operations through agentic AI",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTk13UmZoX2VRbU44cE14MVhfcms2ZUxjak9rajhWcVNqUTdwZ1kyakFuczFOTVU3ZU14cmlqS090bDlXcGZuSkRFYWNabTRvTm04RHZsTnU0V012cWFyNl9KVndNb01Id2lCYnJqVlcxRnlLTl93czhrUFd3bWdiRE9IcHFhZnRGdVZYanBKRDZoWkFnX3NfZExRZDBqR1EtM1Q1bVJ2LUdWenhoeGZoQWhXUGRtT0lBWGprTklKUQ?oc=5",
-     "name": "McKinsey & Company"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "official",
-    "evidence": "headline",
-    "checked": "2026-10-06"
    },
    "pdf_checked": "2026-10-06"
   }

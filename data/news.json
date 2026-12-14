@@ -1,6 +1,238 @@
 {
- "updated_at": "2026-12-13T10:07:38+00:00",
+ "updated_at": "2026-12-14T10:49:50+00:00",
  "items": [
+  {
+   "id": "574a77638a28",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-14",
+   "title": "Emirates NBD launches agentic commerce and payment passkeys in the region",
+   "summary": "Emirates NBD has become the first bank in the region to launch agentic commerce capabilities and payment passkeys.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "Generative AI & Copilots"
+   ],
+   "tags": [
+    "Agentic AI",
+    "Commerce platform",
+    "Payment innovation"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObmIxOTlZNEJXQzd5cmlWZ0FfQzdHRms5bFNGSmVrNU0xLXN6VW9yaWUyWEtsci1HcmliX2UtMmtCd0N0YjZKSUtqN1RLV19FUFlaeFF0bi00TlVIazRyb05Gb0E3OTlHNFJESnNRbUQyY281NGpuMXA1VWtqbjJocjlJOEVDa3V0X2IwT2dyQXBPMFVtM281S05xTnpJbm5Rb2xMUW9zUTU4Z2ZrXzdrZHdKb24teXZJUklRRkU1ZDVPMVR1WE00OHRhaDJCTGU0Z3pPQkV3QUVZR21VNXJQSloyeWNDcHBKcWRXRXNZOWpTSXdsVVk1Q0VQaUE?oc=5",
+   "source_name": "Zawya",
+   "source_title": "Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObmIxOTlZNEJXQzd5cmlWZ0FfQzdHRms5bFNGSmVrNU0xLXN6VW9yaWUyWEtsci1HcmliX2UtMmtCd0N0YjZKSUtqN1RLV19FUFlaeFF0bi00TlVIazRyb05Gb0E3OTlHNFJESnNRbUQyY281NGpuMXA1VWtqbjJocjlJOEVDa3V0X2IwT2dyQXBPMFVtM281S05xTnpJbm5Rb2xMUW9zUTU4Z2ZrXzdrZHdKb24teXZJUklRRkU1ZDVPMVR1WE00OHRhaDJCTGU0Z3pPQkV3QUVZR21VNXJQSloyeWNDcHBKcWRXRXNZOWpTSXdsVVk1Q0VQaUE?oc=5",
+     "name": "Zawya"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDNHLUN2VGFGTE5hWEl0cnc2aXdrcHVuc19nejJtOUN3M0VWMGJ2cW5iVWE0dU5ucV9NLXVPa3Z6ZDY1SHBsRTJfcHc1MnM2ck5wckcyaFdnZ0Nvb0h0a1FhS0w4UWF1S2UxZHlCMVFHMG5YcjRHTGpJVG5LRndWRU0zMU1IYnYzSE13TFFKdTdydzJMLS15Ukk3ZUxsa2JjVndFREJhXy1paE5DTjgySEVQWDN4N1lKZ2E4NUNsd0Q3RTBrempNVV9IZnE3Qnk3ZUE?oc=5",
+     "name": "Big News Network.com"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-14T10:45:37+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "use_cases": [
+    "nbo"
+   ],
+   "channels": [
+    "mobile",
+    "online"
+   ],
+   "uc_status": "live",
+   "uc_note": "Agentic AI for commerce and payment passkeys",
+   "uc_v": 1
+  },
+  {
+   "id": "9fc81322f0aa",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-14",
+   "title": "Emirates NBD launches trade services via AI agents",
+   "summary": "Emirates NBD has launched trade services powered by artificial intelligence agents.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "Generative AI & Copilots"
+   ],
+   "tags": [
+    "AI agents",
+    "Trade finance",
+    "Banking services"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rZTdVX21fbTJfMU9jMzRITHhTN3laSTBNeXF1NEpnMXRvYzl3aHVkZjVHSk4tT3JXNU42NmxsV0hfWEFsTGdtOVEwRlRiMHkwVW5aVGxTQ0ljVWVYWEJfaEc1WjdxWWJ2QU9r?oc=5",
+   "source_name": "البيان",
+   "source_title": "«الإمارات دبي الوطني» يطلق خدمات التجارة عبر وكلاء الذكاء الاصطناعي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rZTdVX21fbTJfMU9jMzRITHhTN3laSTBNeXF1NEpnMXRvYzl3aHVkZjVHSk4tT3JXNU42NmxsV0hfWEFsTGdtOVEwRlRiMHkwVW5aVGxTQ0ljVWVYWEJfaEc1WjdxWWJ2QU9r?oc=5",
+     "name": "البيان"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNV3VXejBqbVFRMTFvZWduT3hySkRySnlrZ0I0ZmstbVRidkhmb2Z2cFZ3OHRfUFdMc2F2X2ZKUjgxS0pOVDNrNDNja25FSGZNeGVHVHloVWIxYmlMeDR6WmVneVBvWmFXU0xLOW81b1Uzb3M5ZWRqVU9icU9EeG5ZMW92ZlhaQ0ZJYXNyalVOa1ZGUGlCUTlqSEstYzVNd0JkeU5pZC13dkdKU2h0c0dZcDZBVm44VXBFMWp4Q25FVU9LX0J3OENiRjI3eVo2dWZMcWg5QmNyc29sN3lfaFVQbFVPcHpPQjRnbm55V2ExcVBVRFZhWVdOcEZ6ZjhlVVJ3LWFTbHhlSmVIZjFzLTVUWTdDUDl5SThUR3VqTVhfcXBOUWxPdEhHWVE5aFFORVd1ek5iTHdSVTJsU3V1SlFkcjdiWlc2M3hxUmlPR1FYOVpKTGpvYk04MVlVa1FzZEJKVHB3OFB3NDdlbl9yRzhraVdHTjl3aU43?oc=5",
+     "name": "صوت الإمارات"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-14T10:45:37+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "use_cases": [
+    "trade_finance"
+   ],
+   "channels": [],
+   "uc_status": "live",
+   "uc_note": "AI agents powering trade finance services",
+   "uc_v": 1
+  },
+  {
+   "id": "ad7c7ce02b09",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-14",
+   "title": "Emirates NBD adds AI purchase controls and payment passkeys to ENBD X app",
+   "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "Generative AI & Copilots"
+   ],
+   "tags": [
+    "AI payment controls",
+    "Digital banking",
+    "Mobile app"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
+   "source_name": "PCMag Middle East",
+   "source_title": "Emirates NBD Adds AI Purchase Controls and Payment Passkeys to ENBD X",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
+     "name": "PCMag Middle East"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYkhPWnczT1ZnZXU5S1MxcV8tQ3VLVVd2OWt4RFFxNmN4b0pqYkNqYzg0VEUya21ZU3lPWUhyVUZsM3l4cXMxd3RLREplUDR4Q3UxeXZVeVI0ZXphcXFQT0ZRVWpFTUFVMFNJcTNDQTFqYVhucWYw?oc=5",
+     "name": "Tbreak UAE"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-14T10:45:37+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "use_cases": [
+    "fraud"
+   ],
+   "channels": [
+    "mobile"
+   ],
+   "uc_status": "live",
+   "uc_note": "AI-powered purchase controls in mobile app",
+   "uc_v": 1
+  },
+  {
+   "id": "ac2e69236203",
+   "bank_id": "kib",
+   "country": "KW",
+   "date": "2026-12-13",
+   "title": "KIB receives Central Bank approval to implement three advanced AI solutions from Microsoft",
+   "summary": "Kuwait International Bank has received Central Bank of Kuwait approval to implement three advanced AI solutions powered by Microsoft.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations",
+    "Tech Vendor Partnerships"
+   ],
+   "tags": [
+    "AI implementation",
+    "Microsoft partnership",
+    "Advanced solutions"
+   ],
+   "partners": [
+    "Microsoft"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdy1hTDNKTlF1dkotRlJreUFlaWdCR0FlS2pvODE3MHdjbnVMVHdoZVR2bF9qbEJvUUNzZlc2SHJxUnRCNGdKX0dGb0RMYkdPQVBtdXlXMW51NUxhM2dmcWh4bmpMUTVOYlNRa0pCcmdDYjVHQjZwQndIWU9qR21McGtOQXJhR1BzUk1kSU16UEZxaVQ1M3lleVpfUFd4RW5TX3laTVdsYkVoMzBPSE5hN2c0MnhrVUU2Z0ZETjNzNUVUVjR4cVhpZ0JybjBfUGQwckdrSzVMeGo2eVFLbHBjeW4xd2JicHpWSGt5azNNaXEtUjNf?oc=5",
+   "source_name": "Zawya",
+   "source_title": "KIB receives Central Bank of Kuwait approval to implement three advanced AI solutions from Microsoft",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdy1hTDNKTlF1dkotRlJreUFlaWdCR0FlS2pvODE3MHdjbnVMVHdoZVR2bF9qbEJvUUNzZlc2SHJxUnRCNGdKX0dGb0RMYkdPQVBtdXlXMW51NUxhM2dmcWh4bmpMUTVOYlNRa0pCcmdDYjVHQjZwQndIWU9qR21McGtOQXJhR1BzUk1kSU16UEZxaVQ1M3lleVpfUFd4RW5TX3laTVdsYkVoMzBPSE5hN2c0MnhrVUU2Z0ZETjNzNUVUVjR4cVhpZ0JybjBfUGQwckdrSzVMeGo2eVFLbHBjeW4xd2JicHpWSGt5azNNaXEtUjNf?oc=5",
+     "name": "Zawya"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-14T10:45:37+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "9aacc6217925",
+   "bank_id": "cbb",
+   "country": "BH",
+   "date": "2026-12-13",
+   "title": "CBB and ARRAY sign agreement to develop AI-driven SupTech solutions",
+   "summary": "The Central Bank of Bahrain has signed an agreement with ARRAY to develop AI-driven supervisory technology solutions.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Regulation & Policy"
+   ],
+   "tags": [
+    "SupTech",
+    "AI partnership",
+    "Regulatory technology"
+   ],
+   "partners": [
+    "ARRAY"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUdVMXZJUnJxLWxLdW03WFkxS2l1YlBKZXM0T2o5S3JpbHFzZ3pLaW5kb1d3dWpKd09TaWZJTllVRE9WWnlPWmFNV0NOa2RZVXc4WEpxQkJWeHpHRDRTV0lZRFlnWUU4ZEd4NGcxdDN5dzd2c0Zjck1sTDNUZHU0NHhqMGZsR2lZdWlkclBySlhhWG50STdveXpwMGViN3FkRmJyeW5TOWRsbUd1S1E?oc=5",
+   "source_name": "Gulf Daily News (Bahrain)",
+   "source_title": "Bahrain Business: CBB and ARRAY sign agreement to develop AI-driven SupTech solutions",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUdVMXZJUnJxLWxLdW03WFkxS2l1YlBKZXM0T2o5S3JpbHFzZ3pLaW5kb1d3dWpKd09TaWZJTllVRE9WWnlPWmFNV0NOa2RZVXc4WEpxQkJWeHpHRDRTV0lZRFlnWUU4ZEd4NGcxdDN5dzd2c0Zjck1sTDNUZHU0NHhqMGZsR2lZdWlkclBySlhhWG50STdveXpwMGViN3FkRmJyeW5TOWRsbUd1S1E?oc=5",
+     "name": "Gulf Daily News (Bahrain)"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-14T10:45:37+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-14"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "e171850a24ff",
    "bank_id": "cbb",
@@ -11,14 +243,20 @@
    "category": "AI Regulation & Policy",
    "topics": [
     "AI Regulation & Policy",
-    "AI Adoption in Operations"
+    "AI Adoption in Operations",
+    "Tech Vendor Partnerships"
    ],
    "tags": [
     "Supervisory AI",
     "Financial regulation",
-    "AI systems"
+    "AI systems",
+    "SupTech",
+    "AI partnership",
+    "Regulatory technology"
    ],
-   "partners": [],
+   "partners": [
+    "Bahrain Mumtalakat"
+   ],
    "impact": "",
    "source_url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQeEVwVEdSLWxCY013QlhLUW9wOHFLcmNMS0hsbkNFVnBCQmpQTUxPaExOM216QktKOHVCLUppV3YxbEdPN09kamFsd3pPWlV4S3NEempvZmtDMnJJVENlMnlXeEhvNndBRHlNa0V0cUlPdC1BY0Z3c2NaV1ptTFBLTmE2MU9wVVNGY0dtZ0ZCYk1BcXVFa0wwX3ZXS3dJR3FsdDA0NUk1OEprUzhYQmxhemIxcTRla0dxVFlpMlJDQnJTdFlNeHZEOHNzN3ViT3YwWElxOU41YWJhelMtQ1ozcktOS0dkTGQwTDlBd2lha2RhZDRhWGNLQ2ZnR0ppX1oxWHVjdGdmOGh1T3pmRWlTQWF3QW5MQ08zOFE0akJPXzl0TkZIaEQ1UENxMl9BRG1nNjU0d0tJN2pZZDZEaTVqWV9DNWFoQ2JSQ1BBWlBNb21FeVo3cGR5TFJUeXBJNU83OWlMaGdaUEdCWWptT1VMS25MMExuTk9ta2paYUpQQ2FfT2dfTktySzE5UUh5Zkllcy1lcXltcWFjQ1AwNEdzTWVkcDVZNUwxNjhjbEt3Q3JxMTA4eURHS1c0Slg2SlZMeTNGX0t2SWFxNmxXQnhWN01IRlBxU2NmMGY4UnVwdWM5WHAyNUZVdVBtVFdwR0NzRXN3VGlqVTQ1bjBtN2hldjJobXZQc3paRGxkTUdoa0h0VnVITkpfZ2U4OHdfX3VLMXVLZ1l6S2huRDVSWHhpQmJ2N1lkRmRvUVFCdTd6bkNlVjk0X2ZnNE5rallWVzZyMldIdUdOMmFiN3drS3MxM2pPdG5lQQ?oc=5",
    "source_name": "مباشر",
@@ -27,6 +265,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxQeEVwVEdSLWxCY013QlhLUW9wOHFLcmNMS0hsbkNFVnBCQmpQTUxPaExOM216QktKOHVCLUppV3YxbEdPN09kamFsd3pPWlV4S3NEempvZmtDMnJJVENlMnlXeEhvNndBRHlNa0V0cUlPdC1BY0Z3c2NaV1ptTFBLTmE2MU9wVVNGY0dtZ0ZCYk1BcXVFa0wwX3ZXS3dJR3FsdDA0NUk1OEprUzhYQmxhemIxcTRla0dxVFlpMlJDQnJTdFlNeHZEOHNzN3ViT3YwWElxOU41YWJhelMtQ1ozcktOS0dkTGQwTDlBd2lha2RhZDRhWGNLQ2ZnR0ppX1oxWHVjdGdmOGh1T3pmRWlTQWF3QW5MQ08zOFE0akJPXzl0TkZIaEQ1UENxMl9BRG1nNjU0d0tJN2pZZDZEaTVqWV9DNWFoQ2JSQ1BBWlBNb21FeVo3cGR5TFJUeXBJNU83OWlMaGdaUEdCWWptT1VMS25MMExuTk9ta2paYUpQQ2FfT2dfTktySzE5UUh5Zkllcy1lcXltcWFjQ1AwNEdzTWVkcDVZNUwxNjhjbEt3Q3JxMTA4eURHS1c0Slg2SlZMeTNGX0t2SWFxNmxXQnhWN01IRlBxU2NmMGY4UnVwdWM5WHAyNUZVdVBtVFdwR0NzRXN3VGlqVTQ1bjBtN2hldjJobXZQc3paRGxkTUdoa0h0VnVITkpfZ2U4OHdfX3VLMXVLZ1l6S2huRDVSWHhpQmJ2N1lkRmRvUVFCdTd6bkNlVjk0X2ZnNE5rallWVzZyMldIdUdOMmFiN3drS3MxM2pPdG5lQQ?oc=5",
      "name": "مباشر"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTAyZjlDN0oyaUdvNjlLWmtNaUk1VmZpU3ZMV2RicU1QektHc0M1WHlDWFgyNzMtakY3OE15ekFidWdCYzJuM2xQUFI1ZnZHM0RXUnBrejZRWnBCaUF2YTNfNHphVUxKOG43aFRUZTBrT3g5N2VZbERaMnktZ3NKNHR3RG5ub0M4MVU5UDJZNF9UUFFycG83aXFTbXM2a2ZXdjE4Q1RqcXJkMkVfX1dkeA?oc=5",
+     "name": "TradeArabia"
     }
    ],
    "language": "ar",
@@ -40,7 +282,20 @@
    "channels": [],
    "uc_status": "unknown",
    "uc_note": "",
-   "uc_v": 1
+   "uc_v": 1,
+   "merged": [
+    {
+     "id": "eb74937839e5",
+     "date": "2026-12-12",
+     "title": "Central Bank of Bahrain partners with Mumtalakat to develop AI SupTech solutions",
+     "source_title": "CBB joins Bahrain Mumtalakat unit to develop AI-based SupTech solutions",
+     "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTAyZjlDN0oyaUdvNjlLWmtNaUk1VmZpU3ZMV2RicU1QektHc0M1WHlDWFgyNzMtakY3OE15ekFidWdCYzJuM2xQUFI1ZnZHM0RXUnBrejZRWnBCaUF2YTNfNHphVUxKOG43aFRUZTBrT3g5N2VZbERaMnktZ3NKNHR3RG5ub0M4MVU5UDJZNF9UUFFycG83aXFTbXM2a2ZXdjE4Q1RqcXJkMkVfX1dkeA?oc=5",
+     "source_name": "TradeArabia",
+     "summary": "The Central Bank of Bahrain is working with Bahrain Mumtalakat to develop AI-based supervisory technology solutions.",
+     "how": "ai",
+     "anchor": "Mumtalakat"
+    }
+   ]
   },
   {
    "id": "bce111e80fd3",
@@ -205,7 +460,10 @@
    ],
    "tags": [
     "AI solutions",
-    "Banking operations"
+    "Banking operations",
+    "AI innovation",
+    "Staff empowerment",
+    "Banking solutions"
    ],
    "partners": [],
    "impact": "",
@@ -232,6 +490,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxORUVOdWJvQ0xkMFRtXzdTZHpZc3BZSUtuYU9WdXhXS0JXVU5lRUdaZEk2Q0c5U2NLX1FBRW1jZUdIMklESVlxYU0xaWhTTTg2ZjV5YjZqYWN5eUVIN0J0bGhmTnpITnVBdUFqcW1JaGNTRHRua0g3ZnVfelltZHZpcWlfanhsYm5ILVdyaXlSU3kzMnJSVnN4N1poZHFIWTFVZTdjNm1aRUx5OU9Wa2F2UV8tMUlVS2FrYUN2TzlhWURSOHRWM1VIR2FPRDJpeUdZTm5XVVpMbFZ3X2YyN2J2NnB6aWJfSkJscUpYVElvbEFGUjhGdHJMUXVQUlhTeTdjV2JBSVlGSGFMckRRa0VFVDlHS3N1WU5tQWVjcVdGdHV2cFZ4a0xhMVJjY2RGbmMxWTNUX1k0M0p2Q3RldWNpVzJocGkxOUpUNEFHTElnYWN2cFg2OWQ4MFFYNVpROFlSd3lnNkZHQlEwQm1NcjlVLWxXT1YtNFN0Z0oxNnNuV0t1S0pYdDFGdWRLSjZwQ0lWUmtSRXNtU0tFanhXT0E?oc=5",
      "name": "البوابة"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11STlBQzYwWWZma19xX3FxWmZ0VTRjaTRjSVB2VmVqTGxobzFDN2FHaHA5VmNqaUVHNUg3VkVrVEZBOHVRejUxZG1GWWdhQXhqM0RXN3F3VjR5VDhFa2c?oc=5",
+     "name": "أخبار الخليج"
     }
    ],
    "language": "en",
@@ -257,6 +519,17 @@
      "summary": "National Bank of Bahrain is enabling its staff to develop artificial intelligence-based banking solutions.",
      "how": "ai",
      "anchor": "National Bank of Bahrain staff developing AI banking solutions"
+    },
+    {
+     "id": "a7c9934f48fc",
+     "date": "2026-12-08",
+     "title": "National Bank of Bahrain empowers staff to innovate AI-powered banking solutions",
+     "source_title": "مجموعة بنك البحرين الوطني تمكن كوادرها من ابتكار حلول مصرفية بالذكاء الاصطناعي",
+     "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11STlBQzYwWWZma19xX3FxWmZ0VTRjaTRjSVB2VmVqTGxobzFDN2FHaHA5VmNqaUVHNUg3VkVrVEZBOHVRejUxZG1GWWdhQXhqM0RXN3F3VjR5VDhFa2c?oc=5",
+     "source_name": "أخبار الخليج",
+     "summary": "National Bank of Bahrain is enabling its teams to develop innovative banking solutions using artificial intelligence.",
+     "how": "ai",
+     "anchor": "National Bank of Bahrain"
     }
    ]
   },
