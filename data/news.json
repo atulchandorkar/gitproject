@@ -1,6 +1,186 @@
 {
- "updated_at": "2026-12-14T10:49:50+00:00",
+ "updated_at": "2026-12-15T16:53:11+00:00",
  "items": [
+  {
+   "id": "bf0d280cdbf2",
+   "bank_id": "sama",
+   "country": "SA",
+   "date": "2026-12-15",
+   "title": "Saudi Central Bank Governor Warns of AI and Digital Asset Risks",
+   "summary": "The Governor of the Saudi Central Bank has warned about risks associated with artificial intelligence and digital assets.",
+   "category": "AI Regulation & Policy",
+   "topics": [
+    "AI Regulation & Policy",
+    "Fraud, Risk & Compliance"
+   ],
+   "tags": [
+    "AI risks",
+    "Policy",
+    "Financial stability"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOcHNCcTlPV2FWQ3VJN3kxS29TWGYzajMzZWFpUWMwZEZFRHF5b1QwZFViam5GZ0p4SkFoVkFCeWlpQ0Q1aDlKcDFfWmxCRm9XMlpRcUxRX0V5WElSSk9PRWhlVmoxemVjYjlPRy04NHJqNWdNei1FQ2l3emtteXYyUjZPemxCcWhHWUZUMnJrVFRsdzItRkVlaDNXdDFzbTlpWHZsQUFyS2xvX3lzNkVhWVRpN1dfM0V3czlVeGNtdGJjaVpSblNleC1lVUVuNzZpX2lqN0Etdm5icy1JZzI0LTZGV0UtVkhpakhmbE13MWdEUXpnWU1jWTVXMlpFMXI3UG1OTHhScFJSMGF6V3JOUjZ4X2RrUTdGUHZseDZDSTd6U2NkQnFRdWhlc04xdEdXbzFDaWd1Y190V1FPRlQ4TjJ6bV9kVzhWazJ3UXBkNzM3VHNLc21kTGhPRXNrQ2dYbXF6VnVjejFIY2E2dXBiMVpsOEtVS0JJSWJMcTI0T3E2NlJOLXo1OTAyMWR3UDJiRFduQ05rU0J2Q2pMMHNpYWFKQjd3NHM4MEQ1YjJUSDZwd2lnVm1XUHVHTUoybUVaTHNkT2k0SUw5OGxKWEZKWGdqT2lyVFRPY1Q1NEhORjBYamg0MTI3b1JYNnc0VDlSV3AxeWc5YXVQaWVubWNRT2daOGZDZW41Uzh1bmY5MG9rVXJsXzN2clNEOEVPc2djRGFiTXFncmQtNGtmUGl2SW16b0pvc0wybk91SGNNM2hIbXV1NVM3dFVITDJhbW1KWklIbGdXY19kZkxlWVFoeHJYRGpZdTlHeTM2R0FTVzk2R3hHVVHSAfsEQVVfeXFMUEpHSGx2SkNHUkZVWENnaHlzUmVnOVQ5NUFJQ0NYMXZMcU1La1oycEhKN0w0WDhOV0xSSDZMdC1jbThFTUd2R3pMc1JYZndwUENhVXJSa19XbkxlRlg3azNHQ0F0bG12Tzl0cUM3WWtxVG51NGx4VmRBR1RoazZ5MGRpeXI1SmpLRWl3dF9lM21GTWItNzhzMWx0MUxyQ21mNW5HXzVubklGTExaTS1NSW53MVNCenN2MFhqY3VZY1h1N0ZmSEJ1RkVnOGExSjk2bnV6MDE3dWlkc3lfTUF4RnJQZVVtemZoekRQdFBXZUZlQXZtb0pXSlJtcklCZWRTbkk4WlZZOU15MDdTOFBTejNWdDY4ZXB1b3RRLVl5UUM4RnlHWXFoT2hQODQxN0pzTWpKSDhyYXhoZk1yeTJVSC1UVEVJSnFWWk5oU3JZWEYzd1hmZzlEVnNhaWN3MGdtQjg0UFNQM09kYzFHLWNaUjlpd2tESTA2b2sySzFPZnVlaWVkQkFzZXVNaFgxWk9hY3F6X1AxNFJfaWZVZkhUaUhxMG1KYU5uOXlJblBZSW0wdkVpdDNmZHQ0NmtfZ1pXX2dJcXhFX1RISVNXX2g1dDVoZ3dla29wQjcyUmtGdUZ4Tm0wZHBSODVQSWJLcDlsZW9Jd0lGdW9JRlAwS1hsc0J5V1gzODFTZ2pyMEh3TFdlQ2xpQ2x2TWdiVFU1U3lScGMxSE4zZkdhU2JhTWU4WV85UWlpV2hoc0loSGN0a3JoVy1wWWVfOWo1VU56Q3Q3MnJ5WHlRVHZEUVJqRDY1cEJicFJlMFdhTGktNFVxVUU2NjFtS1hRRkQ1TXc?oc=5",
+   "source_name": "العربية",
+   "source_title": "محافظ البنك المركزي السعودي يحذر من مخاطر الذكاء الاصطناعي والأصول الرقمية",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOcHNCcTlPV2FWQ3VJN3kxS29TWGYzajMzZWFpUWMwZEZFRHF5b1QwZFViam5GZ0p4SkFoVkFCeWlpQ0Q1aDlKcDFfWmxCRm9XMlpRcUxRX0V5WElSSk9PRWhlVmoxemVjYjlPRy04NHJqNWdNei1FQ2l3emtteXYyUjZPemxCcWhHWUZUMnJrVFRsdzItRkVlaDNXdDFzbTlpWHZsQUFyS2xvX3lzNkVhWVRpN1dfM0V3czlVeGNtdGJjaVpSblNleC1lVUVuNzZpX2lqN0Etdm5icy1JZzI0LTZGV0UtVkhpakhmbE13MWdEUXpnWU1jWTVXMlpFMXI3UG1OTHhScFJSMGF6V3JOUjZ4X2RrUTdGUHZseDZDSTd6U2NkQnFRdWhlc04xdEdXbzFDaWd1Y190V1FPRlQ4TjJ6bV9kVzhWazJ3UXBkNzM3VHNLc21kTGhPRXNrQ2dYbXF6VnVjejFIY2E2dXBiMVpsOEtVS0JJSWJMcTI0T3E2NlJOLXo1OTAyMWR3UDJiRFduQ05rU0J2Q2pMMHNpYWFKQjd3NHM4MEQ1YjJUSDZwd2lnVm1XUHVHTUoybUVaTHNkT2k0SUw5OGxKWEZKWGdqT2lyVFRPY1Q1NEhORjBYamg0MTI3b1JYNnc0VDlSV3AxeWc5YXVQaWVubWNRT2daOGZDZW41Uzh1bmY5MG9rVXJsXzN2clNEOEVPc2djRGFiTXFncmQtNGtmUGl2SW16b0pvc0wybk91SGNNM2hIbXV1NVM3dFVITDJhbW1KWklIbGdXY19kZkxlWVFoeHJYRGpZdTlHeTM2R0FTVzk2R3hHVVHSAfsEQVVfeXFMUEpHSGx2SkNHUkZVWENnaHlzUmVnOVQ5NUFJQ0NYMXZMcU1La1oycEhKN0w0WDhOV0xSSDZMdC1jbThFTUd2R3pMc1JYZndwUENhVXJSa19XbkxlRlg3azNHQ0F0bG12Tzl0cUM3WWtxVG51NGx4VmRBR1RoazZ5MGRpeXI1SmpLRWl3dF9lM21GTWItNzhzMWx0MUxyQ21mNW5HXzVubklGTExaTS1NSW53MVNCenN2MFhqY3VZY1h1N0ZmSEJ1RkVnOGExSjk2bnV6MDE3dWlkc3lfTUF4RnJQZVVtemZoekRQdFBXZUZlQXZtb0pXSlJtcklCZWRTbkk4WlZZOU15MDdTOFBTejNWdDY4ZXB1b3RRLVl5UUM4RnlHWXFoT2hQODQxN0pzTWpKSDhyYXhoZk1yeTJVSC1UVEVJSnFWWk5oU3JZWEYzd1hmZzlEVnNhaWN3MGdtQjg0UFNQM09kYzFHLWNaUjlpd2tESTA2b2sySzFPZnVlaWVkQkFzZXVNaFgxWk9hY3F6X1AxNFJfaWZVZkhUaUhxMG1KYU5uOXlJblBZSW0wdkVpdDNmZHQ0NmtfZ1pXX2dJcXhFX1RISVNXX2g1dDVoZ3dla29wQjcyUmtGdUZ4Tm0wZHBSODVQSWJLcDlsZW9Jd0lGdW9JRlAwS1hsc0J5V1gzODFTZ2pyMEh3TFdlQ2xpQ2x2TWdiVFU1U3lScGMxSE4zZkdhU2JhTWU4WV85UWlpV2hoc0loSGN0a3JoVy1wWWVfOWo1VU56Q3Q3MnJ5WHlRVHZEUVJqRDY1cEJicFJlMFdhTGktNFVxVUU2NjFtS1hRRkQ1TXc?oc=5",
+     "name": "العربية"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sc3ZaalowRUplemx3UGJjNVJla19tbGVCMktEUkdXREVYSFplYzN5MFl1SkY4OTJSM0VRanRXcFFpVVNtdlE3eDdMaUlPUXRDWEZr?oc=5",
+     "name": "شبكة تواصل الإخبارية"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-15T16:48:47+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "9f6939dcdbfb",
+   "bank_id": "boubyan",
+   "country": "KW",
+   "date": "2026-12-14",
+   "title": "Boubyan Bank partners with ZainTECH to advance enterprise AI transformation",
+   "summary": "Boubyan Bank has partnered with ZainTECH to advance its enterprise artificial intelligence transformation.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI transformation",
+    "Enterprise AI",
+    "AI operations",
+    "Partnership",
+    "ZainTECH"
+   ],
+   "partners": [
+    "ZainTECH"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
+   "source_name": "Kuwait Times",
+   "source_title": "Boubyan Bank partners with ZainTECH to advance its enterprise AI transformation",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
+     "name": "Kuwait Times"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
+     "name": "كويت نيوز -"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
+     "name": "وكالة Mea News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:48:47+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "merged": [
+    {
+     "id": "2f658e278e39",
+     "date": "2026-12-14",
+     "title": "Boubyan Bank and ZainTECH strengthen AI deployment in banking operations and institutional capabilities",
+     "source_title": "بنك بوبيان وZainTECH يعززان توظيف الذكاء الاصطناعي في العمليات المصرفية وتطوير القدرات المؤسسية",
+     "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
+     "source_name": "كويت نيوز -",
+     "summary": "Boubyan Bank partnered with ZainTECH to enhance AI utilization in banking operations and develop institutional capabilities.",
+     "how": "ai",
+     "anchor": "ZainTECH"
+    }
+   ],
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "18cfef41ed76",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-14",
+   "title": "Emirates NBD Limits AI Shopping Assistant Spending",
+   "summary": "Emirates NBD is implementing spending controls for AI shopping assistants used by its customers.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "Generative AI & Copilots"
+   ],
+   "tags": [
+    "AI shopping assistant",
+    "Risk management",
+    "AI payment controls",
+    "Digital banking",
+    "Mobile app"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc01OMUxHVGJnOU1MaF9zOV9YUUljQURLMjRFTTN0RTRXaWc4UEdvdzBQUC1MdDJLVDFEa3d0bnlEYmdlbUMzS2U3TTY5N0tzZmtoeHNRS3NpZW52dTM0a2hnNlY4NXRwSy1GVm5CcERvSU03N2pjQ1QzNnI0SjJ1aTVsQnpxM0dRWm83R1QyZmRvc2xIeUE?oc=5",
+   "source_name": "ITP.net",
+   "source_title": "Emirates NBD limits what AI shopping assistants can spend",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc01OMUxHVGJnOU1MaF9zOV9YUUljQURLMjRFTTN0RTRXaWc4UEdvdzBQUC1MdDJLVDFEa3d0bnlEYmdlbUMzS2U3TTY5N0tzZmtoeHNRS3NpZW52dTM0a2hnNlY4NXRwSy1GVm5CcERvSU03N2pjQ1QzNnI0SjJ1aTVsQnpxM0dRWm83R1QyZmRvc2xIeUE?oc=5",
+     "name": "ITP.net"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
+     "name": "PCMag Middle East"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYkhPWnczT1ZnZXU5S1MxcV8tQ3VLVVd2OWt4RFFxNmN4b0pqYkNqYzg0VEUya21ZU3lPWUhyVUZsM3l4cXMxd3RLREplUDR4Q3UxeXZVeVI0ZXphcXFQT0ZRVWpFTUFVMFNJcTNDQTFqYVhucWYw?oc=5",
+     "name": "Tbreak UAE"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:48:47+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "merged": [
+    {
+     "id": "ad7c7ce02b09",
+     "date": "2026-12-14",
+     "title": "Emirates NBD adds AI purchase controls and payment passkeys to ENBD X app",
+     "source_title": "Emirates NBD Adds AI Purchase Controls and Payment Passkeys to ENBD X",
+     "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
+     "source_name": "PCMag Middle East",
+     "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
+     "how": "ai",
+     "anchor": "AI purchase controls and payment passkeys"
+    }
+   ],
+   "use_cases": [
+    "nbo"
+   ],
+   "channels": [
+    "mobile",
+    "online"
+   ],
+   "uc_status": "live",
+   "uc_note": "AI shopping assistant with spending controls for customers.",
+   "uc_v": 1
+  },
   {
    "id": "574a77638a28",
    "bank_id": "enbd",
@@ -31,6 +211,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDNHLUN2VGFGTE5hWEl0cnc2aXdrcHVuc19nejJtOUN3M0VWMGJ2cW5iVWE0dU5ucV9NLXVPa3Z6ZDY1SHBsRTJfcHc1MnM2ck5wckcyaFdnZ0Nvb0h0a1FhS0w4UWF1S2UxZHlCMVFHMG5YcjRHTGpJVG5LRndWRU0zMU1IYnYzSE13TFFKdTdydzJMLS15Ukk3ZUxsa2JjVndFREJhXy1paE5DTjgySEVQWDN4N1lKZ2E4NUNsd0Q3RTBrempNVV9IZnE3Qnk3ZUE?oc=5",
      "name": "Big News Network.com"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUQ5S1VwSUllcGZ5N05DSkJJdVJSZWtGdzRsYTFsb3lDaWMyQkF3clNFSXZNSzBLdnVKeHJxaHJWRDl6bHM5YzhoMVZtdkNvYlBzMWEwalRlWHpPR2h1N1k0SGZoWGpGcVhpa2hlTERCTnlBemhsWEJPNS1TSHBpVGE3anY2VXhvcUdleW9qT0FNcU0?oc=5",
+     "name": "TechAfrica News"
     }
    ],
    "language": "en",
@@ -81,6 +265,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNV3VXejBqbVFRMTFvZWduT3hySkRySnlrZ0I0ZmstbVRidkhmb2Z2cFZ3OHRfUFdMc2F2X2ZKUjgxS0pOVDNrNDNja25FSGZNeGVHVHloVWIxYmlMeDR6WmVneVBvWmFXU0xLOW81b1Uzb3M5ZWRqVU9icU9EeG5ZMW92ZlhaQ0ZJYXNyalVOa1ZGUGlCUTlqSEstYzVNd0JkeU5pZC13dkdKU2h0c0dZcDZBVm44VXBFMWp4Q25FVU9LX0J3OENiRjI3eVo2dWZMcWg5QmNyc29sN3lfaFVQbFVPcHpPQjRnbm55V2ExcVBVRFZhWVdOcEZ6ZjhlVVJ3LWFTbHhlSmVIZjFzLTVUWTdDUDl5SThUR3VqTVhfcXBOUWxPdEhHWVE5aFFORVd1ek5iTHdSVTJsU3V1SlFkcjdiWlc2M3hxUmlPR1FYOVpKTGpvYk04MVlVa1FzZEJKVHB3OFB3NDdlbl9yRzhraVdHTjl3aU43?oc=5",
      "name": "صوت الإمارات"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lZWdodFFGb2t0eXZ5c0VHVmF4QnUtUE9zM0t6WDhrN0ozSjdRRnhlbERlVWp2RG9PUGd1d2NIazZqQzE2dzVr?oc=5",
+     "name": "بنكي"
     }
    ],
    "language": "ar",
@@ -96,55 +284,6 @@
    "channels": [],
    "uc_status": "live",
    "uc_note": "AI agents powering trade finance services",
-   "uc_v": 1
-  },
-  {
-   "id": "ad7c7ce02b09",
-   "bank_id": "enbd",
-   "country": "AE",
-   "date": "2026-12-14",
-   "title": "Emirates NBD adds AI purchase controls and payment passkeys to ENBD X app",
-   "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
-   "category": "Customer-Facing AI",
-   "topics": [
-    "Customer-Facing AI",
-    "Generative AI & Copilots"
-   ],
-   "tags": [
-    "AI payment controls",
-    "Digital banking",
-    "Mobile app"
-   ],
-   "partners": [],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
-   "source_name": "PCMag Middle East",
-   "source_title": "Emirates NBD Adds AI Purchase Controls and Payment Passkeys to ENBD X",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
-     "name": "PCMag Middle East"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYkhPWnczT1ZnZXU5S1MxcV8tQ3VLVVd2OWt4RFFxNmN4b0pqYkNqYzg0VEUya21ZU3lPWUhyVUZsM3l4cXMxd3RLREplUDR4Q3UxeXZVeVI0ZXphcXFQT0ZRVWpFTUFVMFNJcTNDQTFqYVhucWYw?oc=5",
-     "name": "Tbreak UAE"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-14T10:45:37+00:00",
-   "verification": {
-    "level": "corroborated",
-    "evidence": "headline",
-    "checked": "2026-12-14"
-   },
-   "use_cases": [
-    "fraud"
-   ],
-   "channels": [
-    "mobile"
-   ],
-   "uc_status": "live",
-   "uc_note": "AI-powered purchase controls in mobile app",
    "uc_v": 1
   },
   {
@@ -269,6 +408,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTAyZjlDN0oyaUdvNjlLWmtNaUk1VmZpU3ZMV2RicU1QektHc0M1WHlDWFgyNzMtakY3OE15ekFidWdCYzJuM2xQUFI1ZnZHM0RXUnBrejZRWnBCaUF2YTNfNHphVUxKOG43aFRUZTBrT3g5N2VZbERaMnktZ3NKNHR3RG5ub0M4MVU5UDJZNF9UUFFycG83aXFTbXM2a2ZXdjE4Q1RqcXJkMkVfX1dkeA?oc=5",
      "name": "TradeArabia"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lZW1pQ2FNRjRPcGdGbmNpYkVoUFkyaGdUekNYai1idjd4RG9EOWg3Yk1fWC15Ny0wbXpTUkswREVyckhsY1prNUh3LTREQmVhNVJz?oc=5",
+     "name": "شبكة تواصل الإخبارية"
     }
    ],
    "language": "ar",
@@ -350,6 +493,45 @@
    ],
    "uc_status": "planned",
    "uc_note": "AI-native software engineering acceleration with Anthropic",
+   "uc_v": 1
+  },
+  {
+   "id": "b094ae489659",
+   "bank_id": "dib",
+   "country": "AE",
+   "date": "2026-12-10",
+   "title": "Dubai Islamic Bank strengthens AI deployment across banking operations",
+   "summary": "Dubai Islamic Bank is enhancing its use of artificial intelligence across its banking business systems.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI deployment",
+    "Banking operations"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiak80MEFQWkJsM0IyS1JwUUZwYmVaTmt4bUVPTV9IMnhrMXh4emJ2T2JHelpnZE83eGVSVlNtZXVIRnA3OFNBeS1TRnNhUjlMbHBXMEk1QUFERzdhazRnbk5FOFhTQklIX2REZXFBaWtUTExxTTA0d2VYVQ?oc=5",
+   "source_name": "الإمارات اليوم",
+   "source_title": "«دبي الإسلامي» يُعزّز توظيف الذكاء الاصطناعي في منظومة أعماله المصرفية",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiak80MEFQWkJsM0IyS1JwUUZwYmVaTmt4bUVPTV9IMnhrMXh4emJ2T2JHelpnZE83eGVSVlNtZXVIRnA3OFNBeS1TRnNhUjlMbHBXMEk1QUFERzdhazRnbk5FOFhTQklIX2REZXFBaWtUTExxTTA0d2VYVQ?oc=5",
+     "name": "الإمارات اليوم"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-15T16:48:47+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
    "uc_v": 1
   },
   {

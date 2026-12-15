@@ -1,6 +1,122 @@
 {
- "updated_at": "2026-12-14T10:49:50+00:00",
+ "updated_at": "2026-12-15T16:53:11+00:00",
  "items": [
+  {
+   "id": "b96751917f39",
+   "date": "2026-12-15",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Stock exchange launches AI agents to help banks improve regulatory compliance",
+   "summary": "Nasdaq has introduced AI agents to help banks improve regulatory compliance by automating monitoring and reporting. This deployment enhances efficiency in meeting regulatory requirements for banking clients.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXJNYW92YnhzZ2N2ZlRaSmVnb0ROaURfMnVXTlVTVTQzNUdKY0wyWG1QYUQxNGt2d3htWG50dTByYUhMTmZnYTZ4cDlTZ2lzU05YdHVWOGk1YWZDSXhRU21jQzI0aUZSUGFUTmViZ1B0cnphdzBuNkNwTzdQNU0yUEJNb0ZnVWpyRHlUeGgzMDhuc3BxTjNxZVJTMnF6bV9xY1Npb0pZYW1kblUzTzlv?oc=5",
+   "source_name": "IBS Intelligence",
+   "source_title": "Nasdaq introduces AI agents to help banks improve regulatory compliance",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXJNYW92YnhzZ2N2ZlRaSmVnb0ROaURfMnVXTlVTVTQzNUdKY0wyWG1QYUQxNGt2d3htWG50dTByYUhMTmZnYTZ4cDlTZ2lzU05YdHVWOGk1YWZDSXhRU21jQzI0aUZSUGFUTmViZ1B0cnphdzBuNkNwTzdQNU0yUEJNb0ZnVWpyRHlUeGgzMDhuc3BxTjNxZVJTMnF6bV9xY1Npb0pZYW1kblUzTzlv?oc=5",
+     "name": "IBS Intelligence"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:52:50+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "pdf_checked": "2026-12-15"
+  },
+  {
+   "id": "db5ed2686c86",
+   "date": "2026-12-14",
+   "category": "Expert Views",
+   "publisher": "Global Finance Magazine",
+   "countries": [
+    "Global"
+   ],
+   "title": "Bank leaders discuss implementing human-in-the-loop governance for enterprise AI systems",
+   "summary": "Banking executives share strategies for scaling AI while maintaining human oversight and governance controls. Their approach emphasizes balancing automation benefits with human judgment to manage AI risks.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFnMlhEQVdrMFB6QmNyRFpIZy02NG9YRWdvTjIzQmVsekI1U1g4T2h5RWszNVFiUWU0WjlxRWJrcEREb1lORFRyT0hFOW1UaWk2X3Q5b3lMSFhJQjRQZTdScTBBRTZQbk5OWE5zeVBqaTc3M3h4UTgxOXFyUHV0ZHBWdVV2RDFCUl9GNFVSSHFpYWpSeUszNVhHQQ?oc=5",
+   "source_name": "Global Finance Magazine",
+   "source_title": "Taipei Fubon Bank's Andy Chen and Kevin Tsai on Scaling Enterprise AI With Human-in-the-Loop Governance",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTFnMlhEQVdrMFB6QmNyRFpIZy02NG9YRWdvTjIzQmVsekI1U1g4T2h5RWszNVFiUWU0WjlxRWJrcEREb1lORFRyT0hFOW1UaWk2X3Q5b3lMSFhJQjRQZTdScTBBRTZQbk5OWE5zeVBqaTc3M3h4UTgxOXFyUHV0ZHBWdVV2RDFCUl9GNFVSSHFpYWpSeUszNVhHQQ?oc=5",
+     "name": "Global Finance Magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:52:50+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "pdf_checked": "2026-12-15"
+  },
+  {
+   "id": "e1d5855e6206",
+   "date": "2026-12-14",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Bank deploys AI tools to support corporate and investment banking clients",
+   "summary": "A major bank has implemented AI solutions to assist CFOs and corporate finance professionals with banking services. The case demonstrates practical AI applications in investment banking workflows and decision support.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkR4aDYtdXFYbkV1b0ZPdWUyeTZ2Rml4eld2cmk2MnhOX2gzeTN5dVo4amljR0lfOFN3MDZ4Z0N6VEp0YWVqTG5JRDNoczZ4QWtVZmFWNWN4MDN6UFZUZVJuSFlyNjhQSGt4OGVCRlAzR0tHTU1Nb1BIREVKUEdjV0ZOM1N4WXoxQW05MVUwVGFaQXM?oc=5",
+   "source_name": "Global Finance Magazine",
+   "source_title": "AI in Corporate & Investment Banking: How CaixaBank Supports CFOs",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkR4aDYtdXFYbkV1b0ZPdWUyeTZ2Rml4eld2cmk2MnhOX2gzeTN5dVo4amljR0lfOFN3MDZ4Z0N6VEp0YWVqTG5JRDNoczZ4QWtVZmFWNWN4MDN6UFZUZVJuSFlyNjhQSGt4OGVCRlAzR0tHTU1Nb1BIREVKUEdjV0ZOM1N4WXoxQW05MVUwVGFaQXM?oc=5",
+     "name": "Global Finance Magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:52:50+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "pdf_checked": "2026-12-15"
+  },
+  {
+   "id": "e3b450159b4b",
+   "date": "2026-12-14",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank governor emphasizes public confidence as essential for AI economic benefits in banking",
+   "summary": "Banking leadership highlights that successful AI implementation in finance requires maintaining public trust in the technology. Without confidence, AI's potential economic returns to the financial system may not materialize.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNV3Bsa3U4cGhINENTMnpyS3ZZQm9VUDBsTFFCYnZvWkdOcGs5MkhTLVI4WnZMMU9KVlkxUHlfYmNvSFNDajNLZmxHNTZ6bl9Rb0VXblFZNUstMUJrcnZGVGFub0U4bEd6SkI5S1FEaXgwcU1aNUxwazVkZlhmbDlmb3ZEdk9Hb2pFeFdWU3YxOXBTOHd1S2NfejdZeWFiSWd1VEQ2YVZvLXNtN0hXNDZuQXJhekoyZmhQN1Rac0tFRHdVZjlEdXNwdHZNdEU3RnFjdHZEU0NHZWNhVXZvUHdoLTk3Q1M0eHpzaTRyN1BqY2lDa1RPdS1QNXhmdU1GUERiQ21ncFBRcDNUS0JMT2JqQlItRmdaSTlfSjZpU0tyaXFVeG10YzJ2S2YtbS1qZzhFSUotRzlaRnVzckdON29rNHl0NHFzQUkydUItUUZDZ0xDZm9iWTFMWFM3bE4yRXhUak5Hdi11eUFtMXAyWC1ORGttVEFFd0Q1dlFuNjdYTDQ3a3huQ0UwNVZzVUNBVFB6djV4ZXNqQmdjTk5pNWg5RlRoLTZXb1dZY3VadHhXQ2ZHdklsYzJLNnRQTzFrX3I1bEVYYUlRbU0wZGdIcW9ZYy10LXJxekZPMk0tZ2J2LTVZSFYwWWVjV1h4c0RXS0xnenlOSVh1Yk9hOWhONUtzOXY1WUJmZEpacGxLTEJ0emlSMlNFYjVZcHg2cVdkSUstaWdxY215eFA2WGdpMG1KYjhKdEFGaWQxTXhKWW4teklZT0o3NHFRSG41WHVxcXMtTTg2NzJsNnFpbVpRbnZoak9JekVybmRSRTZOQUlHZHR4Y0syemp5X1loSkxBX2E1VG9EelB1bWZ1VnVEVUNmTVN6T1pSdU0?oc=5",
+   "source_name": "الشرق الأوسط",
+   "source_title": "محافظ «بنك إنجلترا»: ثقة الجمهور شرط لتحقيق الذكاء الاصطناعي عوائده الاقتصادية",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNV3Bsa3U4cGhINENTMnpyS3ZZQm9VUDBsTFFCYnZvWkdOcGs5MkhTLVI4WnZMMU9KVlkxUHlfYmNvSFNDajNLZmxHNTZ6bl9Rb0VXblFZNUstMUJrcnZGVGFub0U4bEd6SkI5S1FEaXgwcU1aNUxwazVkZlhmbDlmb3ZEdk9Hb2pFeFdWU3YxOXBTOHd1S2NfejdZeWFiSWd1VEQ2YVZvLXNtN0hXNDZuQXJhekoyZmhQN1Rac0tFRHdVZjlEdXNwdHZNdEU3RnFjdHZEU0NHZWNhVXZvUHdoLTk3Q1M0eHpzaTRyN1BqY2lDa1RPdS1QNXhmdU1GUERiQ21ncFBRcDNUS0JMT2JqQlItRmdaSTlfSjZpU0tyaXFVeG10YzJ2S2YtbS1qZzhFSUotRzlaRnVzckdON29rNHl0NHFzQUkydUItUUZDZ0xDZm9iWTFMWFM3bE4yRXhUak5Hdi11eUFtMXAyWC1ORGttVEFFd0Q1dlFuNjdYTDQ3a3huQ0UwNVZzVUNBVFB6djV4ZXNqQmdjTk5pNWg5RlRoLTZXb1dZY3VadHhXQ2ZHdklsYzJLNnRQTzFrX3I1bEVYYUlRbU0wZGdIcW9ZYy10LXJxekZPMk0tZ2J2LTVZSFYwWWVjV1h4c0RXS0xnenlOSVh1Yk9hOWhONUtzOXY1WUJmZEpacGxLTEJ0emlSMlNFYjVZcHg2cVdkSUstaWdxY215eFA2WGdpMG1KYjhKdEFGaWQxTXhKWW4teklZT0o3NHFRSG41WHVxcXMtTTg2NzJsNnFpbVpRbnZoak9JekVybmRSRTZOQUlHZHR4Y0syemp5X1loSkxBX2E1VG9EelB1bWZ1VnVEVUNmTVN6T1pSdU0?oc=5",
+     "name": "الشرق الأوسط"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-15T16:52:50+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "pdf_checked": "2026-12-15"
+  },
   {
    "id": "06dbc3c8fc22",
    "date": "2026-12-11",
@@ -389,6 +505,39 @@
    "pdf_checked": "2026-12-09"
   },
   {
+   "id": "8c310dbb83b9",
+   "date": "2026-12-07",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "FSB finalizes sound practices for responsible AI adoption in financial institutions",
+   "summary": "The Financial Stability Board has released finalised guidance on responsible artificial intelligence adoption for financial institutions. The framework provides key principles and practices for banks implementing AI systems globally.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3ozLUJKRnduV2NyeTE1RW9OWmkwRHg0N3JyYWs0NmJLWnZ2N18zZU9CXzJoWk91ME11RVNBdTAtMFhwYzRfUjNLVUhsQks5a2dwWHFOQ3pwWmxMRG1ZN3pyekFTSmRkQW9sLUlpYnoyYmNLWThoMEc2R3lodlloV2ZGZWgwdTlyUzE5R0p4MDk?oc=5",
+   "source_name": "Skadden, Arps, Slate, Meagher & Flom",
+   "source_title": "FSB Finalizes Its Sound Practices for Responsible AI Adoption: Key Updates for Financial Institutions",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3ozLUJKRnduV2NyeTE1RW9OWmkwRHg0N3JyYWs0NmJLWnZ2N18zZU9CXzJoWk91ME11RVNBdTAtMFhwYzRfUjNLVUhsQks5a2dwWHFOQ3pwWmxMRG1ZN3pyekFTSmRkQW9sLUlpYnoyYmNLWThoMEc2R3lodlloV2ZGZWgwdTlyUzE5R0p4MDk?oc=5",
+     "name": "Skadden, Arps, Slate, Meagher & Flom"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPalNlUmkwajgwdkxtVlg1bDBVdFZKVjVzVzkzV0Q1VWk0VVBScWRwTXdpTmhTV1pGcHUycDFNdG5NVGNSVnlIdTlBVnBWejJZeUxmWUdjM08yeTBIMzFmeUJfbG1JZ3BLWVRjY2d6YllhMWNlMHZEMHBMaG0teXVSSVhTblo3amt3WDdySnRSVkpuY3dOdnRYb1BnUXhhSGVrbUdsVUpjQUFKN3ZZTEpmSXNLMFBMRzNZUmY2bWt2UnZNaEJpNlk5d1piTVNQcE9MRnFVLUtaRngyRndSaUlkWWhxZVUzZ1VSNVZ4c29rbzJOXzA?oc=5",
+     "name": "Legal 500"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-08T08:19:03+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-08"
+   },
+   "pdf_checked": "2026-12-15"
+  },
+  {
    "id": "10e99e0b5c3b",
    "date": "2026-12-04",
    "category": "Expert Views",
@@ -530,6 +679,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0tCZmlKU0lSWGJmTlY0R2RXa09kMkgyRXJnbjRGaHRPZnNLMUNKQ1R4b0dhMjdua2FuelJGS2R0UkpjLVZma1hiZ2VTTWRYRE5lNVJna2RSaGpoUEh0OXpLaUVWc2lXeHJvLVlVY050VlE4ZW4xX1VKOU12Nnk2VA?oc=5",
      "name": "Boston Consulting Group"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzFJSDkycWt4OWNQTkhjWm5fdTNJbjZlNFFXeVNYQl9TTUlnTFFPX1diZlpRYkdpSUxmNmFqVEZOdl9hN2R4aTJ6a0ltQlplQW1xOTREVm5oS0h5aFhfcmwtNGd2QlFfMFZYMG9mZ2VGWS0xbjlBbHdHMWRCR3RPTVMwMmpVTnRnTUVQQWQ3LTQ2MGpIM0E1TVUxeVA0N182WFpVUTNJbVRqNHBHVURBWXY1XzRIdkw5Z1hVWm1MNU4?oc=5",
+     "name": "Africa Business Communities"
     }
    ],
    "language": "en",
