@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T16:53:11+00:00",
+ "updated_at": "2026-12-16T10:39:53+00:00",
  "items": [
   {
    "id": "bf0d280cdbf2",
@@ -63,7 +63,9 @@
     "Enterprise AI",
     "AI operations",
     "Partnership",
-    "ZainTECH"
+    "ZainTECH",
+    "AI deployment",
+    "Banking operations"
    ],
    "partners": [
     "ZainTECH"
@@ -104,6 +106,17 @@
      "summary": "Boubyan Bank partnered with ZainTECH to enhance AI utilization in banking operations and develop institutional capabilities.",
      "how": "ai",
      "anchor": "ZainTECH"
+    },
+    {
+     "id": "340fb6701931",
+     "date": "2026-12-15",
+     "title": "Boubyan Bank and ZainTECH Expand AI Use in Banking Operations",
+     "source_title": "بنك بوبيان وZainTECH يوسّعان استخدام الذكاء الاصطناعي في العمليات المصرفية",
+     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
+     "source_name": "وكالة Mea News",
+     "summary": "Boubyan Bank and ZainTECH are expanding the use of artificial intelligence in banking operations.",
+     "how": "ai",
+     "anchor": "Boubyan Bank and ZainTECH"
     }
    ],
    "use_cases": [],
@@ -122,14 +135,18 @@
    "category": "Customer-Facing AI",
    "topics": [
     "Customer-Facing AI",
-    "Generative AI & Copilots"
+    "Generative AI & Copilots",
+    "AI Adoption in Operations"
    ],
    "tags": [
     "AI shopping assistant",
     "Risk management",
     "AI payment controls",
     "Digital banking",
-    "Mobile app"
+    "Mobile app",
+    "AI Agent",
+    "Spending Controls",
+    "Risk Management"
    ],
    "partners": [],
    "impact": "",
@@ -148,6 +165,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYkhPWnczT1ZnZXU5S1MxcV8tQ3VLVVd2OWt4RFFxNmN4b0pqYkNqYzg0VEUya21ZU3lPWUhyVUZsM3l4cXMxd3RLREplUDR4Q3UxeXZVeVI0ZXphcXFQT0ZRVWpFTUFVMFNJcTNDQTFqYVhucWYw?oc=5",
      "name": "Tbreak UAE"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
+     "name": "The Asian Banker"
     }
    ],
    "language": "en",
@@ -168,6 +189,17 @@
      "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
      "how": "ai",
      "anchor": "AI purchase controls and payment passkeys"
+    },
+    {
+     "id": "6bd4c4c7b8c0",
+     "date": "2026-12-16",
+     "title": "Emirates NBD introduces AI agent spending controls as Gulf banks face rising rate pressures",
+     "source_title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
+     "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
+     "source_name": "The Asian Banker",
+     "summary": "Emirates NBD introduced AI agent spending controls to help customers manage expenses amid rising rate pressures in the Gulf region. The development was reported by The Asian Banker on December 16, 2026.",
+     "how": "ai",
+     "anchor": "AI agent spending controls"
     }
    ],
    "use_cases": [
@@ -548,7 +580,8 @@
    "tags": [
     "AI training",
     "Talent development",
-    "Microsoft"
+    "Microsoft",
+    "Professional development"
    ],
    "partners": [
     "Microsoft"
@@ -561,6 +594,18 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zdVQybUhTN0Vid2t0NHRMaldHOVZWQXpOTEVveDlvczV3TVZlbmFZX0NBdDdBWFdTNktVYVljTHQ4WW15TVllSQ?oc=5",
      "name": "جريدة الأنباء الكويتية"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVWw4VDNBUEVPc0J1UTBDd21ZWmJHek1SWFRqVHFqcUZvbUhLNHdoNk5rbmdQZ1FfOTVtVkt0Q29Ib1lUTjNmOXphTkQ3bHZ60gFWQVVfeXFMTW1VQVJfaTdLc3ZDWWY5SHhvNHlJcWZIY3VhZXMyc0RIbVNOWW9PMkY3bkxrbFVJRE9aLTIzYXdUc29haTI4cGtOcjlpRjhFS2pwS3Vjbnc?oc=5",
+     "name": "جريدة الجريدة الكويتية"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zUGhBNnF1bUxtTjBJWDRBYjNRNnRTMmpNemhncWJuRkRTNEpMd09CQ1dnQlp1QlIycDRxcUtIc2Y2V2xyNUFHZjI5YXZzRm1id3JvZ3hISDBqaXh6WGhNdzBQVjNaUDJwQWVpbXpLc3g?oc=5",
+     "name": "www.annaharkw.com"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi9gRBVV95cUxOeDVNMDVMNWhaV1h1eUNmMjVhYXFESzM3amJwU2VqUF8xSFlIUE4tTUlWMV8tVk1nNDlZR3YwT2hXUm5pNFFOZ2ZlYThGb2U0Qm5XcXRwbEJ2c0NZNmxEak8weWwzVTNOUUVTa1BZaVNNRzdSYkN2cDE5ZzM3NzViY3ZiSEVkRDU3ZzUxYWY0RU5sV0M0cUptc0YxOVhnM0czdll3QnMtOVQxU1RhZy1KMnhUT0RlR3c0cDlUMlNjTGVHRHViVDRiclVlalNlSW5xU09HQ3RjSndIMGo5QXBpYzQ2ajJkaFhkN2FIdHlON3Q0aTZOU05fSjBybDFHVjNiQzRIZjEtR2dkRkRfRkRrV2hRMjkwU0ZNZ3R1eEJQNmhYQm1GQ1JiZk16RURJcUp2X1lkdW5RM2M5ajdFcDN0a254TkxFbTk2azJkVUNqV2MxNUszN2FBQTVybmN1Z1ZES295NjFHaFB0Q2k4QVQ2WEM0aHpGbTNEUnlESU9oQVdvQUx1d2pweUpXX3lDODNLQ0hKcG85Ny03eUNFbGR4LURNRGNtTHkxSEF6b0Zrd0tRT2c2c2N6R1lBMmxzMC15RXdNeTgwdDBUY3g1bmNVa0pBa1JXVzNLWEY4WXFVemVaeDFtcmxMdnk0Q0pBOUUyWW9ESmlVM2JhblNkbEF0Z0gxWXhOektfUXNsam9VTk01MHFMb2FiYUFPdlFPQXRVRmpyUXZyWV8yUXE0YzdQdkx3WlZsdEhMblJ3SFlEbS1wN2hudjJ2MXp0clBYd2lhOTR3eGNDSElGTnd1XzZ5X3c4UFNGelpqenc2cDU5Ulh2cFFkWWc?oc=5",
+     "name": "Zawya"
     }
    ],
    "language": "ar",
@@ -574,7 +619,20 @@
    "channels": [],
    "uc_status": "unknown",
    "uc_note": "",
-   "uc_v": 1
+   "uc_v": 1,
+   "merged": [
+    {
+     "id": "a28ea6b0c6f9",
+     "date": "2026-12-15",
+     "title": "Boubyan Bank Honors Graduates of Professional AI Programme",
+     "source_title": "«بوبيان» يكرّم خريجي برنامج الذكاء الاصطناعي المهني",
+     "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVWw4VDNBUEVPc0J1UTBDd21ZWmJHek1SWFRqVHFqcUZvbUhLNHdoNk5rbmdQZ1FfOTVtVkt0Q29Ib1lUTjNmOXphTkQ3bHZ60gFWQVVfeXFMTW1VQVJfaTdLc3ZDWWY5SHhvNHlJcWZIY3VhZXMyc0RIbVNOWW9PMkY3bkxrbFVJRE9aLTIzYXdUc29haTI4cGtOcjlpRjhFS2pwS3Vjbnc?oc=5",
+     "source_name": "جريدة الجريدة الكويتية",
+     "summary": "Boubyan Bank has recognized graduates completing its professional artificial intelligence training programme.",
+     "how": "ai",
+     "anchor": "AI Programme Graduates"
+    }
+   ]
   },
   {
    "id": "e32b59d6ebfe",

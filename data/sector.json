@@ -1,6 +1,100 @@
 {
- "updated_at": "2026-12-15T16:53:11+00:00",
+ "updated_at": "2026-12-16T10:39:53+00:00",
  "items": [
+  {
+   "id": "c87e4fdc760a",
+   "date": "2026-12-16",
+   "category": "Expert Views",
+   "publisher": "Bain & Company",
+   "countries": [
+    "Global"
+   ],
+   "title": "AI to Reshape Banking Competition and Weaken Customer Loyalty Over Next Five Years",
+   "summary": "Bain & Company analysis predicts that artificial intelligence will significantly transform banking competition dynamics and reduce customer loyalty in the coming years. The analysis examines how AI adoption will reshape market structure and competitive positioning.",
+   "key_stats": [
+    {
+     "value": "9-10%",
+     "label": "Potential reduction in bank profit pools",
+     "quote": "AI adoption could shrink bank profit pools by 9-10%"
+    },
+    {
+     "value": "1-2%",
+     "label": "Average ROE reduction",
+     "quote": "cut average ROE by 1-2%"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHVPZUtNeDB5UmktOGNnVHBleEgtSzRFZmZnbEZva0NCZmVwbjVSbnl2UkNTd2JJMUxDeFhhcWZ5c2NwOTJuZG5RMnRRV2hPbXNONzBYLTgteXV5X2J4TUZLb3VSWnlETVdjU3NuVHJsVi10UVBYUk10VjFzN0traVZ2QnFHZFFfX1FaWXUyVEc2Y0NHU3dVRUJ6YWp2UXNuREZoNThXNVY0aS1hWnZrcUVfRkVPaS1hcFZRaGpWWTZ3bDZXc1HSAcoBQVVfeXFMTWdIeVRFZzdOQXNwdGdBVnNWRzg3Y3RRR2xPMnJVcUpaYWhTVU5IYjZfbjRFVFhjVTZrc195bjN0OWhDUjlTa1ZKV1BDbG5ISm55eUl1aktULVd0Zy0wMUNyTXdZWDVjYnUzRFB6elI0LWc0Nk9BMkNCRUJhRnlPZUVGWHJNc0toaEJVT0JPN0NhZk9XQVBiU09TOXVhZ0d3OHJGbGlYc3dpazFOSkVWNkY5OVlyWVh1RDU1WkpVT19kSGtySzE2OFlNdw?oc=5",
+   "source_name": "The Tribune",
+   "source_title": "AI to reshape banking competition, weaken customer loyalty over next five years: Bain",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHVPZUtNeDB5UmktOGNnVHBleEgtSzRFZmZnbEZva0NCZmVwbjVSbnl2UkNTd2JJMUxDeFhhcWZ5c2NwOTJuZG5RMnRRV2hPbXNONzBYLTgteXV5X2J4TUZLb3VSWnlETVdjU3NuVHJsVi10UVBYUk10VjFzN0traVZ2QnFHZFFfX1FaWXUyVEc2Y0NHU3dVRUJ6YWp2UXNuREZoNThXNVY0aS1hWnZrcUVfRkVPaS1hcFZRaGpWWTZ3bDZXc1HSAcoBQVVfeXFMTWdIeVRFZzdOQXNwdGdBVnNWRzg3Y3RRR2xPMnJVcUpaYWhTVU5IYjZfbjRFVFhjVTZrc195bjN0OWhDUjlTa1ZKV1BDbG5ISm55eUl1aktULVd0Zy0wMUNyTXdZWDVjYnUzRFB6elI0LWc0Nk9BMkNCRUJhRnlPZUVGWHJNc0toaEJVT0JPN0NhZk9XQVBiU09TOXVhZ0d3OHJGbGlYc3dpazFOSkVWNkY5OVlyWVh1RDU1WkpVT19kSGtySzE2OFlNdw?oc=5",
+     "name": "The Tribune"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUJoMnMzT3NaVGZVM1JZSTlOY0NVOTlJdmtMZzlIcWE4TkFMX1ZaYnhEQ2dPU010MG1BLXgtbjJUYmJrWktlSGcyYkhwWVVFSnJBdlhIdFBfT1BENTJDSEw0b0MwZ2dNby1RbWtRZ19LUHp0V1ktOXdnSUo2SS1PakM5SHgzZ3R1MGlVVFp6b3ZvMHlhSndQT25EUGluM0V1M3BDVkRNdWtaMUNoMi1qNnloV0M5WnRzMm5IdllTck91ME1CaEItc3BrVFN2aThX?oc=5",
+     "name": "ANI News"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbXR2UmptYnZzbjlQUmxLS1l1ay1wRGVQdlJSaU5LUG1DOWNNLTlpV2ZhQUhkMTdBOEVrOVpkdnVCWkMxdEdkdGgybGgwZW9La3NzR0tpa3NseG5Ud08xWHM5YnF6a290X00tMkFpYUlzY2I4cDdBRlhuUUNqQ1BhMDRQMG9EX1F6MXZ1dVpjUWI4aFRPel9ZZDJOM3BEcExna0dhLWxSeTMxOGxEQ1MyQ1B4Zm9JYldRT0JTeUR5X3gyNnBNMFRfeGFLdDludF93dC0ydzAxRUZPUTlPdjJvTTVrbHRYQnFt0gHuAUFVX3lxTFBtck5ZTVNtNTYzYkt3TTFfaWNsQkRmbk1DN01aZlhybHNjZkYzcW1pV18zelZPcFhsSVBpS0pjWDdtRjcxeWN1Yi1CcGtkNWlqQ2ZsSVVuYk1UX0p1dHYwZVk5Z1hiWlY1ZU5IbHhTRnh5NmxqcGFQM0JFOU82dWg5UUk2S2NaNzFPNlZYVHFzamVzTUE2UVc1aDRRN1lWTUJMMml2V3ZsUjYyU0YxMDJiU1hfdE5ZdVdwTDhxZlVjWWw3bTFfREpmZzRJRnFFWnF3MUtINldPdGl0VW5xcUdBeEg4aTV3TnFob09xakE?oc=5",
+     "name": "ET CIO"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRnpXUUh0SWZoaWJRVm5pLWVFbV9yOVpJS1ZhV0tPSV9KaVBYbFZSc1l1RzdndUp0U0kxd2kwSGFQMUY4OVp2ZlpCT0I3d3NJSW12cno0aWhQOGdHcE5rdU9OYVBIWXoyazNmR2I5Ty1oUlF5VDdvekdRdUlhOTlYVHFfZlFLRXNCYUZZLXNUSzRvN1NFdDdMWWNqaVpGTzBWRGZIeUxyU3dPWnNBczg5aVlYZ1plZWZFaEpkaER6VExsY1BmbGdrVnFmamp1anM?oc=5",
+     "name": "ANI News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-16T10:39:35+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-16"
+   },
+   "merged": [
+    {
+     "id": "91838bd85d6d",
+     "date": "2026-12-16",
+     "title": "AI Adoption Could Shrink Bank Profit Pools by Nine to Ten Percent and Cut Average Return on Equity by One to Two Percent",
+     "source_title": "AI adoption could shrink bank profit pools by 9-10%, cut average ROE by 1-2%",
+     "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbXR2UmptYnZzbjlQUmxLS1l1ay1wRGVQdlJSaU5LUG1DOWNNLTlpV2ZhQUhkMTdBOEVrOVpkdnVCWkMxdEdkdGgybGgwZW9La3NzR0tpa3NseG5Ud08xWHM5YnF6a290X00tMkFpYUlzY2I4cDdBRlhuUUNqQ1BhMDRQMG9EX1F6MXZ1dVpjUWI4aFRPel9ZZDJOM3BEcExna0dhLWxSeTMxOGxEQ1MyQ1B4Zm9JYldRT0JTeUR5X3gyNnBNMFRfeGFLdDludF93dC0ydzAxRUZPUTlPdjJvTTVrbHRYQnFt0gHuAUFVX3lxTFBtck5ZTVNtNTYzYkt3TTFfaWNsQkRmbk1DN01aZlhybHNjZkYzcW1pV18zelZPcFhsSVBpS0pjWDdtRjcxeWN1Yi1CcGtkNWlqQ2ZsSVVuYk1UX0p1dHYwZVk5Z1hiWlY1ZU5IbHhTRnh5NmxqcGFQM0JFOU82dWg5UUk2S2NaNzFPNlZYVHFzamVzTUE2UVc1aDRRN1lWTUJMMml2V3ZsUjYyU0YxMDJiU1hfdE5ZdVdwTDhxZlVjWWw3bTFfREpmZzRJRnFFWnF3MUtINldPdGl0VW5xcUdBeEg4aTV3TnFob09xakE?oc=5",
+     "source_name": "ET CIO",
+     "summary": "Analysis indicates that widespread AI adoption across banking could reduce overall profit pools by nine to ten percent and decrease average return on equity metrics. The findings highlight the competitive pressures and margin compression from AI proliferation.",
+     "how": "ai",
+     "anchor": "Bain & Company"
+    }
+   ],
+   "pdf_checked": "2026-12-16"
+  },
+  {
+   "id": "321f87f24dd5",
+   "date": "2026-12-15",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Lloyds Banking Group and Ordnance Survey Launch AI Address Matching Tool",
+   "summary": "Lloyds Banking Group partnered with Ordnance Survey to launch PropertyLM-UK, an AI address matching tool. The deployment improves accuracy and efficiency in address verification for banking operations.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczVQeVpzZXFZQTJIb3RsMFRPYjZQQ2FBQ0xWMUg1SUxKVjdoRno4d01QWWlTMHRHOGdnbmI2SWN0cFVwR3dXRlVOVnUxQ3pFN3I0N0tLUkFraUhhUkNLMjZZcXJ6WEtHSS04REs0c3laYmFzZTdEUTYwRlJsdktqSlZJMVVURGFZWE1UVGwzbGdQTUR5SVdyY3kwQW00ZlU0Rkt6YXZ4N3BkSzZhejN2bnIxOA?oc=5",
+   "source_name": "FF News",
+   "source_title": "Lloyds Banking Group and Ordnance Survey Launch AI Address Matching Tool PropertyLM-UK",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPczVQeVpzZXFZQTJIb3RsMFRPYjZQQ2FBQ0xWMUg1SUxKVjdoRno4d01QWWlTMHRHOGdnbmI2SWN0cFVwR3dXRlVOVnUxQ3pFN3I0N0tLUkFraUhhUkNLMjZZcXJ6WEtHSS04REs0c3laYmFzZTdEUTYwRlJsdktqSlZJMVVURGFZWE1UVGwzbGdQTUR5SVdyY3kwQW00ZlU0Rkt6YXZ4N3BkSzZhejN2bnIxOA?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-16T10:39:35+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-16"
+   },
+   "pdf_checked": "2026-12-16"
+  },
   {
    "id": "b96751917f39",
    "date": "2026-12-15",
@@ -9109,39 +9203,6 @@
     "level": "trusted",
     "evidence": "headline",
     "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "ecf4fc4cf55f",
-   "date": "2025-12-14",
-   "category": "Regulation & Guidance",
-   "publisher": "Central Bank of Bahrain",
-   "countries": [
-    "BH"
-   ],
-   "title": "Bahrain Central Bank board approves 2026 budget with focus on technology, digital transformation and artificial intelligence",
-   "summary": "The Central Bank of Bahrain's board has approved the 2026 budget with emphasis on technology, digital transformation, and AI initiatives. This reflects the regulator's commitment to advancing AI capabilities in the banking sector.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oYkg2LTBEUjJQOW1nWnpkYzNxUThiRUFiN3VCd28zZGFreld6ZzBJSjRJcXBXdy1TNzM2UjdFOVlHZEV3cDZWcEc4MVktZ1UxTk5OanBSb2d1ZFE1VzNSR19BdjVDeDJOcGEybWMtMFo?oc=5",
-   "source_name": "جريدة البلاد",
-   "source_title": "مجلس إدارة مصرف البحرين المركزي يعتمد ميزانية 2026 مع تركيز على التكنولوجيا والتحول الرقمي والذكاء الاصطناعي",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oYkg2LTBEUjJQOW1nWnpkYzNxUThiRUFiN3VCd28zZGFreld6ZzBJSjRJcXBXdy1TNzM2UjdFOVlHZEV3cDZWcEc4MVktZ1UxTk5OanBSb2d1ZFE1VzNSR19BdjVDeDJOcGEybWMtMFo?oc=5",
-     "name": "جريدة البلاد"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oYkg2LTBEUjJQOW1nWnpkYzNxUThiRUFiN3VCd28zZGFreld6ZzBJSjRJcXBXdy1TNzM2UjdFOVlHZEV3cDZWcEc4MVktZ1UxTk5OanBSb2d1ZFE1VzNSR19BdjVDeDJOcGEybWMtMFo?oc=5",
-     "name": "albiladpress.com"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-10-05T20:31:11+00:00",
-   "verification": {
-    "level": "corroborated",
-    "evidence": "headline",
-    "checked": "2026-10-05"
    },
    "pdf_checked": "2026-10-06"
   }
