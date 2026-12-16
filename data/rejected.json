@@ -2545,5 +2545,14 @@
   "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qZ0p1a3luMTg1MHRjeEpLdS1wZ2NIM1Z3ZUZRNmJHLUN6T1VyTkVQMkppTS1kdzV4NXdqRjA1OFVsdllwa0NEc3BPWVRsVjQ?oc=5",
   "source": "almotawwer.com",
   "reason": "SAIB is not named in the source"
+ },
+ {
+  "checked": "2026-12-16",
+  "bank_id": "qcb",
+  "date": "2026-12-16",
+  "title": "برعاية البنك المركزي.. اتحاد المصارف العربية يناقش توظيف الذكاء الاصطناعي في الرقابة المصرفية",
+  "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MMU5oT2gwLW9YdEJUZVRJZDdoWGRtMTU1UFZXRGN3QXVYY3lSbHlyWUtmY3k3MzhEM3NubHp5Z2VENTM2?oc=5",
+  "source": "https://www.youlyou.com/",
+  "reason": "QCB is not named in the source"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T10:39:53+00:00",
+ "updated_at": "2026-12-16T18:38:37+00:00",
  "items": [
   {
    "id": "bf0d280cdbf2",
@@ -40,85 +40,6 @@
     "evidence": "headline",
     "checked": "2026-12-15"
    },
-   "use_cases": [],
-   "channels": [],
-   "uc_status": "unknown",
-   "uc_note": "",
-   "uc_v": 1
-  },
-  {
-   "id": "9f6939dcdbfb",
-   "bank_id": "boubyan",
-   "country": "KW",
-   "date": "2026-12-14",
-   "title": "Boubyan Bank partners with ZainTECH to advance enterprise AI transformation",
-   "summary": "Boubyan Bank has partnered with ZainTECH to advance its enterprise artificial intelligence transformation.",
-   "category": "Tech Vendor Partnerships",
-   "topics": [
-    "Tech Vendor Partnerships",
-    "AI Adoption in Operations"
-   ],
-   "tags": [
-    "AI transformation",
-    "Enterprise AI",
-    "AI operations",
-    "Partnership",
-    "ZainTECH",
-    "AI deployment",
-    "Banking operations"
-   ],
-   "partners": [
-    "ZainTECH"
-   ],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
-   "source_name": "Kuwait Times",
-   "source_title": "Boubyan Bank partners with ZainTECH to advance its enterprise AI transformation",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
-     "name": "Kuwait Times"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
-     "name": "كويت نيوز -"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
-     "name": "وكالة Mea News"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-15T16:48:47+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-12-15"
-   },
-   "merged": [
-    {
-     "id": "2f658e278e39",
-     "date": "2026-12-14",
-     "title": "Boubyan Bank and ZainTECH strengthen AI deployment in banking operations and institutional capabilities",
-     "source_title": "بنك بوبيان وZainTECH يعززان توظيف الذكاء الاصطناعي في العمليات المصرفية وتطوير القدرات المؤسسية",
-     "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
-     "source_name": "كويت نيوز -",
-     "summary": "Boubyan Bank partnered with ZainTECH to enhance AI utilization in banking operations and develop institutional capabilities.",
-     "how": "ai",
-     "anchor": "ZainTECH"
-    },
-    {
-     "id": "340fb6701931",
-     "date": "2026-12-15",
-     "title": "Boubyan Bank and ZainTECH Expand AI Use in Banking Operations",
-     "source_title": "بنك بوبيان وZainTECH يوسّعان استخدام الذكاء الاصطناعي في العمليات المصرفية",
-     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
-     "source_name": "وكالة Mea News",
-     "summary": "Boubyan Bank and ZainTECH are expanding the use of artificial intelligence in banking operations.",
-     "how": "ai",
-     "anchor": "Boubyan Bank and ZainTECH"
-    }
-   ],
    "use_cases": [],
    "channels": [],
    "uc_status": "unknown",
@@ -211,6 +132,85 @@
    ],
    "uc_status": "live",
    "uc_note": "AI shopping assistant with spending controls for customers.",
+   "uc_v": 1
+  },
+  {
+   "id": "9f6939dcdbfb",
+   "bank_id": "boubyan",
+   "country": "KW",
+   "date": "2026-12-14",
+   "title": "Boubyan Bank partners with ZainTECH to advance enterprise AI transformation",
+   "summary": "Boubyan Bank has partnered with ZainTECH to advance its enterprise artificial intelligence transformation.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI transformation",
+    "Enterprise AI",
+    "AI operations",
+    "Partnership",
+    "ZainTECH",
+    "AI deployment",
+    "Banking operations"
+   ],
+   "partners": [
+    "ZainTECH"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
+   "source_name": "Kuwait Times",
+   "source_title": "Boubyan Bank partners with ZainTECH to advance its enterprise AI transformation",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1h1V2dfaV8zZlRmWC0xS2NvVlRxN1pNckxrdFlBNnRUeWF2RWZYdTU1WEpsUkx5LVk4OEdwRVpjTzZVUjJjMVM4UTh5LXdMS1A3ekFfNlhHczEtTEpoN0ZQTUx3cG5ySkxqUmhPZjRPUTJnbkNWRlJJNDA0dnU3M2Q5SUxxbk80OTNZVFpnWmNrVkZXOFdCbHFDck42Y1p4dmsxd0V2SmluTXlOWkNpQ3NIdVRwOWJHUWJXek9Xb09WVHBjb0taZUhn0gHKAUFVX3lxTE9fWHVXZ19pXzNmVGZYLTFLY29WVHE3Wk1yTGt0WUE2dFR5YXZFZlh1NTVYSmxSTHktWTg4R3BFWmNPNlVSMmMxUzhROHktd0xLUDd6QV82WEdzMS1MSmg3RlBNTHdwbnJKTGpSaE9mNE9RMmduQ1ZGUkk0MDR2dTczZDlJTHFuTzQ5M1lUWmdaY2tWRlc4V0JscUNyTjZjWnh2azF3RXZKaW5NeU5aQ2lDc0h1VHA5YkdRYld6T1dvT1ZUcGNvS1plSGc?oc=5",
+     "name": "Kuwait Times"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
+     "name": "كويت نيوز -"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
+     "name": "وكالة Mea News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:48:47+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "merged": [
+    {
+     "id": "2f658e278e39",
+     "date": "2026-12-14",
+     "title": "Boubyan Bank and ZainTECH strengthen AI deployment in banking operations and institutional capabilities",
+     "source_title": "بنك بوبيان وZainTECH يعززان توظيف الذكاء الاصطناعي في العمليات المصرفية وتطوير القدرات المؤسسية",
+     "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SekJuREM3MkxUM0NkWG9EVXI0MV9JT3kzcUhvVXZJVmhSZ2g5ZWlvWFhGSjI0NGEtY0s5bkR0cWJRNkZo?oc=5",
+     "source_name": "كويت نيوز -",
+     "summary": "Boubyan Bank partnered with ZainTECH to enhance AI utilization in banking operations and develop institutional capabilities.",
+     "how": "ai",
+     "anchor": "ZainTECH"
+    },
+    {
+     "id": "340fb6701931",
+     "date": "2026-12-15",
+     "title": "Boubyan Bank and ZainTECH Expand AI Use in Banking Operations",
+     "source_title": "بنك بوبيان وZainTECH يوسّعان استخدام الذكاء الاصطناعي في العمليات المصرفية",
+     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3FmcmdCVGlWZzcxQm1GdEZiOHpaUDZaOFNsRHBPRUhUTENYcV94YmJNU0VmbTZEMUtPNjJtMHBKem5Od2NPcm9pQUNSX0VPR3VqMDJDQVlBZURGaUs2R3ZyOEo3a0NBa1J5WUVmVkVza3dQRWhmSW5oLVd2U1oxNDIwb3k1Mlk?oc=5",
+     "source_name": "وكالة Mea News",
+     "summary": "Boubyan Bank and ZainTECH are expanding the use of artificial intelligence in banking operations.",
+     "how": "ai",
+     "anchor": "Boubyan Bank and ZainTECH"
+    }
+   ],
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
    "uc_v": 1
   },
   {

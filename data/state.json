@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-16T10:16:43+00:00",
+ "last_update": "2026-12-16T18:35:01+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -2887,7 +2887,25 @@
   "2313e1c2f2a32b": "2026-12-16",
   "1ad5b5cb249e07": "2026-12-16",
   "585f530e99795c": "2026-12-16",
-  "c4f4d6d25cee33": "2026-12-16"
+  "c4f4d6d25cee33": "2026-12-16",
+  "89238f1bacef79": "2026-12-10",
+  "6b122258dbb28a": "2026-12-15",
+  "2070106bee61a8": "2026-12-15",
+  "2f35cdbf45ede3": "2026-12-16",
+  "c31eb601cdbe78": "2026-12-16",
+  "34ced7dbac3277": "2026-12-16",
+  "edaf40eb27c1d4": "2026-12-16",
+  "c6527bba6cd77a": "2026-12-16",
+  "67954f088a069b": "2026-12-16",
+  "6af72625745608": "2026-12-16",
+  "85dd6991894d9e": "2026-12-16",
+  "1f9de93a9b5fe2": "2026-12-16",
+  "3ae7416676ff71": "2026-12-16",
+  "3488b596781728": "2026-12-16",
+  "540da4411ba971": "2026-12-16",
+  "a29e5a500581ce": "2026-12-16",
+  "3ffe1beb68b2e7": "2026-12-16",
+  "47b3b5cb5c064b": "2026-12-16"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -6676,7 +6694,15 @@
   "c77eff2cf851ef": "2026-12-16",
   "beb62be74f296b": "2026-12-16",
   "f5c19f4b9e3419": "2026-12-16",
-  "a29e5a500581ce": "2026-12-16"
+  "a29e5a500581ce": "2026-12-16",
+  "ad4031a911fb04": "2026-12-10",
+  "e351305e7ac44d": "2026-12-15",
+  "972f43fdfd1292": "2026-12-15",
+  "9dbb6c4defa3b8": "2026-12-16",
+  "2f01228427d6b8": "2026-12-16",
+  "720a4cf8d44fdd": "2026-12-16",
+  "3488b596781728": "2026-12-16",
+  "c312e4bb261bc2": "2026-12-16"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -10426,6 +10452,62 @@
    ],
    "language": "ar",
    "added_at": "2026-12-16T10:39:35+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-16"
+   }
+  },
+  {
+   "id": "38008f56defd",
+   "date": "2026-12-10",
+   "category": "Regulation & Guidance",
+   "publisher": "Reserve Bank of India",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank requires banks to disclose AI interactions and explain AI-influenced decisions",
+   "summary": "India's central bank has mandated that banks must transparently disclose their use of AI systems and provide explanations for decisions influenced by artificial intelligence. This regulatory guidance aims to enhance accountability and transparency in AI deployment across the banking sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa1lEN2k4T1RSRW53bXlrbHVyOHFyVnJiOGhVdVZKbFhYRFdJVXlOTkJ5M2NKU0hCT0FVUkNDeTUxUl96TzV2TWZYZnZ0cEl5b3R5SVcwVElkRUMtMlNfMmI5LWtFM3dTWlJmZFN0OUVOTzVOYTE2M0lPcjdMdF8wVTdGc1F4bS15a1prZDcwdF9MRW11OGt3MUo2ejRTRjJQc19IMjhMVDNVT2V1anhzZ1NTbGZFZm9oOHdMWVdrODZRai02UlVhaEp2R2VWOEVCekFpVDJYaW9vTGMwOTlJV1ZR?oc=5",
+   "source_name": "TradingView",
+   "source_title": "RBI asks banks to disclose AI interactions, explain decisions influenced by technology",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa1lEN2k4T1RSRW53bXlrbHVyOHFyVnJiOGhVdVZKbFhYRFdJVXlOTkJ5M2NKU0hCT0FVUkNDeTUxUl96TzV2TWZYZnZ0cEl5b3R5SVcwVElkRUMtMlNfMmI5LWtFM3dTWlJmZFN0OUVOTzVOYTE2M0lPcjdMdF8wVTdGc1F4bS15a1prZDcwdF9MRW11OGt3MUo2ejRTRjJQc19IMjhMVDNVT2V1anhzZ1NTbGZFZm9oOHdMWVdrODZRai02UlVhaEp2R2VWOEVCekFpVDJYaW9vTGMwOTlJV1ZR?oc=5",
+     "name": "TradingView"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-16T18:38:30+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-16"
+   }
+  },
+  {
+   "id": "edd8d8d0d613",
+   "date": "2026-12-15",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "PRAGMA’s Gregorio Patiño on Agentic AI in Banking",
+   "summary": "The evidence provides only a headline naming an expert discussing agentic AI in banking without detailed claims about applications or implications.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjRHWm1yWUJNcnZOY0Z1bFBGS3hNX1J6Q3NiMVRycUwxcGZyZG4tZlZqSXhTSl94eHROSmcxNVAxcTJPTy1iVzhROHpqOUs5b1dGaEJ5U1BDN1RPY2dPc2czZVZLbjg3dU9zUVhHTG5FOE1ldHNGUE1ZaDBKbGptVGZHSGdBRzdpdWtycTBsYnlTWnpXLWZOMDZicll2NkliMGdtRTBR?oc=5",
+   "source_name": "Technology Magazine",
+   "source_title": "PRAGMA’s Gregorio Patiño on Agentic AI in Banking",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSjRHWm1yWUJNcnZOY0Z1bFBGS3hNX1J6Q3NiMVRycUwxcGZyZG4tZlZqSXhTSl94eHROSmcxNVAxcTJPTy1iVzhROHpqOUs5b1dGaEJ5U1BDN1RPY2dPc2czZVZLbjg3dU9zUVhHTG5FOE1ldHNGUE1ZaDBKbGptVGZHSGdBRzdpdWtycTBsYnlTWnpXLWZOMDZicll2NkliMGdtRTBR?oc=5",
+     "name": "Technology Magazine"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-16T18:38:30+00:00",
    "verification": {
     "level": "pending",
     "evidence": "headline",
