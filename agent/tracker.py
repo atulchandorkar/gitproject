@@ -228,7 +228,7 @@ def bank_queries(b: dict, window: tuple[dt.date, dt.date] | None) -> list[tuple[
 # AI said in the article itself (stricter than the headline pre-filter: no "analytics", "automation" …)
 AI_BODY_RE = re.compile(r"\b(artificial intelligence|generative ai|gen ?ai|machine learning|large language models?|"
                         r"agentic|ai[- ](?:driven|powered|enabled|based|led)|ai)\b|الذكاء الاصطناعي|ذكاء اصطناعي", re.I)
-MAX_BODY_CHECKS = 30       # articles opened per daily run for headlines that don't mention AI
+MAX_BODY_CHECKS = 60       # articles opened per daily run for headlines that don't mention AI
 
 
 def article_ai_sentences(text: str, bank: dict) -> str:
@@ -250,14 +250,18 @@ def body_check(cands: list[dict], banks: dict, state: dict) -> list[dict]:
     for k in [k for k, d in seen.items() if d < cutoff]:
         del seen[k]
     picked, kept = [], []
-    for c in sorted(cands, key=lambda c: c["date"], reverse=True):
+    trusted = lambda c: bool(verify._TRUSTED_RE.search(c.get("source") or ""))
+    # featured bank first, then trusted outlets (Zawya, QNA, WAM, Gulf papers …), newest first
+    order = sorted(cands, key=lambda c: c["date"], reverse=True)
+    order.sort(key=lambda c: (not banks[c["bank_hint"]].get("featured"), not trusted(c)))
+    for c in order:
         key = hashlib.sha1(f"{c['bank_hint']}|{c['title']}".encode()).hexdigest()[:16]
         if key in seen or any(c["bank_hint"] == p["bank_hint"] and similar(c["title"], p["title"]) for p in picked):
             continue
+        if len(picked) >= MAX_BODY_CHECKS:
+            break                        # the rest are checked on the next run
         picked.append(c)
         seen[key] = today().isoformat()
-        if len(picked) > MAX_BODY_CHECKS:
-            break
         text, final = None, c["url"]
         try:
             if "news.google.com" in c["url"]:
@@ -274,7 +278,7 @@ def body_check(cands: list[dict], banks: dict, state: dict) -> list[dict]:
             c["url"] = final
             kept.append(c)
     if picked:
-        print(f"  articles opened for headlines without AI words: {min(len(picked), MAX_BODY_CHECKS)}, "
+        print(f"  articles opened for headlines without AI words: {len(picked)}, "
               f"{len(kept)} talk about AI")
     return kept
 
@@ -297,6 +301,15 @@ def discover(banks: list[dict], windows: list[tuple[dt.date, dt.date] | None],
                     if AI_RE.search(c["title"]):
                         found.append(c)
                     elif state is not None and c["date"] >= (today() - dt.timedelta(days=14)).isoformat():
+                        maybe.append(c)
+                time.sleep(FEED_PAUSE)
+            if state is not None and w is None:
+                # all of the bank's news of the last 3 days: Google matches the AI words of the query above only in
+                # headlines and snippets, so an AI story with a plain headline never comes back from it
+                names = " OR ".join(f'"{t}"' for t in search_terms(b))
+                for c in gnews(f"({names}) when:3d", "en"):
+                    if not AI_RE.search(c["title"]):
+                        c["bank_hint"] = b["id"]
                         maybe.append(c)
                 time.sleep(FEED_PAUSE)
     if maybe:
