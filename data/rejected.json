@@ -2554,5 +2554,32 @@
   "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MMU5oT2gwLW9YdEJUZVRJZDdoWGRtMTU1UFZXRGN3QXVYY3lSbHlyWUtmY3k3MzhEM3NubHp5Z2VENTM2?oc=5",
   "source": "https://www.youlyou.com/",
   "reason": "QCB is not named in the source"
+ },
+ {
+  "checked": "2026-12-17",
+  "bank_id": "dukhan",
+  "date": "2026-11-24",
+  "title": "Dukhan Bank Partners with Anthropic to Deploy Claude in Phased AI Rollout - News and Statistics",
+  "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3Y3YTlTbVR2R19TZjBMelVIU2VxWG90dHpReTJod2REdTZpS2d6eDJvVzVPT1BkQlJjX1JwODZCYkRxUE5qNGFCV1BvQXE4dGRJTVJUdzl6OFV3Y2JNLTBjME5BMFpQdEZxb3A2SFdzQVV2cktKemZHRjFLSHNSZDJrWDFlc1FtajVUMXlnZ0RDcHJMMkRXTmx6WXlDSlEtdVFlYmVDZEM?oc=5",
+  "source": "IndexBox",
+  "reason": "no second outlet confirmed it within 21 days"
+ },
+ {
+  "checked": "2026-12-17",
+  "bank_id": "gulfbank",
+  "date": "2026-11-24",
+  "title": "فتح باب التسجيل في النسخة الخامسة من \"داتاثون\" بنك الخليج لتعزيز مهارات علوم البيانات والذكاء الاصطناعي لدى الشباب",
+  "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE92ZEo1VmRLd0JYdjBtbm9tS0xmUEFzYTBCbnlBV3pYbThCbEY1V0RCOU1iWUpudkRYUGNyRm1fU2lvWDJp?oc=5",
+  "source": "كويت نيوز -",
+  "reason": "no second outlet confirmed it within 21 days"
+ },
+ {
+  "checked": "2026-12-17",
+  "bank_id": "cbuae",
+  "date": "2026-12-16",
+  "title": "CBUAE and UAE Cyber Council launch post-quantum crypto readiness push",
+  "source_url": "https://thefintechtimes.com/banking/cbuae-and-uae-cyber-council-launch-post-quantum-crypto-readiness-push",
+  "source": "The Fintech Times",
+  "reason": "fact-check: This is central bank AI regulation (post-quantum cryptography readiness), which qualifies as the bank's own AI activity per the definition, but the initiative itself is about cryptography and quantum computing resilience, not AI activity in the traditional sense—it is regulatory/risk management rather than AI deployment or strategy."
  }
 ]
