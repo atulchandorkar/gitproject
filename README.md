@@ -93,6 +93,8 @@ Each run works in three steps:
 2. **Filter (free).** Headlines without AI-related words are dropped. Duplicate stories are merged. Headlines screened in an earlier run are skipped.
 3. **Screen (Claude Haiku).** The remaining headlines go to Claude in batches. Claude keeps only a bank's own AI news, names the bank, and assigns a category, tags, partners and any stated impact. It also writes a short English summary that sticks to what the headline says. The inclusion rules are in `system_prompt()` in `agent/tracker.py`.
 
+**Headlines without "AI":** a story found by a bank's AI news search whose headline doesn't mention AI is not dropped. The article is opened (Google News links in the real browser, which follows Google's redirect to the publisher) and kept if its text names the bank and mentions AI; those sentences go to the screener with the headline. Up to 30 articles a day, each only once. New releases on the banks' own newsrooms get the same check (up to 6 per bank and run). Example: "QIB enhances digital banking with personalized, convenient mobile app features" (AI-driven personalised offers).
+
 ### Accuracy checks (every item, before it is published)
 1. **Real source.** The link always comes from a Google News entry or the bank's own newsroom. Claude never supplies URLs.
 2. **Bank named.** The original headline or the article text must name the bank: its English name, Arabic name or alias.

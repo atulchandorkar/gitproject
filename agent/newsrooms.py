@@ -167,6 +167,23 @@ def date_from_article(url: str) -> str | None:
     return None
 
 
+MAX_BODY_CHECKS = 6      # new releases per bank and run opened because their headline doesn't say AI
+BODY_AI_RE = re.compile(r"\b(artificial intelligence|generative ai|gen ?ai|machine learning|large language models?|"
+                        r"agentic|ai[- ](?:driven|powered|enabled|based|led)|ai)\b|الذكاء الاصطناعي|ذكاء اصطناعي", re.I)
+
+
+def article_ai_text(url: str) -> str:
+    """Sentences of a press release that mention AI ('' if none or unreadable)."""
+    try:
+        _, raw = fetch(url, timeout=15)
+    except Exception:
+        return ""
+    raw = re.sub(r"(?is)<(script|style|noscript|svg|nav|footer|header)\b.*?</\1>", " ", raw)
+    text = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", raw))
+    sents = re.split(r"(?<=[.!?؟])\s+", text)
+    return " … ".join(x for x in sents if BODY_AI_RE.search(x) and 40 <= len(x) <= 450)[:600]
+
+
 def scan_bank(b: dict, cached: dict | None, ai_re: re.Pattern, today: dt.date) -> tuple[dict, list[dict]]:
     """Return (newsroom_status, AI-related candidate headlines) for one bank."""
     domain = b["domain"]
@@ -194,9 +211,17 @@ def scan_bank(b: dict, cached: dict | None, ai_re: re.Pattern, today: dt.date) -
     status["known"] = [_h(l["url"]) for l in links][:400]  # links on the page now, to spot new ones next time
 
     cands = []
+    opened = 0
     for link in links:
+        snippet = ""
         if not ai_re.search(link["title"]):
-            continue
+            # a new release whose headline doesn't say AI: read it (e.g. an app update with AI-driven offers)
+            if first_scan or _h(link["url"]) in known or opened >= MAX_BODY_CHECKS:
+                continue
+            opened += 1
+            snippet = article_ai_text(link["url"])
+            if not snippet:
+                continue
         date = date_from_url(link["url"]) or date_from_article(link["url"])
         if not date:
             if first_scan or _h(link["url"]) in known:
@@ -204,7 +229,7 @@ def scan_bank(b: dict, cached: dict | None, ai_re: re.Pattern, today: dt.date) -
             date = today.isoformat()  # appeared since the last scan, so it is new
         cands.append({"title": link["title"], "url": link["url"], "source": f"{b['short']} newsroom", "date": date,
                       "language": "ar" if re.search(r"[؀-ۿ]", link["title"]) else "en",
-                      "bank_hint": b["id"]})
+                      "bank_hint": b["id"], **({"ai_snippet": snippet} if snippet else {})})
     return status, cands
 
 

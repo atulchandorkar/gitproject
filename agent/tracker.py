@@ -34,6 +34,7 @@ from pydantic import BaseModel, Field
 
 import logos
 import annual_reports
+import browser
 import digest
 import dedupe
 import newsrooms
@@ -224,22 +225,84 @@ def bank_queries(b: dict, window: tuple[dt.date, dt.date] | None) -> list[tuple[
     return qs
 
 
+# AI said in the article itself (stricter than the headline pre-filter: no "analytics", "automation" …)
+AI_BODY_RE = re.compile(r"\b(artificial intelligence|generative ai|gen ?ai|machine learning|large language models?|"
+                        r"agentic|ai[- ](?:driven|powered|enabled|based|led)|ai)\b|الذكاء الاصطناعي|ذكاء اصطناعي", re.I)
+MAX_BODY_CHECKS = 30       # articles opened per daily run for headlines that don't mention AI
+
+
+def article_ai_sentences(text: str, bank: dict) -> str:
+    """The article's sentences that mention AI, if the article names the bank; '' otherwise."""
+    low = text.lower()
+    if not any(n and n.lower() in low for n in [bank["name"], bank["short"], *bank.get("aliases", []), bank.get("name_ar", "")]):
+        return ""
+    sents = re.split(r"(?<=[.!?؟])\s+", re.sub(r"\s+", " ", text))
+    hits = [x for x in sents if AI_BODY_RE.search(x) and 40 <= len(x) <= 450]
+    return " … ".join(hits[:3])[:600]
+
+
+def body_check(cands: list[dict], banks: dict, state: dict) -> list[dict]:
+    """Headlines found by a bank's AI news search that don't say "AI": open the article (Google News links in the
+    real browser, which follows Google's redirect to the publisher) and keep the story if its text says AI.
+    E.g. "QIB enhances digital banking with personalized mobile app features" – AI-driven personalised offers."""
+    seen = state.setdefault("body_checked", {})
+    cutoff = (today() - dt.timedelta(days=60)).isoformat()
+    for k in [k for k, d in seen.items() if d < cutoff]:
+        del seen[k]
+    picked, kept = [], []
+    for c in sorted(cands, key=lambda c: c["date"], reverse=True):
+        key = hashlib.sha1(f"{c['bank_hint']}|{c['title']}".encode()).hexdigest()[:16]
+        if key in seen or any(c["bank_hint"] == p["bank_hint"] and similar(c["title"], p["title"]) for p in picked):
+            continue
+        picked.append(c)
+        seen[key] = today().isoformat()
+        if len(picked) > MAX_BODY_CHECKS:
+            break
+        text, final = None, c["url"]
+        try:
+            if "news.google.com" in c["url"]:
+                final, text, _ = browser.page_text(c["url"], "news")
+                if "news.google.com" in final:
+                    text = None          # Google did not pass the browser on to the article
+            else:
+                text = verify.page_text(c["url"])
+        except Exception:
+            text = None
+        ai = article_ai_sentences(text or "", banks[c["bank_hint"]])
+        if ai:
+            c["ai_snippet"] = ai
+            c["url"] = final
+            kept.append(c)
+    if picked:
+        print(f"  articles opened for headlines without AI words: {min(len(picked), MAX_BODY_CHECKS)}, "
+              f"{len(kept)} talk about AI")
+    return kept
+
+
 def discover(banks: list[dict], windows: list[tuple[dt.date, dt.date] | None],
-             extra: list[dict] | None = None) -> list[dict]:
+             extra: list[dict] | None = None, state: dict | None = None) -> list[dict]:
     """Fetch headlines for each bank/window, pre-filter for AI words, collapse duplicate stories.
 
     `extra` are already-filtered candidates from other sources (bank newsrooms); they win as the
-    primary link when the same story also appears in the news.
+    primary link when the same story also appears in the news. With `state` (the daily run), headlines from a
+    bank's AI search that don't mention AI are checked against the article text (see body_check).
     """
     found: list[dict] = list(extra or [])
+    maybe: list[dict] = []
     for b in banks:
         for w in windows:
             for q, lang in bank_queries(b, w):
                 for c in gnews(q, lang):
+                    c["bank_hint"] = b["id"]
                     if AI_RE.search(c["title"]):
-                        c["bank_hint"] = b["id"]
                         found.append(c)
+                    elif state is not None and c["date"] >= (today() - dt.timedelta(days=14)).isoformat():
+                        maybe.append(c)
                 time.sleep(FEED_PAUSE)
+    if maybe:
+        maybe = [c for c in maybe if not any(c["bank_hint"] == f["bank_hint"] and similar(c["title"], f["title"])
+                                             for f in found)]
+        found += body_check(maybe, {b["id"]: b for b in banks}, state)
     # Drop exact repeats, then collapse the same story from several outlets (same bank, similar title, ≤7 days).
     found = list({(c["bank_hint"], c["url"]): c for c in found}.values())
     found.sort(key=lambda c: (c["date"], not c["source"].endswith("newsroom")))
@@ -275,8 +338,10 @@ commentary (e.g. a bank's research report about AI in the economy); generic digi
 headlines where the bank is unclear; anything you are not confident about. Most headlines should be rejected.
 
 The bank_hint tells you which bank's search found the headline, but assign the bank the headline is actually about \
-(use its id) or reject it. Write everything in English. The summary must not invent details that are not in the \
-headline. Themes (pick one main category and all topics that apply):
+(use its id) or reject it. Some headlines don't mention AI but come with article_ai_text: the sentences of the \
+article itself that mention AI. Judge those by that text (e.g. a mobile-app update that adds AI-driven personalised \
+offers qualifies; a passing mention of AI in a general statement does not). Write everything in English. The summary \
+must not invent details that are not in the headline or article_ai_text. Themes (pick one main category and all topics that apply):
 {CATEGORY_TEXT}
 
 Return only the kept headlines; return an empty list if none qualify.
@@ -293,7 +358,8 @@ class Screener:
 
     def screen(self, batch: list[dict]) -> list[Kept]:
         rows = "\n".join(json.dumps({"i": i, "bank_hint": c["bank_hint"], "date": c["date"], "source": c["source"],
-                                     "title": c["title"]}, ensure_ascii=False) for i, c in enumerate(batch))
+                                     "title": c["title"], **({"article_ai_text": c["ai_snippet"]} if c.get("ai_snippet") else {})},
+                                    ensure_ascii=False) for i, c in enumerate(batch))
         try:
             resp = self.client.messages.parse(
                 model=MODEL,
@@ -610,7 +676,7 @@ class Tracker:
         print("Daily update (bank newsrooms + last 7 days of news) …")
         banks = list(self.banks.values())
         from_newsrooms = newsrooms.scan_all(banks, self.state, AI_RE, today())
-        added = self.process(discover(banks, [None], from_newsrooms), screener, today() - dt.timedelta(days=60))
+        added = self.process(discover(banks, [None], from_newsrooms, self.state), screener, today() - dt.timedelta(days=60))
         self.dedupe_news()
         live = {id(i) for i in self.news["items"]}
         added = [a for a in added if id(a) in live]   # a merged copy is not news
