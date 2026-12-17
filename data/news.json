@@ -1,6 +1,51 @@
 {
- "updated_at": "2026-12-17T02:59:52+00:00",
+ "updated_at": "2026-12-17T03:21:33+00:00",
  "items": [
+  {
+   "id": "1e507e8f84ce",
+   "bank_id": "qib",
+   "country": "QA",
+   "date": "2026-12-16",
+   "title": "QIB Introduces AI-Driven Personalized Offers to MyBook Digital Banking",
+   "summary": "QIB has enhanced its MyBook digital banking service with AI-driven personalized offers to deliver more relevant lifestyle benefits and improve the customer experience.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI personalization",
+    "Digital banking",
+    "Customer experience"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://www.qatar-tribune.com/article/269942/business/qib-introduces-new-features-to-simplify-digital-banking",
+   "source_name": "Qatar Tribune",
+   "source_title": "QIB introduces new features to simplify digital banking",
+   "sources": [
+    {
+     "url": "https://www.qatar-tribune.com/article/269942/business/qib-introduces-new-features-to-simplify-digital-banking",
+     "name": "Qatar Tribune"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-17T03:17:32+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "article",
+    "checked": "2026-12-17"
+   },
+   "use_cases": [
+    "nbo"
+   ],
+   "channels": [
+    "online"
+   ],
+   "uc_status": "live",
+   "uc_note": "AI-driven personalized offers in digital banking app.",
+   "uc_v": 1
+  },
   {
    "id": "bf0d280cdbf2",
    "bank_id": "sama",
