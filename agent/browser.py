@@ -18,7 +18,7 @@ import urllib.parse
 from newsrooms import HEADERS, fetch
 
 # page loads per run and purpose (keeps the daily run short; one purpose can't use up another's share)
-MAX_LOADS = {"reports": 60, "sector": 40}
+MAX_LOADS = {"reports": 60, "sector": 40, "news": 35}
 BLOCKED = (401, 403, 406, 429, 503)
 
 _pw = _browser = _ctx = None
