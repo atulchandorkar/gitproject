@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-17T03:21:33+00:00",
+ "updated_at": "2026-12-18T02:33:12+00:00",
  "items": [
+  {
+   "id": "1d31ce5c6f99",
+   "bank_id": "wio",
+   "country": "AE",
+   "date": "2026-12-17",
+   "title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+   "summary": "Wio Bank and Mastercard plan to introduce agentic commerce banking capabilities in the UAE.",
+   "category": "Customer-Facing AI",
+   "topics": [
+    "Customer-Facing AI",
+    "Tech Vendor Partnerships"
+   ],
+   "tags": [
+    "Agentic AI",
+    "Commerce",
+    "Partnership"
+   ],
+   "partners": [
+    "Mastercard"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm11NC1BR2thWVVub2ZNZVRyUEx0WS1Ocm14Q3F6U2tVTEI2dkQ1T3I1cXRDeG5UT012ckR6Mk1aNkRhWExXUEc4ZHRYMkJBQ3cteVBMOEZOT1dBcE5zSmFGRFVfVWc5TkVncWJ3SUFQYjFYVk5Ecmt6QXd0aUlLOUhhUF9OWmtXYzZES0JTdzVWQzA?oc=5",
+   "source_name": "TechAfrica News",
+   "source_title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm11NC1BR2thWVVub2ZNZVRyUEx0WS1Ocm14Q3F6U2tVTEI2dkQ1T3I1cXRDeG5UT012ckR6Mk1aNkRhWExXUEc4ZHRYMkJBQ3cteVBMOEZOT1dBcE5zSmFGRFVfVWc5TkVncWJ3SUFQYjFYVk5Ecmt6QXd0aUlLOUhhUF9OWmtXYzZES0JTdzVWQzA?oc=5",
+     "name": "TechAfrica News"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbHBjeVk1VGdUVTJHMThwQWtfOFdHWE9KZ2RTNzdNN2xXMWtvSHhucXFHQzRPVE1QemNnZFlEdHhKOWJaejJmdzktZkhlQU5DWFV3WGFIM05acHVoc2NjbWFYLTlGNlZkcFQxOHJGSGZrMC1JVk1UcGZ1WndoVE1YODZLNDlqMWdEdTd3Qkd6amhVZDh5T3hUX1FhX0pKSThLenhPUFFZYmVMUi1VeFVsb0lLdU56RDZqSTBTai1sV0owdXowZWNjUg?oc=5",
+     "name": "AD HOC NEWS"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-18T02:29:09+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-18"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "1e507e8f84ce",
    "bank_id": "qib",
@@ -358,6 +405,18 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lZWdodFFGb2t0eXZ5c0VHVmF4QnUtUE9zM0t6WDhrN0ozSjdRRnhlbERlVWp2RG9PUGd1d2NIazZqQzE2dzVr?oc=5",
      "name": "بنكي"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQYm43Q2F3TXlZa2hUS1kySjRfQjFLNW5nUnNqdGhkZ2RKNlBNTHNtWjlZaU04bDRqZ2lnZFZkdzhmRGJTRTluS3RnMFZiS2t1NWFoeDBENHhOa2Y0U2NsRXhOUmQySXZxZTVtUncwUHVBaTQ4SVVMRUZmS0VnSWFqRWRGWDFNMmhvWmRJcjRzUjBfOXpOaHBjSG9GOVNmZFpJcWNmWTZQUWxuck1rRk1sSjNiVFAwZ2tfTC16bFg1Nnd3WV8zN3pWZHFZRDhwQkpBS0ZycFl3ZGRRdVNhOHR3VWF1a3FQeGc5RkM4Tk02MXpXTzZCUnpMT0JUZjhtTWtzWmNUZF83TWN2Nm5Ja0VFTUpUMVVNVEQxcUp5dDNOZ2tWdjRxN3dLRWdpR1F5aU5xUE9KZlFubXR2RVdLeFlXZ09yTnJWYTJ0VjAxTXhoNi1oREI3VGFCLVp4NzhDV2pkQVFjUjRPMkZOX04yMmpxbjVxdmFZcXByamhVUE1LN0JrRkJxSngwczJQOTBubjJp?oc=5",
+     "name": "www.wam.ae"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZ2ZRYTNxV1M3LW1Oci1mdTFqQ05TQlhBVjhzLTdnYnUwbkxxYUdFSTVJS1VpU1lYU1VkaUhXTU1leHFJd21NTVlkMUxRbjFFaWFXSnpiX2NTdnVnblgtZHZKWW5OU0xUazlsOGF4UHFXa1BDaVRVR0lBR0NjdWRYaW1scjlkNndLbk56d1Q5WkdTcklQOUhHMHB3cVVSWHRWR2VqdGt0ZUVHdEo1U0lrYm13cTRZeUpINzljWWdtQjdZUjdXVXRlZDE0eEkwQlY3TXRDVlN1WmU4d0RVV2pVazgtRk5yelF1THBVb3kyNnRxb3hsRTlfVmhOMUtlakxpY2pZbjh0QlRkcUdZNWtnV0xJa0o5T0ZHVG1mekxiMTRBT1R5dk1CMmNOWEtpcXp0cDdrWVNLS2J6eG83NTg3d1JQNzVzUQ?oc=5",
+     "name": "شبكة رؤية الإخبارية"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxQMVhWU2EwM1NBQVQxb2xLLXZrU21qSFh4Y3d2dEJGYzRLVkVWLU1ZRlE1VTllZDVWUy1KRjEzX2NLUnlWTkdzRnJjNnJUUW5Eem85R1R3d0o1amNqZlU5NXRhZVZWTHBBWk1Pbmt5WE5VVkY2WEhEbk1YeVl1U2hEd0lacllYWmJMVEY4SElvbWFCc3pabk1SYUNTM0UxNHFtX2loc0FobnNUcndNblF6clZ4VWg2c25SMkQxMFpybVd3Nk5qMkdDMzY1ekxEcFBhTkNGN0s2U0JmOW03Vk9KNm9fRUFha2d2WHphTVlPS3BqeWxVT3lLbVR2SkJnemZ0REVnU1k3UDduMGF0UFRIS2dvX29SZG1MMm9ZNlllQkRqbkkxZkhFNWplSGMydEltYy1sRWsyYUxXZ3V6VnpIU0E4ckRWTUhVaFBHWHVlUGYxVThQRWVfaU9iTlA3aXQ1T1Q4NHhNQ0FuZkVwZ3RWanZrTVMxODZuY3p4LVc3NnpYVGc5bkQ2MkJSTEZfdVg0eHVyemo1UmJXTVFpZ2lyeDJFQXBRZDhxRm9ZVE56OXNxdC00TkJpQUx3V184VHZWQ2IxakZ5d1ZYbEhiZlNqUDBEMWZqYlc5SHYyOFdfN2FZRkRMT29GU1pvVlNUTkpOS0JDR0s5ZkFxSnZzRkxKRG10azM1bmJpRWFtTXBJbjhmdm5TZ0VreW5sbjZWdHJxRmFyWHpBcmkzdUJvd01PM2tsOW5hTF9fRW92QkNQUHY1ZERyUjlvZVFXc2xfNFpFTkh1Zi1IcTVhaWV5LWJlTTdZREVRajVlWUpmdTJRcVRKd1Z6S1ItaHJHbXdFSExwOTdmaEwxZl9NMUNEdmplQmd1ajVncXZaMWZZTw?oc=5",
+     "name": "مينا تك"
     }
    ],
    "language": "ar",

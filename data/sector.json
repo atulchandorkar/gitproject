@@ -1,6 +1,99 @@
 {
- "updated_at": "2026-12-17T03:21:33+00:00",
+ "updated_at": "2026-12-18T02:33:12+00:00",
  "items": [
+  {
+   "id": "1f01c4604870",
+   "date": "2026-12-17",
+   "category": "Market Data",
+   "publisher": "Farsight AI",
+   "countries": [
+    "Global"
+   ],
+   "title": "Over two-thirds of investment banks experiment with generative AI according to industry survey",
+   "summary": "A survey finds that more than 66% of investment banks are actively experimenting with generative AI technologies. The research indicates widespread exploration of AI capabilities across the investment banking sector.",
+   "key_stats": [
+    {
+     "value": "66%",
+     "label": "Investment banks experimenting with generative AI",
+     "quote": "Over 66% of Investment Banks Experimenting with Generative AI"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS280WndjaWlaa1RZT19Qa3J6MU9uVmVxQm4ydlhTNGotU19XQXRtWEVqUmVKemtuUVpqZEVvNEtsamNtaHk5MmhtZEZmdU1HaWMxazZ5VjNaTjVlWktVN2RXemxYREZMTFpjRUJCN3Q4QWJyR3luSFBmV3gwTGQ2VFAtMUY?oc=5",
+   "source_name": "FF News",
+   "source_title": "Over 66% of Investment Banks Experimenting with Generative AI, Farsight AI Survey Finds",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS280WndjaWlaa1RZT19Qa3J6MU9uVmVxQm4ydlhTNGotU19XQXRtWEVqUmVKemtuUVpqZEVvNEtsamNtaHk5MmhtZEZmdU1HaWMxazZ5VjNaTjVlWktVN2RXemxYREZMTFpjRUJCN3Q4QWJyR3luSFBmV3gwTGQ2VFAtMUY?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-18T02:32:57+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-18"
+   },
+   "pdf_checked": "2026-12-18"
+  },
+  {
+   "id": "aeae80844565",
+   "date": "2026-12-17",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Go.AI and Microsoft partner to scale secure AI solutions for financial institutions",
+   "summary": "Go.AI has partnered with Microsoft to expand secure AI technology tailored for financial services organizations. The collaboration focuses on enabling financial institutions to deploy AI at scale while maintaining security standards.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTVDRmRTWTBDRDRDSEtmTUdIeHh1Z2NoQ2puQkF4NGZXanE5QjNxTWxUYTN6YS1veDA3OS1UUmpRbzd6cmg4T2k1OWExSnhVNW1FWm1mU3NqOXdGSUVGR1d3R3F2b2NTbHU0dF9LVkxnSFZ0NXVvX0U3SkpTSFZ5enBvV3RnT3lBRmVZNU1XRmpGV2NQZHd0Vm5fbGU4Ui14UFdzZFRNVERlM19sNzNmcTdqaw?oc=5",
+   "source_name": "FF News",
+   "source_title": "Go.AI Partners with Microsoft to Scale Secure AI for Financial Institutions",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTVDRmRTWTBDRDRDSEtmTUdIeHh1Z2NoQ2puQkF4NGZXanE5QjNxTWxUYTN6YS1veDA3OS1UUmpRbzd6cmg4T2k1OWExSnhVNW1FWm1mU3NqOXdGSUVGR1d3R3F2b2NTbHU0dF9LVkxnSFZ0NXVvX0U3SkpTSFZ5enBvV3RnT3lBRmVZNU1XRmpGV2NQZHd0Vm5fbGU4Ui14UFdzZFRNVERlM19sNzNmcTdqaw?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-18T02:32:57+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-18"
+   },
+   "pdf_checked": "2026-12-18"
+  },
+  {
+   "id": "73870bac955a",
+   "date": "2026-12-17",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "OM"
+   ],
+   "title": "Oman's central bank discusses strategic AI initiatives and investment opportunities with licensed banks",
+   "summary": "The Central Bank of Oman has engaged with licensed financial institutions to discuss strategic initiatives and opportunities for artificial intelligence investment in banking. The dialogue reflects regulatory interest in guiding AI adoption across the banking sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRbzRqLUdGbGxfUWNfWTJSNmQ5RjZscWF4TWJuMTJVMUdEbG9CaWhtSmNYUVFmUkJtd0tjMTJxQVd1Y2M3NlUyNXljYTRLSWRhYkHSAVZBVV95cUxQSzRUMlh6STdZekVRVkdaN2syZmZDbHA2TWdGUUZWcVdtNm05UmNJSXRaZXo4dXdlYzdURWZOVHVXbjJqSnA1dldrejZ5MEF1cDBHMkRlUQ?oc=5",
+   "source_name": "جريدة عمان",
+   "source_title": "'المركزي العُماني' يناقش المبادرات الاستراتيجية وفرص استثمار الذكاء الاصطناعي مع المصارف المرخصة",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRbzRqLUdGbGxfUWNfWTJSNmQ5RjZscWF4TWJuMTJVMUdEbG9CaWhtSmNYUVFmUkJtd0tjMTJxQVd1Y2M3NlUyNXljYTRLSWRhYkHSAVZBVV95cUxQSzRUMlh6STdZekVRVkdaN2syZmZDbHA2TWdGUUZWcVdtNm05UmNJSXRaZXo4dXdlYzdURWZOVHVXbjJqSnA1dldrejZ5MEF1cDBHMkRlUQ?oc=5",
+     "name": "جريدة عمان"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-18T02:32:57+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-18"
+   },
+   "pdf_checked": "2026-12-18"
+  },
   {
    "id": "c87e4fdc760a",
    "date": "2026-12-16",
@@ -210,6 +303,39 @@
     "checked": "2026-12-15"
    },
    "pdf_checked": "2026-12-15"
+  },
+  {
+   "id": "f2b66865f6f4",
+   "date": "2026-12-11",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central bank requires human oversight of autonomous AI actions in banking",
+   "summary": "A major central bank is establishing requirements for human control and intervention in autonomous AI systems used by banks. This guidance aims to maintain operational safety and regulatory compliance as AI autonomy increases.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFRJUVFwZUFOTjRUMXBoUkl4MjNDVVBGVjRrcExBRkxtT0REYUhhRmYyR0p4bkVfNnJWa3VpaUVFbU1ZQ0JwSmJESlU3cXlGZDhIa0loblFqaTBaaGhzSmR0aUcwalAzWEkzajJfTmU1bzBJUWpXWWRuTFZTbWtMSEJBTWN5WDdvblNEbzBrczB3SUtUWkxKY2RGckkwbjZzNml2VlhFcXJ2NEhDMUg2b1p5MTdpeEFtbjhldVAyZE1qdGplbEJ1cnNPSzYzUnhW0gHWAUFVX3lxTE5PNTM5YV9tRGpqbEVHU1JBWlcyMWxFWFN5cU9ySlZvRkhmSlZWRzNFcENEMVl3X0l1TWVNQmx3eGRtQ05HS2RoX1NqUXEwOUpaRnI4VzlFVGVOZnRmLTJCbXBia3R2Rm1oenJqNHBINjZQZVh3VE9zSkVTRlhmX1NNT0FvUERTempxNzlFaDAyOF9QT1NMT1lyUTlPcWltTmhLNGVnMkpyelJxYk9zeTdQdHVodkZNX21WdVE2XzBXLWZoQktpYXJ6SFBMWVBvcmxnQXBtc0E?oc=5",
+   "source_name": "The Economic Times",
+   "source_title": "RBI seeks human control over autonomous AI actions in banking",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFRJUVFwZUFOTjRUMXBoUkl4MjNDVVBGVjRrcExBRkxtT0REYUhhRmYyR0p4bkVfNnJWa3VpaUVFbU1ZQ0JwSmJESlU3cXlGZDhIa0loblFqaTBaaGhzSmR0aUcwalAzWEkzajJfTmU1bzBJUWpXWWRuTFZTbWtMSEJBTWN5WDdvblNEbzBrczB3SUtUWkxKY2RGckkwbjZzNml2VlhFcXJ2NEhDMUg2b1p5MTdpeEFtbjhldVAyZE1qdGplbEJ1cnNPSzYzUnhW0gHWAUFVX3lxTE5PNTM5YV9tRGpqbEVHU1JBWlcyMWxFWFN5cU9ySlZvRkhmSlZWRzNFcENEMVl3X0l1TWVNQmx3eGRtQ05HS2RoX1NqUXEwOUpaRnI4VzlFVGVOZnRmLTJCbXBia3R2Rm1oenJqNHBINjZQZVh3VE9zSkVTRlhmX1NNT0FvUERTempxNzlFaDAyOF9QT1NMT1lyUTlPcWltTmhLNGVnMkpyelJxYk9zeTdQdHVodkZNX21WdVE2XzBXLWZoQktpYXJ6SFBMWVBvcmxnQXBtc0E?oc=5",
+     "name": "The Economic Times"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNemljQ0ZwbU51blJtd3dWVnJ3Z1FRR3NQTFJ0NmZ5T04xc1h4OFdwTER5c0YydlhFUVdZUW9SMjQzdmx1ZXgzNmVXVTRDVWtXbTgzQ3pjd3hxWXZfT2p0ZGZpb2ZScU5uekNHN1M5Z3NGcmI5WXhSUTVoa2hFbHRGVXpxWWVKYkR4M2RlQWdUbnFaOVRMVm1COFNhX3NUVDIwLWdWWnNUSkRieXA5bXBLVDNGRmRkZTdVSnZfVEhITmFoWjVmQUFaNzlzYTlUT3RNY0gxVGR4dEhNX0FvT1V1b2Z1aXg2SDZmWEo2NnpQRGppVU1FYThmb09UYllfaXBiZjJEeWtQb3ExTmNZWUx5ODdoUWhkSUU?oc=5",
+     "name": "Kotak Neo"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-15T16:52:50+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-15"
+   },
+   "pdf_checked": "2026-12-18"
   },
   {
    "id": "06dbc3c8fc22",
@@ -9143,64 +9269,6 @@
    "added_at": "2026-10-06T02:16:25+00:00",
    "verification": {
     "level": "official",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "6c072e7915fd",
-   "date": "2025-12-16",
-   "category": "Regulation & Guidance",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Agentic AI race by British banks raises new risks for regulator",
-   "summary": "British banks are competing to deploy agentic AI systems, prompting regulatory concerns about autonomous decision-making risks. Regulators are examining implications for financial stability and consumer protection.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHFSRVFSY1FRRUlXR25BWkxDSTlxYXVuTHdpd0dManRQUldPNXhjRjB3M1EwZmg1bVVBTHJpSmF0dVd6Q0UxbVdPeEM1ZFNQcEhIOEdQQkMxZGdkbE9tSnRSNDZ5MjJrM2VrazRqMnhkTXdiMnJLZXFIczJxMWxiaFo1U1AtVXIwemNjbnVGWG5LWnJpM0lRZFVTZV9pbzllTmY5X2pudVA4cDNpX0E?oc=5",
-   "source_name": "Reuters",
-   "source_title": "Agentic AI race by British banks raises new risks for regulator",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHFSRVFSY1FRRUlXR25BWkxDSTlxYXVuTHdpd0dManRQUldPNXhjRjB3M1EwZmg1bVVBTHJpSmF0dVd6Q0UxbVdPeEM1ZFNQcEhIOEdQQkMxZGdkbE9tSnRSNDZ5MjJrM2VrazRqMnhkTXdiMnJLZXFIczJxMWxiaFo1U1AtVXIwemNjbnVGWG5LWnJpM0lRZFVTZV9pbzllTmY5X2pudVA4cDNpX0E?oc=5",
-     "name": "Reuters"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "2afe6d6c8796",
-   "date": "2025-12-16",
-   "category": "Case Studies & Use Cases",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Goldman Revamps Tech Banking Group as AI Infrastructure Booms",
-   "summary": "Goldman Sachs has reorganized its technology banking group as demand for AI infrastructure services grows. The move reflects the bank's focus on capitalizing on opportunities in the rapidly expanding AI sector.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW14QUFRbk9fOFotc0xiRWRwbDktNTR4aktmdUxOSHVQTzdJbHR0YTFOb2t5dnJVdHZndy1RZlREWFVqVUhxekRIalp2TFl5Y1NYczlJM2F0em0wZEhSYzRWTjVkRk4wRW9iVjZhTUh1eVQwVUJjSDJxVVczM0RuelNfOW5POHdzdDhUdVoxWlpJTXVuU0lDbEN0SGVXUC1Fb1JpUUJPR1QwMlpvX0FGWGV3?oc=5",
-   "source_name": "Bloomberg.com",
-   "source_title": "Goldman Revamps Tech Banking Group as AI Infrastructure Booms",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW14QUFRbk9fOFotc0xiRWRwbDktNTR4aktmdUxOSHVQTzdJbHR0YTFOb2t5dnJVdHZndy1RZlREWFVqVUhxekRIalp2TFl5Y1NYczlJM2F0em0wZEhSYzRWTjVkRk4wRW9iVjZhTUh1eVQwVUJjSDJxVVczM0RuelNfOW5POHdzdDhUdVoxWlpJTXVuU0lDbEN0SGVXUC1Fb1JpUUJPR1QwMlpvX0FGWGV3?oc=5",
-     "name": "Bloomberg.com"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "trusted",
     "evidence": "headline",
     "checked": "2026-10-06"
    },

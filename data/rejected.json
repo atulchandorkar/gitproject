@@ -2581,5 +2581,23 @@
   "source_url": "https://thefintechtimes.com/banking/cbuae-and-uae-cyber-council-launch-post-quantum-crypto-readiness-push",
   "source": "The Fintech Times",
   "reason": "fact-check: This is central bank AI regulation (post-quantum cryptography readiness), which qualifies as the bank's own AI activity per the definition, but the initiative itself is about cryptography and quantum computing resilience, not AI activity in the traditional sense—it is regulatory/risk management rather than AI deployment or strategy."
+ },
+ {
+  "checked": "2026-12-18",
+  "bank_id": "mashreq",
+  "date": "2026-11-23",
+  "title": "Mashreq’s AI plan starts with people, not agents",
+  "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkVSM20wbFVMWkZnWHIwMTVMa1lYTW5WdGdiMmE1LVpqenJMMG9BaHlJWHMyWFJuYXgtaGhwN2dVdEZXUVNWYWpiTElCSVE0VnBwYXdDX2tSYUNmbDN5ZWNKYlFhYWdoaktYYjRMTUpiUjBpMGRoVW9mQUVrdWlHZ2tqRXA4a2E5Z1U3ZjRYYkhEOU0?oc=5",
+  "source": "EnterpriseAM",
+  "reason": "no second outlet confirmed it within 21 days"
+ },
+ {
+  "checked": "2026-12-18",
+  "bank_id": "enbd",
+  "date": "2026-12-17",
+  "title": "الإمارات دبي يتبني هندسة البرمجيات بالذكاء الاصطناعي",
+  "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQUWd5TnBQdkNZLWxCaXVQQWZiY0lvWElSdWRxOHVOWlRoQXVid2xuelROTE5xcjN1SWNoT0dKcGlXcGwzalVJ?oc=5",
+  "source": "بنكي",
+  "reason": "Emirates NBD is not named in the source"
  }
 ]
