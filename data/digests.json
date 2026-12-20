@@ -1,6 +1,151 @@
 {
  "digests": [
   {
+   "id": "2026-12-19",
+   "start": "2026-12-13",
+   "end": "2026-12-19",
+   "created_at": "2026-12-20T02:16:05+00:00",
+   "counts": {
+    "news": 10,
+    "banks": 8,
+    "annual_report_items": 0,
+    "annual_report_banks": 0,
+    "studies": 11
+   },
+   "countries": {
+    "AE": 5,
+    "KW": 2,
+    "QA": 1,
+    "BH": 1,
+    "SA": 1
+   },
+   "themes": [
+    [
+     "Customer-Facing AI",
+     5
+    ],
+    [
+     "AI Adoption in Operations",
+     5
+    ],
+    [
+     "Tech Vendor Partnerships",
+     4
+    ],
+    [
+     "Generative AI & Copilots",
+     3
+    ],
+    [
+     "AI Regulation & Policy",
+     2
+    ],
+    [
+     "Fraud, Risk & Compliance",
+     1
+    ]
+   ],
+   "partners": [
+    [
+     "ZainTECH",
+     1
+    ],
+    [
+     "Microsoft",
+     1
+    ],
+    [
+     "ARRAY",
+     1
+    ],
+    [
+     "Mastercard",
+     1
+    ]
+   ],
+   "banks": [
+    [
+     "enbd",
+     3
+    ],
+    [
+     "boubyan",
+     1
+    ],
+    [
+     "qib",
+     1
+    ],
+    [
+     "kib",
+     1
+    ],
+    [
+     "cbb",
+     1
+    ],
+    [
+     "dib",
+     1
+    ]
+   ],
+   "top": [
+    "574a77638a28",
+    "9fc81322f0aa",
+    "18cfef41ed76",
+    "9f6939dcdbfb",
+    "1e507e8f84ce",
+    "ac2e69236203",
+    "9aacc6217925",
+    "b094ae489659"
+   ],
+   "studies_top": [
+    "73870bac955a",
+    "c87e4fdc760a",
+    "f2b66865f6f4",
+    "1f01c4604870",
+    "aeae80844565"
+   ],
+   "report_banks": [],
+   "takeaways": [
+    {
+     "text": "Emirates NBD leads agentic AI adoption in region with commerce, payment passkeys, and trade services launches within one day.",
+     "ids": [
+      "574a77638a28",
+      "9fc81322f0aa"
+     ]
+    },
+    {
+     "text": "GCC banks implement AI guardrails: Emirates NBD controls AI shopping assistant spending; central bank requires human oversight of autonomous AI actions.",
+     "ids": [
+      "18cfef41ed76",
+      "f2b66865f6f4"
+     ]
+    },
+    {
+     "text": "Regulatory engagement accelerating: Central Bank of Oman discusses AI investment opportunities with banks; CBB develops AI-driven supervisory technology with ARRAY.",
+     "ids": [
+      "73870bac955a",
+      "9aacc6217925"
+     ]
+    },
+    {
+     "text": "Microsoft partnership momentum in region: Kuwait International Bank implements three Microsoft AI solutions post-Central Bank approval; Go.AI scales Microsoft secure AI for financial institutions.",
+     "ids": [
+      "ac2e69236203",
+      "aeae80844565"
+     ]
+    },
+    {
+     "text": "Personalization and compliance emerging priorities: Qatar Islamic Bank adds AI-driven offers to digital banking; Nasdaq launches AI agents for regulatory compliance automation.",
+     "ids": [
+      "1e507e8f84ce",
+      "b96751917f39"
+     ]
+    }
+   ]
+  },
+  {
    "id": "2026-12-12",
    "start": "2026-12-06",
    "end": "2026-12-12",

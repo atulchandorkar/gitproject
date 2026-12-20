@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:22:21+00:00",
+ "updated_at": "2026-12-20T02:16:05+00:00",
  "items": [
   {
    "id": "1f01c4604870",
@@ -9211,35 +9211,6 @@
    "added_at": "2026-10-06T02:16:25+00:00",
    "verification": {
     "level": "corroborated",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "607639db19be",
-   "date": "2025-12-18",
-   "category": "Expert Views",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "CTRL + Operational Risk: ORX Perspectives on AI in Banking",
-   "summary": "Deloitte analyzes operational risk management for AI deployment in banking from operational risk professionals' perspective. The guidance addresses key risk considerations for banks implementing AI systems.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVdQRjMyNFNPTXNsNTAyeURHMU1qQTE2QWpCTFktTjFld0lER1RSclVKMjlkaE1TcmUtMU9tQzFrRE4xd3d6YXBwXzNwcXFGdkZzZ3JzTDVnaURSMWFLZVVLUTFkMDNYTGNUR0libnlyN3lBejJLUGxoZkd6ZDRBNWxRNm8ycVpOQjkzMmk5ZUtvSWI0ekI4NHd1RHY1OUtOalJxS3hzdmJuOS10RzJudUVEVHZDZw?oc=5",
-   "source_name": "Deloitte",
-   "source_title": "CTRL + Operational Risk: ORX Perspectives on AI in Banking",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVdQRjMyNFNPTXNsNTAyeURHMU1qQTE2QWpCTFktTjFld0lER1RSclVKMjlkaE1TcmUtMU9tQzFrRE4xd3d6YXBwXzNwcXFGdkZzZ3JzTDVnaURSMWFLZVVLUTFkMDNYTGNUR0libnlyN3lBejJLUGxoZkd6ZDRBNWxRNm8ycVpOQjkzMmk5ZUtvSWI0ekI4NHd1RHY1OUtOalJxS3hzdmJuOS10RzJudUVEVHZDZw?oc=5",
-     "name": "Deloitte"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "trusted",
     "evidence": "headline",
     "checked": "2026-10-06"
    },

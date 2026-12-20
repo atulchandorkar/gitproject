@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-19T02:18:44+00:00",
+ "last_update": "2026-12-20T02:07:59+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -3080,7 +3080,55 @@
   "f3ba829739c665": "2026-12-18",
   "5cdbbae140245e": "2026-12-18",
   "767f0cdbc99e33": "2026-12-18",
-  "4871b5aafbb92c": "2026-12-18"
+  "4871b5aafbb92c": "2026-12-18",
+  "8fa53d835b133a": "2026-12-13",
+  "70d34af84ed850": "2026-12-16",
+  "6250505e848765": "2026-12-16",
+  "691003212ca8f1": "2026-12-16",
+  "d7fce51dfa0f12": "2026-12-17",
+  "36fff96c94b483": "2026-12-17",
+  "c4e8aa1ead66b6": "2026-12-17",
+  "41e89301e2d020": "2026-12-17",
+  "7d3ab38063c9a6": "2026-12-17",
+  "07298ddcdf0665": "2026-12-18",
+  "ab00fad308d69f": "2026-12-18",
+  "8fc2565635f312": "2026-12-18",
+  "1b480d2b2e9c4c": "2026-12-18",
+  "6ff8b243a999ef": "2026-12-18",
+  "4f3ae803852fd7": "2026-12-19",
+  "d76f8ed3ff429d": "2026-12-19",
+  "700f292efdcbbc": "2026-12-19",
+  "68f28c42e6c037": "2026-12-19",
+  "a74417bc53fd62": "2026-12-19",
+  "66bfde460b931f": "2026-12-19",
+  "efcc664c8fe98e": "2026-12-19",
+  "b7099fc49c73d3": "2026-12-19",
+  "9b5e7ee996dd5d": "2026-12-19",
+  "0c9f68cb0ce693": "2026-12-19",
+  "fde397d3d02aec": "2026-12-19",
+  "f5fb8b2c50a196": "2026-12-19",
+  "0ad2b1f407a59a": "2026-12-19",
+  "3d8813f370a9eb": "2026-12-19",
+  "7e471c8acc3f87": "2026-12-19",
+  "a8a81eb2399180": "2026-12-19",
+  "ff941f56c83918": "2026-12-19",
+  "61120d8e57b187": "2026-12-19",
+  "62efb2b2e120b3": "2026-12-19",
+  "39eb25810d5d9a": "2026-12-19",
+  "e60e17ea34497e": "2026-12-19",
+  "705e65d85e6668": "2026-12-19",
+  "e939a3f6fd8512": "2026-12-19",
+  "a7d3a23e559f7c": "2026-12-19",
+  "58ef362d969252": "2026-12-19",
+  "aae251436281fa": "2026-12-19",
+  "442c3baf2bd7da": "2026-12-19",
+  "d77e48d9b8502d": "2026-12-19",
+  "82a9f1befeac1b": "2026-12-19",
+  "51023caf296722": "2026-12-19",
+  "8987a55eade11b": "2026-12-19",
+  "0d15ed302ca096": "2026-12-19",
+  "6c4b456e6a6ecb": "2026-12-19",
+  "83ef710c096474": "2026-12-20"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -3159,42 +3207,6 @@
   "cbb": "2026-10-05"
  },
  "pending": [
-  {
-   "id": "4d2dedc4a4ef",
-   "bank_id": "fab",
-   "country": "AE",
-   "date": "2026-11-27",
-   "title": "FAB's New Banking App Lets You Send Money Through AI Chat",
-   "summary": "First Abu Dhabi Bank has launched a new banking app that enables customers to send money through AI-powered chat functionality.",
-   "category": "Customer-Facing AI",
-   "topics": [
-    "Customer-Facing AI",
-    "Generative AI & Copilots"
-   ],
-   "tags": [
-    "GenAI",
-    "Chatbot",
-    "Payments"
-   ],
-   "partners": [],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tY3paVFlqX2R2dlVXUnNiNGloVFBEeWQyaGNuSU5ybnlyUUl3dzhjaHJ2SXNQRHhDZHJKVG00c3ZMWGpFVEhfODhjUVRDTEJuYUtvVlZfVUo4NGJ3?oc=5",
-   "source_name": "Tbreak UAE",
-   "source_title": "FAB’s new banking app lets you send money through AI chat",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tY3paVFlqX2R2dlVXUnNiNGloVFBEeWQyaGNuSU5ybnlyUUl3dzhjaHJ2SXNQRHhDZHJKVG00c3ZMWGpFVEhfODhjUVRDTEJuYUtvVlZfVUo4NGJ3?oc=5",
-     "name": "Tbreak UAE"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-28T04:48:17+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
   {
    "id": "67c1e8f2b104",
    "bank_id": "nbb",
@@ -3669,32 +3681,66 @@
     "evidence": "headline",
     "checked": "2026-12-19"
    }
+  },
+  {
+   "id": "b85d4f464edd",
+   "bank_id": "boubyan",
+   "country": "KW",
+   "date": "2026-12-17",
+   "title": "Boubyan Bank deploys AI for recruitment",
+   "summary": "Boubyan Bank is using artificial intelligence to develop its hiring and recruitment processes.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI recruitment",
+    "HR automation"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VYVdiZk5LSHgzVUcxRVR2X2ZIOGdCWS1iVlNVcE9GS096amdMN1ZReW5fbUI3OGFFVTc3blliZElpcE9sSTRiQVJfOVdVd01nenlRdk5oZFJkUVdUMDlUTnZBX2FKY1hD?oc=5",
+   "source_name": "www.annaharkw.com",
+   "source_title": "«بوبيان» يوظف الذكاء الاصطناعي لتطوير التوظيف",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VYVdiZk5LSHgzVUcxRVR2X2ZIOGdCWS1iVlNVcE9GS096amdMN1ZReW5fbUI3OGFFVTc3blliZElpcE9sSTRiQVJfOVdVd01nenlRdk5oZFJkUVdUMDlUTnZBX2FKY1hD?oc=5",
+     "name": "www.annaharkw.com"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-20T02:07:56+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-20"
+   }
   }
  ],
  "retry": [],
  "newsrooms": {
   "rakbank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "adcb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "mashreq": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "sib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "ei": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3715,7 +3761,7 @@
    "url": "https://www.emiratesnbd.com/en",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "c9c50e074764",
     "39a2d6281bf2",
@@ -3723,7 +3769,7 @@
    ]
   },
   "investbank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3732,8 +3778,9 @@
    "url": "https://www.dib.ae/about-us/media-centre",
    "status": "ok",
    "links": 19,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
+    "d715e30fbbdd",
     "823b564716fd",
     "37301954a376",
     "311c59ccb934",
@@ -3751,12 +3798,11 @@
     "408e1d7b1266",
     "c8d5ced5b1c8",
     "40b831483783",
-    "488a05084ca4",
-    "8d7451c1ab98"
+    "488a05084ca4"
    ]
   },
   "cbd": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found",
    "links": 4,
@@ -3769,42 +3815,42 @@
    ]
   },
   "nbf": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "edb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "cbuae": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "wio": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "adib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "alrajhi": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "snb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "ajman": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3813,7 +3859,7 @@
    "url": "https://www.zand.ae/en/news",
    "status": "ok",
    "links": 29,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "beb166c6b910",
     "837760b162de",
@@ -3847,42 +3893,42 @@
    ]
   },
   "aljazira": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "sab": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "anb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "gibsa": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "bsf": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "d360": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "fab": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "visionbank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3891,7 +3937,7 @@
    "status": "unreachable (HTTPError)"
   },
   "saib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3900,7 +3946,7 @@
    "url": "https://www.alinma.com/About-the-Bank/The-Bank/News",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "7c529d6c946b",
     "ca10ea15a45c",
@@ -3939,7 +3985,7 @@
    "url": "https://www.alrayan.com/en/press-release",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "1722b361feb0",
     "8eea57958b29",
@@ -3947,17 +3993,17 @@
    ]
   },
   "dohabank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "sama": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "cbq": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -3966,7 +4012,7 @@
    "url": "https://www.dukhanbank.com/media-center/press-release",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "1868da76ae0f",
     "d543362eee07",
@@ -4001,41 +4047,25 @@
    ]
   },
   "albilad": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "qdb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "uab": {
    "checked": "2026-10-05",
    "url": "https://www.uab.ae/en/media-center/awards",
-   "status": "ok",
-   "links": 15,
-   "scanned": "2026-12-19",
-   "known": [
-    "4465122501be",
-    "6dba8d618990",
-    "21a554b54515",
-    "fbaba6960d40",
-    "cd46413a3639",
-    "deb739a1f20e",
-    "347c53aa373a",
-    "525474f43b7f",
-    "b95f9600159b",
-    "45f28060ab41",
-    "27262c3c3608",
-    "4efc41474e90",
-    "801aafee1206",
-    "762a02683995",
-    "96bbca1b792b"
-   ]
+   "status": "no links (page may need JavaScript)",
+   "links": 0,
+   "scanned": "2026-12-20",
+   "known": []
   },
   "qcb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4044,7 +4074,7 @@
    "url": "https://www.qiib.com.qa/Press/List/Announcements",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "452f6107a821",
     "98394071c36b",
@@ -4074,7 +4104,7 @@
    ]
   },
   "qib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4083,7 +4113,7 @@
    "url": "https://www.leshabank.com/media-center/news/",
    "status": "ok",
    "links": 7,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "63d19016f667",
     "f5238b9b6c2e",
@@ -4095,29 +4125,24 @@
    ]
   },
   "boubyan": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "ahlibankqa": {
    "checked": "2026-11-22",
    "url": "https://www.ahlibank.com.qa/en/media-center/news-press-releases/al-rayyan-sc-and-ahlibank-sign-sponsorship-agreement",
-   "status": "ok",
-   "links": 4,
-   "scanned": "2026-12-19",
-   "known": [
-    "36a8e83d8741",
-    "5cfa4a46c75f",
-    "fab7c5937f60",
-    "e9793b0023c9"
-   ]
+   "status": "no links (page may need JavaScript)",
+   "links": 0,
+   "scanned": "2026-12-20",
+   "known": []
   },
   "kfh": {
    "checked": "2026-10-05",
    "url": "https://www.kfh.com/home/Personal/news.html",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "0f48fba54e26",
     "7dd4699f8fa0",
@@ -4137,7 +4162,7 @@
    ]
   },
   "warba": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found",
    "links": 12,
@@ -4158,12 +4183,12 @@
    ]
   },
   "kib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "cbkw": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4172,7 +4197,7 @@
    "url": "https://www.cbk.com/Media-Library/Press-Releases",
    "status": "ok",
    "links": 114,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "055093889dd6",
     "75cd1915c04a",
@@ -4295,7 +4320,7 @@
    "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/",
    "status": "ok",
    "links": 9,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "ac55128c996b",
     "1d1dddeb28db",
@@ -4309,42 +4334,42 @@
    ]
   },
   "sohar": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "bankdhofar": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "ibk": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "bankmuscat": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "burgan": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "nizwa": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "cbo": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "abk": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4353,7 +4378,7 @@
    "url": "https://www.nbk.com/news-and-insights/Media-Relations.html",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "52da315c2d2f",
     "610cdb1a375d",
@@ -4363,27 +4388,27 @@
    ]
   },
   "oab": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "gib": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "stcbank": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "bankabc": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "khcb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4392,7 +4417,7 @@
    "url": "https://gfh.com/",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "62bc1a26ac92",
     "30505311abe1",
@@ -4402,7 +4427,7 @@
    ]
   },
   "aub": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4411,7 +4436,7 @@
    "url": "https://www.nbo.om/en/Pages/News/Home.aspx",
    "status": "ok",
    "links": 57,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "1ce4089663e9",
     "d644291877af",
@@ -4477,7 +4502,7 @@
    "url": "https://www.alsalambank.com/press-releases/",
    "status": "ok",
    "links": 8,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "4fa841176a90",
     "40b0463de4ea",
@@ -4490,12 +4515,12 @@
    ]
   },
   "cbb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "bbk": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
@@ -4504,7 +4529,7 @@
    "url": "https://nbbonline.com/about/news/",
    "status": "ok",
    "links": 16,
-   "scanned": "2026-12-19",
+   "scanned": "2026-12-20",
    "known": [
     "245733299cbb",
     "9e9ed4ac8849",
@@ -4525,12 +4550,12 @@
    ]
   },
   "bisb": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found"
   },
   "ahlioman": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "url": null,
    "status": "not found",
    "links": 9,
@@ -6887,7 +6912,19 @@
   "c3cbd7d0fc922b": "2026-12-18",
   "220e96386ae8c9": "2026-12-18",
   "3ea5b4cea23bf5": "2026-12-19",
-  "410c2d857fed8f": "2026-12-19"
+  "410c2d857fed8f": "2026-12-19",
+  "922bd6fd644981": "2026-12-17",
+  "ab6e17b3d152a6": "2026-12-17",
+  "c4e2194daf89e5": "2026-12-18",
+  "f51bbd212c7d80": "2026-12-19",
+  "dc898fc3343c3d": "2026-12-19",
+  "9b5e7ee996dd5d": "2026-12-19",
+  "1023b3c9cde896": "2026-12-19",
+  "82123d3ab72975": "2026-12-19",
+  "6e8097c598c924": "2026-12-19",
+  "66bfde460b931f": "2026-12-19",
+  "3744a4238a53fa": "2026-12-19",
+  "479edffd5ee986": "2026-12-20"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -6897,158 +6934,6 @@
   "https://www.oliverwyman.com/en/insights/agentic-ai-embedded-finance-discoverability/": "2026-12-10"
  },
  "sector_pending": [
-  {
-   "id": "11c16da987e8",
-   "date": "2026-11-24",
-   "category": "Regulation & Guidance",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "US Banks Tighten Controls on Artificial Intelligence and Prepare Emergency Shutdown Mechanisms",
-   "summary": "American banks are implementing stricter governance controls on AI agents to mitigate risks of uncontrolled autonomous systems. Banks are preparing emergency shutdown protocols to manage potential escalation of intelligent agent deployments.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSllyODRldk5zLXZHWHlNWTF1VlZMWUlUX3NYVnAwZUw3dHhvWTVaTnNOQ3NSZHpqUkVlbzVhSVRodXFWYmllOFhoNmFQYkN5TTRjY2c2bjFzNWVCajVSdnNuQkhBWEJ2NG5nLXJ4MUkyeGV1bUJ5Y3cxcG8yazZGVWRCa0M0bDVmRF9RNy1lYXlneW1uWEdfUXFLMklWMGZ3VzA2T1RKRDE1Xzl5SXczVjJ2MUo1QWxSVElHX3dyWFlxbi1mRldpeWtrN0NwQzRBRDh5aWFkcmRmOURMVTBJZFRlSlA0blJ0QzMyQ1JiWmJMUmR6N09uRlZHWm9PQlNPTGtrRGdvQlR0Yk90NXEzdWsyZkdSNlU3SzItTXd5aWV4UmZidEk1QXZzaWdwZ0NDOWhBUURSWnQ4dDVnd2c?oc=5",
-   "source_name": "أخبار حياة",
-   "source_title": "خوفاً من انفلات «الوكلاء الأذكياء».. بنوك أمريكا تشدد الخناق على الذكاء الاصطناعي وتستعد بـ«زر الإيقاف الطارئ»",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSllyODRldk5zLXZHWHlNWTF1VlZMWUlUX3NYVnAwZUw3dHhvWTVaTnNOQ3NSZHpqUkVlbzVhSVRodXFWYmllOFhoNmFQYkN5TTRjY2c2bjFzNWVCajVSdnNuQkhBWEJ2NG5nLXJ4MUkyeGV1bUJ5Y3cxcG8yazZGVWRCa0M0bDVmRF9RNy1lYXlneW1uWEdfUXFLMklWMGZ3VzA2T1RKRDE1Xzl5SXczVjJ2MUo1QWxSVElHX3dyWFlxbi1mRldpeWtrN0NwQzRBRDh5aWFkcmRmOURMVTBJZFRlSlA0blJ0QzMyQ1JiWmJMUmR6N09uRlZHWm9PQlNPTGtrRGdvQlR0Yk90NXEzdWsyZkdSNlU3SzItTXd5aWV4UmZidEk1QXZzaWdwZ0NDOWhBUURSWnQ4dDVnd2c?oc=5",
-     "name": "أخبار حياة"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-28T04:52:06+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
-  {
-   "id": "669f10dc3d1c",
-   "date": "2026-11-27",
-   "category": "Expert Views",
-   "publisher": "European Central Bank",
-   "countries": [
-    "Global"
-   ],
-   "title": "European Central Bank: Artificial Intelligence Use in Europe Keeps Pace with United States",
-   "summary": "The European Central Bank reports that AI adoption across European financial institutions is tracking closely with deployment levels in the United States. The analysis suggests competitive parity in AI advancement between European and American banking sectors.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZXpfSTd2S0Zva2lqNHhHdFNaTlR0UkRPdW1KQi0yY2pNRmdWeFVNaElSaVBhdDdVNDdQYVlwR05ySTNIbUpvWWJHcUo4SWEzRWlTVGNn?oc=5",
-   "source_name": "جريدة البورصة",
-   "source_title": "المركزي الأوروبي: استخدام الذكاء الاصطناعي في أوروبا يواكب الولايات المتحدة",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55ZXpfSTd2S0Zva2lqNHhHdFNaTlR0UkRPdW1KQi0yY2pNRmdWeFVNaElSaVBhdDdVNDdQYVlwR05ySTNIbUpvWWJHcUo4SWEzRWlTVGNn?oc=5",
-     "name": "جريدة البورصة"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-28T04:52:06+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
-  {
-   "id": "17e11c0654ee",
-   "date": "2026-11-27",
-   "category": "Regulation & Guidance",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Experts Warn of Artificial Intelligence Risks in Banking and Call for Governance Frameworks Before Deployment",
-   "summary": "Industry experts caution that banks must establish governance structures for AI before operational implementation to mitigate emerging risks. The guidance emphasizes the importance of regulatory oversight and risk management protocols prior to scaling AI systems.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UeDd1UjM5bDZRdXRMS3VlLVkzalNwcmNOanFrZ0R0VXlkTzhXVkhldDNrWXg0Z3lQV2pZNTJDUFdFU0hk?oc=5",
-   "source_name": "بوابة التكنولوجيا المالية",
-   "source_title": "خبراء يحذرون من مخاطر الذكاء الاصطناعي على البنوك ويطالبون بحوكمة استخدامه قبل التشغيل",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UeDd1UjM5bDZRdXRMS3VlLVkzalNwcmNOanFrZ0R0VXlkTzhXVkhldDNrWXg0Z3lQV2pZNTJDUFdFU0hk?oc=5",
-     "name": "بوابة التكنولوجيا المالية"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-28T04:52:06+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
-  {
-   "id": "654ec899d388",
-   "date": "2026-11-27",
-   "category": "Market Data",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "Artificial Intelligence Advances Ahead of Banking Oversight with 42 Percent of Banks Lacking Emergency Shutdown Mechanisms",
-   "summary": "A survey reveals that 42 percent of banks have not implemented emergency shutdown capabilities for AI systems, indicating governance gaps. The finding highlights inadequate safety protocols across a significant portion of the global banking sector.",
-   "key_stats": [
-    {
-     "value": "42%",
-     "label": "Banks without emergency shutdown mechanisms",
-     "quote": "42% بلا آلية إيقاف طارئ"
-    }
-   ],
-   "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcW5XM1d6dFhoX3lua1VoSkpCeEdiRmlqdVp0OGx0RjkwbW9jQVJpRjhjX0Vxa2NQemtRSk9VYlZIQXBCR1JiR3BCQ0N3VWp6WWdLZlZsTy1WZV91THJhXy0yajJMSk5wYzc1RWpKOFdpNElNZVpZX1FXc182aFd1ZmxFQnVoZEdvd0lJcW41Rzd5Y1dGaVF1YWt1ZE1pSkhQVWx3SGNWaTNMLUNsN184ZW1kR0hIRk9aRGc4b2JkSi1vd3ptRk9mUnI4dnl0bkt0MHdHMzhDcFpkQl9hNm9xMlR3MHhMX0NKQmJkLV8xeXZxUTFkVldZV3BmMGtvTU1UVGE1RUdiMWR5VF9ZT0NDZi1QcThlWnBmSUZoclI2c2FRT1R2akI5bTQ5UmtIc3pIaHdhZzE5dTNXUzZPeXVxUThBMTR4X2M?oc=5",
-   "source_name": "بوابة المصرف",
-   "source_title": "الذكاء الاصطناعي يسبق الرقابة في البنوك.. و42% بلا آلية إيقاف طارئ",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOcW5XM1d6dFhoX3lua1VoSkpCeEdiRmlqdVp0OGx0RjkwbW9jQVJpRjhjX0Vxa2NQemtRSk9VYlZIQXBCR1JiR3BCQ0N3VWp6WWdLZlZsTy1WZV91THJhXy0yajJMSk5wYzc1RWpKOFdpNElNZVpZX1FXc182aFd1ZmxFQnVoZEdvd0lJcW41Rzd5Y1dGaVF1YWt1ZE1pSkhQVWx3SGNWaTNMLUNsN184ZW1kR0hIRk9aRGc4b2JkSi1vd3ptRk9mUnI4dnl0bkt0MHdHMzhDcFpkQl9hNm9xMlR3MHhMX0NKQmJkLV8xeXZxUTFkVldZV3BmMGtvTU1UVGE1RUdiMWR5VF9ZT0NDZi1QcThlWnBmSUZoclI2c2FRT1R2akI5bTQ5UmtIc3pIaHdhZzE5dTNXUzZPeXVxUThBMTR4X2M?oc=5",
-     "name": "بوابة المصرف"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-28T04:52:06+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
-  {
-   "id": "534f5b597c75",
-   "date": "2026-11-27",
-   "category": "Regulation & Guidance",
-   "publisher": "Bank of England",
-   "countries": [
-    "Global"
-   ],
-   "title": "Bank of England Warns of Risks from Artificial Intelligence Concentration in Four Trillion Dollar Financial Sector Exposure",
-   "summary": "The Bank of England alerts regulators and financial institutions to systemic risks arising from concentrated AI dependencies worth approximately four trillion dollars. The warning emphasizes concentration risk as AI technology becomes critical banking infrastructure.",
-   "key_stats": [
-    {
-     "value": "$4 trillion",
-     "label": "Financial sector exposure to AI concentration risk",
-     "quote": "بحجم 4 تريليونات دولار"
-    }
-   ],
-   "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdVpzN0haSjNTaTZhb0hhTjZ1NmFTbmp3WEV2TjNRQUNUR3E2aWRVeEp3dW0xc3htNE45ajh3SGhrQ2NJN2YyZ1FvMXR3VExWNzhfWlpLdnVqaGFTWjVGQQ?oc=5",
-   "source_name": "재경일보",
-   "source_title": "بنك إنجلترا يحذر من مخاطر ارتباط الذكاء الاصطناعي بالقطاع المالي بحجم 4 تريليونات دولار : المالية : JKN",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZdVpzN0haSjNTaTZhb0hhTjZ1NmFTbmp3WEV2TjNRQUNUR3E2aWRVeEp3dW0xc3htNE45ajh3SGhrQ2NJN2YyZ1FvMXR3VExWNzhfWlpLdnVqaGFTWjVGQQ?oc=5",
-     "name": "재경일보"
-    }
-   ],
-   "language": "ar",
-   "added_at": "2026-11-28T04:52:06+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-28"
-   }
-  },
   {
    "id": "ae0d082b81d4",
    "date": "2026-11-24",
@@ -10104,6 +9989,90 @@
     "evidence": "headline",
     "checked": "2026-12-19"
    }
+  },
+  {
+   "id": "3861d3016830",
+   "date": "2026-12-17",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Canada's central bank governor warns of artificial intelligence risks to financial stability",
+   "summary": "Canada's central bank governor warns that artificial intelligence poses risks to financial system stability. The warning underscores regulatory concerns about AI deployment in banking infrastructure.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4SDE4R2xTM19DQ0VKSGxidmJ0Mm5FODhROEU0YXZlak5UR1VaTC1IQWZSZXlOWlpUSGs0NTM5TVRUZVBHbkItNkxzdk1RNTVJNlHSAVBBVV95cUxQc09abTM4TTEzN0Z6NjVhZ1RLcWVoaFcxMkplRWlaVWhtbVJobmtSb2xEOUdLbXFYWnh1cF9hQ0lrdzBMd0plcF9sZmdOX3djVw?oc=5",
+   "source_name": "المشهد العربي",
+   "source_title": "محافظ بنك كندا يحذر من مخاطر الذكاء الاصطناعي على الاستقرار المالي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4SDE4R2xTM19DQ0VKSGxidmJ0Mm5FODhROEU0YXZlak5UR1VaTC1IQWZSZXlOWlpUSGs0NTM5TVRUZVBHbkItNkxzdk1RNTVJNlHSAVBBVV95cUxQc09abTM4TTEzN0Z6NjVhZ1RLcWVoaFcxMkplRWlaVWhtbVJobmtSb2xEOUdLbXFYWnh1cF9hQ0lrdzBMd0plcF9sZmdOX3djVw?oc=5",
+     "name": "المشهد العربي"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-20T02:15:56+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-20"
+   }
+  },
+  {
+   "id": "c9376524c69c",
+   "date": "2026-12-19",
+   "category": "Events & Initiatives",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Arab banks' compliance directors forum recommends six measures to strengthen smart regulation and artificial intelligence",
+   "summary": "An industry forum of Arab banks' compliance officers concluded with recommendations for enhancing intelligent regulatory oversight and AI adoption in banking. The measures aim to guide responsible AI implementation across the Arab banking sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56YVRPX0IyVW5RMlRUWHhKRGdSbm1xdDZjYjNzMFJyVFdSN1g5czFoOUoxM3IwbHVCV1VrQXlXUzIwSjFoeTQta2hfSHZqT0t3OU5KUDR3?oc=5",
+   "source_name": "بوابة الأهرام",
+   "source_title": "6 توصيات لتعزيز الرقابة الذكية والذكاء الاصطناعي لمنتدى مديري الالتزام في المصارف العربية",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56YVRPX0IyVW5RMlRUWHhKRGdSbm1xdDZjYjNzMFJyVFdSN1g5czFoOUoxM3IwbHVCV1VrQXlXUzIwSjFoeTQta2hfSHZqT0t3OU5KUDR3?oc=5",
+     "name": "بوابة الأهرام"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-20T02:15:56+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-20"
+   }
+  },
+  {
+   "id": "52ce44f9c694",
+   "date": "2026-12-19",
+   "category": "Events & Initiatives",
+   "publisher": "Union of Arab Banks",
+   "countries": [
+    "Global"
+   ],
+   "title": "Arab banks' forum concludes with six recommendations to advance smart regulation and artificial intelligence deployment",
+   "summary": "The Union of Arab Banks' compliance directors forum issued six recommendations for strengthening intelligent regulation and artificial intelligence utilization in banking. The recommendations provide guidance on AI governance and smart regulatory frameworks for the sector.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDQTlBRWlSMVg0Z2RfSVFwaDQ5OGVOUjFyZmFHZkNJd1dWcDY2V2lRaEtvZ0pJMGVpYV9MU2tiUHItZw?oc=5",
+   "source_name": "اتحاد بنوك مصر",
+   "source_title": "اتحاد المصارف العربية يختتم منتدى مدراء الالتزام بـ6 توصيات لتعزيز الرقابة الذكية وتوظيف الذكاء الاصطناعي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDQTlBRWlSMVg0Z2RfSVFwaDQ5OGVOUjFyZmFHZkNJd1dWcDY2V2lRaEtvZ0pJMGVpYV9MU2tiUHItZw?oc=5",
+     "name": "اتحاد بنوك مصر"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-20T02:15:56+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-20"
+   }
   }
  ],
  "sector_retry": [],
@@ -12536,18 +12505,18 @@
   "snb": {
    "done": {},
    "config": "[[], [\"https://www.alahli.com/en/pages/about-us/investor-relations/previous-annual-reports\"], []]",
-   "checked": "2026-12-06",
+   "checked": "2026-12-20",
    "pages": [
     "https://www.alahli.com/en/pages/about-us/investor-relations/previous-annual-reports"
    ],
    "failed": {
     "2025": {
-     "n": 9,
+     "n": 10,
      "url": "https://www.alahli.com/-/media/project/snb/snb-web/about-us/02-9-previous-annual-reports/annual-reports-pdfs-en/snb-annual-report-2025-en.pdf?view=1",
      "error": "Error: APIRequestContext.get: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca\nCall log:\n  - → GET https://www.alahli.com/-/media/p"
     },
     "2024": {
-     "n": 9,
+     "n": 10,
      "url": "https://www.alahli.com/-/media/project/snb/snb-web/documents/2024/snb-annual-report-2024.pdf?view=1",
      "error": "Error: APIRequestContext.get: unable to verify the first certificate; if the root CA is installed locally, try running Node.js with --use-system-ca\nCall log:\n  - → GET https://www.alahli.com/-/media/p"
     }
@@ -12589,12 +12558,12 @@
   "anb": {
    "done": {},
    "config": "[[], [\"https://anb.com.sa/web/anb/annual-reports\"], [{\"url\": \"https://anb.com.sa/web/anb/interactive-annual-report\", \"year\": 2024}]]",
-   "checked": "2026-12-06",
+   "checked": "2026-12-20",
    "failed": {
     "2024": {
-     "n": 9,
+     "n": 10,
      "url": "https://anb.com.sa/web/anb/interactive-annual-report",
-     "error": "ValueError: online report has almost no text (1 sections)"
+     "error": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://anb.com.sa/web/anb/interactive-annual-report\", waiting until \"domcontentloaded\"\n"
     }
    }
   },
@@ -19204,6 +19173,66 @@
   "3bba111deb3c46c2": "2026-12-19",
   "6696bff11b987e28": "2026-12-19",
   "7ffd59a737ee037a": "2026-12-19",
-  "341d32b9430953e8": "2026-12-19"
+  "341d32b9430953e8": "2026-12-19",
+  "f8214634ee2ff0c5": "2026-12-20",
+  "097af7f10c268ca7": "2026-12-20",
+  "5f8979f96624078c": "2026-12-20",
+  "70c42b9b52444fb7": "2026-12-20",
+  "1bd69c6d6bf5e256": "2026-12-20",
+  "a98cecd093db51d3": "2026-12-20",
+  "92e900d4ca6a940d": "2026-12-20",
+  "c6d16a8323f7cc69": "2026-12-20",
+  "4e7000adf2bf6a1a": "2026-12-20",
+  "3fba84d735d87b56": "2026-12-20",
+  "c07ecdfc75339c27": "2026-12-20",
+  "fbbf1d5db90a15ef": "2026-12-20",
+  "cf86e714fdec01c7": "2026-12-20",
+  "0416a2e2eff0650a": "2026-12-20",
+  "1cec8bbc1e05b569": "2026-12-20",
+  "3c72beaba58264e0": "2026-12-20",
+  "c0a31f7d425b0383": "2026-12-20",
+  "355f3f8b28c8776f": "2026-12-20",
+  "bd13224b82d49a65": "2026-12-20",
+  "47e794514bca1291": "2026-12-20",
+  "ba0b8ae5c0efd171": "2026-12-20",
+  "9fd4ce13c4cf50c8": "2026-12-20",
+  "c0fd67b342bd753b": "2026-12-20",
+  "960e7c6a57817817": "2026-12-20",
+  "7b52af954f40d852": "2026-12-20",
+  "31002e2b40463205": "2026-12-20",
+  "9a923bb34ef85115": "2026-12-20",
+  "ab671821b9750e22": "2026-12-20",
+  "308dde0590e0c5dd": "2026-12-20",
+  "2a03082725f115ef": "2026-12-20",
+  "43f4c627cb52a2da": "2026-12-20",
+  "81a56146166e9a91": "2026-12-20",
+  "09f1ef65d0f8e121": "2026-12-20",
+  "147fba311b88276a": "2026-12-20",
+  "9eda8b238bc7ffd6": "2026-12-20",
+  "5d2d66cc5f3776e6": "2026-12-20",
+  "231aaca9405daf8c": "2026-12-20",
+  "b3c86074d371f025": "2026-12-20",
+  "bac82a37b0c3a49b": "2026-12-20",
+  "f8e45511b2c2fa2d": "2026-12-20",
+  "0eb93f50f003a75c": "2026-12-20",
+  "42a80330e3891331": "2026-12-20",
+  "5eed18d19be88fa6": "2026-12-20",
+  "3383b4bdb6a627de": "2026-12-20",
+  "924912144161740c": "2026-12-20",
+  "027e9ede7f307a8e": "2026-12-20",
+  "ff73a5b3143bca13": "2026-12-20",
+  "c94a3dbbbe3eaf5e": "2026-12-20",
+  "4036606ee0dd7247": "2026-12-20",
+  "43f0719737e4a27c": "2026-12-20",
+  "ff6cb4820dd6cf3a": "2026-12-20",
+  "6c12d31555c7eff4": "2026-12-20",
+  "e02d9910f680bdfb": "2026-12-20",
+  "c4e18d3a8cac9c76": "2026-12-20",
+  "d6d247ca02bc501c": "2026-12-20",
+  "f6a3ab2d2768fd1c": "2026-12-20",
+  "59d6933eb45c3a48": "2026-12-20",
+  "7497ffb2f0a0ff5c": "2026-12-20",
+  "724d9d813b5c7266": "2026-12-20",
+  "ea758422084b56a4": "2026-12-20"
  }
 }
