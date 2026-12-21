@@ -1,6 +1,47 @@
 {
- "updated_at": "2026-12-20T02:16:05+00:00",
+ "updated_at": "2026-12-21T02:20:42+00:00",
  "items": [
+  {
+   "id": "65f824b07bb8",
+   "bank_id": "qnb",
+   "country": "QA",
+   "date": "2026-12-21",
+   "title": "QNB's journey from digital adoption to digital leadership",
+   "summary": "QNB continues to invest in modern core banking infrastructure, cloud-based architecture, advanced analytics and artificial intelligence.",
+   "category": "AI Strategy & Leadership",
+   "topics": [
+    "AI Strategy & Leadership",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI investment",
+    "Core banking",
+    "Advanced analytics"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://www.qatar-tribune.com/article/270656/business/qnbs-journey-from-digital-adoption-to-digital-leadership",
+   "source_name": "Qatar Tribune",
+   "source_title": "QNB’s journey from digital adoption to digital leadership",
+   "sources": [
+    {
+     "url": "https://www.qatar-tribune.com/article/270656/business/qnbs-journey-from-digital-adoption-to-digital-leadership",
+     "name": "Qatar Tribune"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-21T02:16:46+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "article",
+    "checked": "2026-12-21"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "1d31ce5c6f99",
    "bank_id": "wio",
@@ -355,6 +396,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0VMTjVYakVETjVQdlNzTzRpWU1ycS1ucXNaeUpmZThCTHo3LWtDdmVjd1lfRFgzSUw5Y2tYa1g3dHI5ZVpSSUpwREhJbDV3eEh1ZmpIR19LLUh5a1BqbjFRNXRGdEwwMnhUbnJySHJvbnJfWGhDYWZBbEtIVDNuS1ZQVFI4ekNxTkRjMTFyczB6X3dhTHp5cGtLV3M4ZHRIdldDRXNvanpUeWt6N1lXQXlGSks2Y0x5NzM0ZnlqZWtLYWZiVUE?oc=5",
      "name": "مينا تك"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wajhIbzJfYjNSSklWY0EtWm51ZDc1aVRXLVQwUUpSLWpLQXpyWHRfYWVfUnBkbXVhNFB2aEYxX1ZMa3gtZ1hPdHB6dEZDeWVCLUVF?oc=5",
+     "name": "Gulf Daily News (Bahrain)"
     }
    ],
    "language": "en",
