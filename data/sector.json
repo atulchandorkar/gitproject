@@ -1,6 +1,155 @@
 {
- "updated_at": "2026-12-21T02:20:42+00:00",
+ "updated_at": "2026-12-22T04:11:37+00:00",
  "items": [
+  {
+   "id": "5bb1c0a18bea",
+   "date": "2026-12-21",
+   "category": "Case Studies & Use Cases",
+   "publisher": "Emerj Artificial Intelligence Research",
+   "countries": [
+    "Global"
+   ],
+   "title": "Artificial Intelligence use cases at Bank of America",
+   "summary": "Bank of America has implemented two AI use cases across operations. The case study illustrates practical AI applications in banking systems.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TlhZa0d2ZnItRkRhM3dUS1lhSnQwN3dxdU9lODhRbmxTVGFLRDZSd2NZSHRPTUJFNHJ5eldkYmNidEI3TkRMYThLMFJaVWoxZk1uUzRHd3BDUU9PR0UxZlJZMlpNSmRmeHoxdFhn?oc=5",
+   "source_name": "Emerj Artificial Intelligence Research",
+   "source_title": "Artificial Intelligence at Bank of America – Two Use Cases",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14TlhZa0d2ZnItRkRhM3dUS1lhSnQwN3dxdU9lODhRbmxTVGFLRDZSd2NZSHRPTUJFNHJ5eldkYmNidEI3TkRMYThLMFJaVWoxZk1uUzRHd3BDUU9PR0UxZlJZMlpNSmRmeHoxdFhn?oc=5",
+     "name": "Emerj Artificial Intelligence Research"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "pdf_checked": "2026-12-22"
+  },
+  {
+   "id": "d1b4bedb6a99",
+   "date": "2026-12-21",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Six artificial intelligence startups showcase banking solutions to banks and investors",
+   "summary": "Six AI-focused startups presented their solutions to banking sector stakeholders and investors in the Gulf region. The showcase highlights emerging AI technologies being adopted by banks.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9abmpLWUd4RmNndl9Ld1hVSEUtd2k5bGVyelFGcWpYeU43S1NlTHJiWW1YbmRTeWM2WmZHeVVQMU9lNURlTGhWSzNhMEtENk9kSU8xM19ySGtrSy14Q3o0ZjhvRlBycE1XX19v?oc=5",
+   "source_name": "البيان",
+   "source_title": "6 شركات ناشئة متخصصة في الذكاء الاصطناعي تستعرض حلولها أمام البنوك والمستثمرين",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9abmpLWUd4RmNndl9Ld1hVSEUtd2k5bGVyelFGcWpYeU43S1NlTHJiWW1YbmRTeWM2WmZHeVVQMU9lNURlTGhWSzNhMEtENk9kSU8xM19ySGtrSy14Q3o0ZjhvRlBycE1XX19v?oc=5",
+     "name": "البيان"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3QjdLaWRvaHI2YXA1c0ZQZWhlYWl1TlU0SlVudUZMTVl5UWJsLWZPeXYzRmUxNGlobzJ4d2dQekl5R2NIN1gwckVWejg3UzhvYVNv?oc=5",
+     "name": "https://emirates24.net/"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "pdf_checked": "2026-12-22"
+  },
+  {
+   "id": "d458de02501a",
+   "date": "2026-12-21",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Taktile and Community Bank Partner to Transform Business Lending with AI Agents",
+   "summary": "A community bank partnered with Taktile to deploy AI agents for business lending processes. The solution modernizes lending operations using autonomous AI technology.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0JXcU1SSERGQzRQNWhFZGE3RUIwZzJrejVJLWZ1UG9pX0E2b3pzRkJnX19RS0Mwb3ZEMmtNNm54UER5RGk2TG54ajNlbEZmVW1DNGxxWnVLRnNvVTJfM2c4SVk1ZGI3WTRzZzd0clZfX0lkZ3p6Qk1EeUxPVGlqZzRsMzhxeFZvVUNBeVpNNVBtOWM4VEpYTVU4LTI5c0J6M1BGUnZqd3NFWE9QbHRFN2ZTSQ?oc=5",
+   "source_name": "FF News",
+   "source_title": "Taktile and Community Bank Partner to Transform Business Lending with AI Agents",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0JXcU1SSERGQzRQNWhFZGE3RUIwZzJrejVJLWZ1UG9pX0E2b3pzRkJnX19RS0Mwb3ZEMmtNNm54UER5RGk2TG54ajNlbEZmVW1DNGxxWnVLRnNvVTJfM2c4SVk1ZGI3WTRzZzd0clZfX0lkZ3p6Qk1EeUxPVGlqZzRsMzhxeFZvVUNBeVpNNVBtOWM4VEpYTVU4LTI5c0J6M1BGUnZqd3NFWE9QbHRFN2ZTSQ?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "pdf_checked": "2026-12-22"
+  },
+  {
+   "id": "60c7851bf65b",
+   "date": "2026-12-21",
+   "category": "Regulation & Guidance",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Central Bank of Ireland announces 2027 research agenda on AI and digital payments",
+   "summary": "The Central Bank of Ireland has outlined a research agenda for 2027 that prioritizes artificial intelligence and digital payments. The initiative reflects regulatory focus on AI's implications for financial stability and payments systems.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGh6QW5leE9wWWxNN2ZoTTBFSWJ2RElqMmV5X3ZDQ1dQOFVkZm1GOC04bDB5MlNvMGMwbGZHanc4WHhReDEzcW9RU1YtbkU5ckZRSWpPUWhuaGxIZ3hvRVpfSjVTOWVra0ZCejZRQ1JiMWpyVnFxMjB1LWVMS0dYS1FNakQ0U2U5OXVHZGllWnpETGZvcTVSVVZDZzBweU9HZXNJbV9POEVCRnM?oc=5",
+   "source_name": "FF News",
+   "source_title": "Central Bank of Ireland Unveils 2027 Research Agenda Focusing on AI and Digital Payments",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGh6QW5leE9wWWxNN2ZoTTBFSWJ2RElqMmV5X3ZDQ1dQOFVkZm1GOC04bDB5MlNvMGMwbGZHanc4WHhReDEzcW9RU1YtbkU5ckZRSWpPUWhuaGxIZ3hvRVpfSjVTOWVra0ZCejZRQ1JiMWpyVnFxMjB1LWVMS0dYS1FNakQ0U2U5OXVHZGllWnpETGZvcTVSVVZDZzBweU9HZXNJbV9POEVCRnM?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "pdf_checked": "2026-12-22"
+  },
+  {
+   "id": "5439c84edfff",
+   "date": "2026-12-21",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Accountability remains human in autonomous banking AI systems",
+   "summary": "Industry experts discuss how human accountability persists despite autonomous AI deployment in banking. The analysis examines governance frameworks in AI-driven banking systems.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmo2c2F4UmQ2azJJSllCd0tNVlR6NXNiamJrVUExVHdQbVBIelp6UjNrektSY3RBaDBJZGNocFdvb0NyQlJwXzlaUUs2OHhXcDdtRjIwMkZBdFRDb1JySWR1X0hGSDJDWWpXUEV3ejdnWkhLZFluOXRkd1lkRENHNGFnQjlNU0l0bVlWZmx1WnR5cVE?oc=5",
+   "source_name": "FF News",
+   "source_title": "Why Accountability Remains Human in the Age of Autonomous Banking AI",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZmo2c2F4UmQ2azJJSllCd0tNVlR6NXNiamJrVUExVHdQbVBIelp6UjNrektSY3RBaDBJZGNocFdvb0NyQlJwXzlaUUs2OHhXcDdtRjIwMkZBdFRDb1JySWR1X0hGSDJDWWpXUEV3ejdnWkhLZFluOXRkd1lkRENHNGFnQjlNU0l0bVlWZmx1WnR5cVE?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "pdf_checked": "2026-12-22"
+  },
   {
    "id": "3861d3016830",
    "date": "2026-12-17",

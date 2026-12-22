@@ -1,5 +1,5 @@
 {
- "last_update": "2026-12-21T02:16:50+00:00",
+ "last_update": "2026-12-22T04:07:31+00:00",
  "seen": {
   "edc3fc489ad8b1": "2025-12-02",
   "d833d51efaa9af": "2026-03-14",
@@ -3195,7 +3195,68 @@
   "6e8accd3e139e0": "2026-12-20",
   "f8ac8850e641b6": "2026-12-21",
   "a49a8f0dde3d05": "2026-12-21",
-  "c96ef5ac3533e7": "2026-12-21"
+  "c96ef5ac3533e7": "2026-12-21",
+  "6818ee92b3c820": "2026-11-02",
+  "0e1b6fde14dcc8": "2026-12-15",
+  "df8b2a96d578b8": "2026-12-15",
+  "c8a8b5bef9f476": "2026-12-15",
+  "632627fb5e562e": "2026-12-15",
+  "f3ef1d8530bb88": "2026-12-15",
+  "c4c959c3e7bde3": "2026-12-17",
+  "0d4833c2833a6a": "2026-12-17",
+  "31b8e3f6e7082c": "2026-12-17",
+  "9818b0c448e740": "2026-12-18",
+  "75ff287226c087": "2026-12-20",
+  "8df5c6a6254c2a": "2026-12-20",
+  "a5f635b8bc100b": "2026-12-20",
+  "4f486414eb3f6d": "2026-12-20",
+  "e6875c9ee4cb16": "2026-12-20",
+  "2550805cec4e8d": "2026-12-20",
+  "cb9be7a597f563": "2026-12-20",
+  "c213036b5b37ff": "2026-12-21",
+  "b1b815b1af30e4": "2026-12-21",
+  "5492b55ad43962": "2026-12-21",
+  "7c7e1f1c475643": "2026-12-21",
+  "9edada67e8e80b": "2026-12-21",
+  "be2b24fcb0cc24": "2026-12-21",
+  "8e7978822cc043": "2026-12-21",
+  "e9a9c353585325": "2026-12-21",
+  "209bccd8099389": "2026-12-21",
+  "42ad59425c7e49": "2026-12-21",
+  "cf1818d7f57a3d": "2026-12-21",
+  "0a0dbe80b9ad1e": "2026-12-21",
+  "bd4ff534bb91e3": "2026-12-21",
+  "a78a648cd44166": "2026-12-21",
+  "6db6ab87519f1f": "2026-12-21",
+  "517c2c230d405c": "2026-12-21",
+  "6c48528c92ea3e": "2026-12-21",
+  "bc68e262cfe29d": "2026-12-21",
+  "603442371abc8d": "2026-12-21",
+  "64f388685f0984": "2026-12-21",
+  "5bce61197d62ce": "2026-12-21",
+  "7862ee71d9ba4f": "2026-12-21",
+  "c82a5e4c902c1d": "2026-12-21",
+  "0dc02cf00b7eb0": "2026-12-21",
+  "1c8e772903dccd": "2026-12-21",
+  "6c76ceae935fe3": "2026-12-21",
+  "8c91c1ef390c77": "2026-12-21",
+  "86381e0c5244a3": "2026-12-21",
+  "96761c1a03423c": "2026-12-21",
+  "132147da3bc696": "2026-12-21",
+  "41ced7680095ea": "2026-12-21",
+  "197d5bf68abca4": "2026-12-21",
+  "266dccbe09fbc4": "2026-12-21",
+  "4baed174f91c77": "2026-12-21",
+  "0889ab423b6f5a": "2026-12-21",
+  "73e79be45f2d5e": "2026-12-21",
+  "0574c75af789bf": "2026-12-21",
+  "c914df9b572621": "2026-12-21",
+  "36d982c4495f83": "2026-12-21",
+  "73568c9f563646": "2026-12-21",
+  "47e393e653462b": "2026-12-21",
+  "5e7735f84590a6": "2026-12-21",
+  "96316e1a3af4b8": "2026-12-21",
+  "a70eafc21b538e": "2026-12-21"
  },
  "history_loaded": {
   "adcb": "2026-10-05",
@@ -3639,41 +3700,6 @@
    }
   },
   {
-   "id": "69690ee7a65b",
-   "bank_id": "enbd",
-   "country": "AE",
-   "date": "2026-12-15",
-   "title": "Emirates NBD Adds Biometric Passkeys and AI Shopping Limits to Mobile App",
-   "summary": "Emirates NBD has added biometric payment passkeys and AI-powered shopping limits to its mobile banking application.",
-   "category": "Customer-Facing AI",
-   "topics": [
-    "Customer-Facing AI"
-   ],
-   "tags": [
-    "AI shopping assistant",
-    "Payment security",
-    "Mobile banking"
-   ],
-   "partners": [],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2ZxcThQTDYwV1pteXNiYkhVbWxfVFg3ZTkwV0tlTEpQVkk0S1VTSkVjTEZvV3JWa0RaYWdhUlFnZEEzMkphamlnYlJic3FVQXJQQlVBTmVMUFBaTWhzamxVWWpiY3dDNEc3S0xRVWhaSy1wWjVpSUVHT3MzYnFqZnlYWXFRb09WUllaRnBfX3p6a0Q5c2VGWlExOEc2X3N3ZTdjUXVUUnNQWGtjU0EyNw?oc=5",
-   "source_name": "Mobile ID World",
-   "source_title": "Emirates NBD Adds Biometric Payment Passkeys and AI Shopping Limits to Its Mobile App",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2ZxcThQTDYwV1pteXNiYkhVbWxfVFg3ZTkwV0tlTEpQVkk0S1VTSkVjTEZvV3JWa0RaYWdhUlFnZEEzMkphamlnYlJic3FVQXJQQlVBTmVMUFBaTWhzamxVWWpiY3dDNEc3S0xRVWhaSy1wWjVpSUVHT3MzYnFqZnlYWXFRb09WUllaRnBfX3p6a0Q5c2VGWlExOEc2X3N3ZTdjUXVUUnNQWGtjU0EyNw?oc=5",
-     "name": "Mobile ID World"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-15T16:48:47+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-12-15"
-   }
-  },
-  {
    "id": "9a472312404e",
    "bank_id": "cbb",
    "country": "BH",
@@ -3856,32 +3882,145 @@
     "evidence": "headline",
     "checked": "2026-12-21"
    }
+  },
+  {
+   "id": "2a6a7bbdbea6",
+   "bank_id": "dib",
+   "country": "AE",
+   "date": "2026-12-21",
+   "title": "Dubai Islamic Bank Partners with Microsoft and HCLTech for AI Transformation",
+   "summary": "Dubai Islamic Bank partnered with Microsoft and HCLTech to accelerate AI transformation initiatives.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI transformation",
+    "Strategic partnership"
+   ],
+   "partners": [
+    "Microsoft",
+    "HCLTech"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLXhPX0EtbkxsWFZ1MWNlOVpTQzJQellwb2psRWJqSmc3TE1mdU5JbHZmTjNrLTBMSEN6RlVWOVB4WE5DSHozOGlENlFjcHhCd2RTcld6ZmpWS1JyX2dPZjZMNXVRRXRLVDhVeXNQVFM2cno3ZWdGQVlaOTh0N3JvWWtDcUtaZkJQd0xJLWh5c1BzZTQ4dk9hQ2c5bGk2TEV6Z1JRdjFiUDk4ZHhJVGdYaUlFWkdfcW43T19COTdxbnBNVlRPOE00LVU3Q3ExMjN0OWgzcUtVRHdNOHY3VEs5V2VIdS0tUVBjT2Vj0gHwAUFVX3lxTE5BVTQ1Y05WZjBGVHdXeExVbExtbzA2VjdlSmV1ajZ6UWFsdS12OVhCRXdsVDJfSDB3c3ZPdmVFSEwyaDUxYkd3VmpobXNhdHFQNVlLbDFGN1lCMUNMNTVUUlJjRXc1bm1TOWhQY3pMRE9oWEZBUXdMY3FieTM3WV96bmhtOHQtangyY3Y1LUVhYTQwb0d0Mkx2S3hRbHFKVnBxU3pUVHAxdjkzMG8zdHQ1QUEzN09KOXluX2JGcGkteHNGZGtRVDdtSm5WMXRlZGF1ZncwTFpLcjZrVWlyMHJLeGtLa1Bzc1VHY0gzSE9qVQ?oc=5",
+   "source_name": "ET Enterprise AI",
+   "source_title": "Dubai Islamic Bank ties up with Microsoft, HCLTech to accelerate AI transformation",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLXhPX0EtbkxsWFZ1MWNlOVpTQzJQellwb2psRWJqSmc3TE1mdU5JbHZmTjNrLTBMSEN6RlVWOVB4WE5DSHozOGlENlFjcHhCd2RTcld6ZmpWS1JyX2dPZjZMNXVRRXRLVDhVeXNQVFM2cno3ZWdGQVlaOTh0N3JvWWtDcUtaZkJQd0xJLWh5c1BzZTQ4dk9hQ2c5bGk2TEV6Z1JRdjFiUDk4ZHhJVGdYaUlFWkdfcW43T19COTdxbnBNVlRPOE00LVU3Q3ExMjN0OWgzcUtVRHdNOHY3VEs5V2VIdS0tUVBjT2Vj0gHwAUFVX3lxTE5BVTQ1Y05WZjBGVHdXeExVbExtbzA2VjdlSmV1ajZ6UWFsdS12OVhCRXdsVDJfSDB3c3ZPdmVFSEwyaDUxYkd3VmpobXNhdHFQNVlLbDFGN1lCMUNMNTVUUlJjRXc1bm1TOWhQY3pMRE9oWEZBUXdMY3FieTM3WV96bmhtOHQtangyY3Y1LUVhYTQwb0d0Mkx2S3hRbHFKVnBxU3pUVHAxdjkzMG8zdHQ1QUEzN09KOXluX2JGcGkteHNGZGtRVDdtSm5WMXRlZGF1ZncwTFpLcjZrVWlyMHJLeGtLa1Bzc1VHY0gzSE9qVQ?oc=5",
+     "name": "ET Enterprise AI"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "id": "6fe9eef0ec30",
+   "bank_id": "dib",
+   "country": "AE",
+   "date": "2026-12-21",
+   "title": "DIB Partners with Microsoft and HCLTech to Explore Agentic AI",
+   "summary": "Dubai Islamic Bank partnered with Microsoft and HCLTech to explore agentic AI applications across banking operations.",
+   "category": "Generative AI & Copilots",
+   "topics": [
+    "Generative AI & Copilots",
+    "Tech Vendor Partnerships"
+   ],
+   "tags": [
+    "Agentic AI",
+    "Banking operations"
+   ],
+   "partners": [
+    "Microsoft",
+    "HCLTech"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGJHODh6R2daY01VWGNvVUMzbFpMZGtWdVVJSFdqY0NVNFpBVDJpUWJ2TndiR1M2UThRVEVxd1pzdFFEQWdpQ0NaWW52UURTQUhQSkVpR3JzMHNvdG0zMmw3VTVpc19FQWlsa0Vvdm5zY2RvQ1lmRWl6QlJFTXRTV01PYVJ6d1Z2WlRTTE92UFRfb0RkdmVzYnM2Rk1jSWRmMTRlUm1lRjZ0aVFFWEphRHlvdE56SEhUbm9iOUtZWEZfRU1DeWpGc0xXUQ?oc=5",
+   "source_name": "Convergence Now",
+   "source_title": "DIB Partners with Microsoft and HCLTech to Explore Agentic AI Across Banking Operations",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGJHODh6R2daY01VWGNvVUMzbFpMZGtWdVVJSFdqY0NVNFpBVDJpUWJ2TndiR1M2UThRVEVxd1pzdFFEQWdpQ0NaWW52UURTQUhQSkVpR3JzMHNvdG0zMmw3VTVpc19FQWlsa0Vvdm5zY2RvQ1lmRWl6QlJFTXRTV01PYVJ6d1Z2WlRTTE92UFRfb0RkdmVzYnM2Rk1jSWRmMTRlUm1lRjZ0aVFFWEphRHlvdE56SEhUbm9iOUtZWEZfRU1DeWpGc0xXUQ?oc=5",
+     "name": "Convergence Now"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "id": "6926e01a9a7d",
+   "bank_id": "nbk",
+   "country": "KW",
+   "date": "2026-12-21",
+   "title": "NBK partners with Ooredoo Kuwait to expand AI capabilities",
+   "summary": "National Bank of Kuwait (NBK) has partnered with Ooredoo Kuwait to expand its AI capabilities.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Strategy & Leadership"
+   ],
+   "tags": [
+    "AI expansion",
+    "Strategic partnership"
+   ],
+   "partners": [
+    "Ooredoo"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1ROX0Z5di1jaENlYTUxdGVTNEt2THdaaWdRTkRVV1Z1Um9NSHpNVnZwV2EwaHAyeUV0UGlYZ29WSmxVTzltcGE3OGtFRC0wcm1oU0Q4aUx2ck16NVEzWHhrclFoXy0zN21oZFpQSVRoYmtGcW9aamNfR2Myd1hwQ1FXTlRyZFR0MGhSSllVRVhIUGlvdC1ibDlpTFNOU0U4V2hOWXplLW45Zmt0UHdVWg?oc=5",
+   "source_name": "CEO Insights Asia",
+   "source_title": "NBK Partners With Ooredoo Kuwait to Expand AI Capabilities",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1ROX0Z5di1jaENlYTUxdGVTNEt2THdaaWdRTkRVV1Z1Um9NSHpNVnZwV2EwaHAyeUV0UGlYZ29WSmxVTzltcGE3OGtFRC0wcm1oU0Q4aUx2ck16NVEzWHhrclFoXy0zN21oZFpQSVRoYmtGcW9aamNfR2Myd1hwQ1FXTlRyZFR0MGhSSllVRVhIUGlvdC1ibDlpTFNOU0U4V2hOWXplLW45Zmt0UHdVWg?oc=5",
+     "name": "CEO Insights Asia"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
   }
  ],
  "retry": [],
  "newsrooms": {
   "rakbank": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "adcb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "mashreq": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "sib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "ei": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -3890,7 +4029,7 @@
    "url": "https://www.bankofsharjah.com/en/news/press-releases",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "9b60b61e820d",
     "7e28780fa325",
@@ -3902,7 +4041,7 @@
    "url": "https://www.emiratesnbd.com/en",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "c9c50e074764",
     "39a2d6281bf2",
@@ -3910,7 +4049,7 @@
    ]
   },
   "investbank": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -3919,7 +4058,7 @@
    "url": "https://www.dib.ae/about-us/media-centre",
    "status": "ok",
    "links": 19,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "d715e30fbbdd",
     "823b564716fd",
@@ -3943,7 +4082,7 @@
    ]
   },
   "cbd": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found",
    "links": 4,
@@ -3956,51 +4095,51 @@
    ]
   },
   "nbf": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "edb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "cbuae": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "wio": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "adib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "alrajhi": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "snb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "ajman": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "zand": {
-   "checked": "2026-10-05",
+   "checked": "2026-12-22",
    "url": "https://www.zand.ae/en/news",
-   "status": "unreachable (URLError)",
+   "status": "ok",
    "links": 29,
-   "scanned": "2026-12-20",
+   "scanned": "2026-12-22",
    "known": [
     "beb166c6b910",
     "837760b162de",
@@ -4034,42 +4173,42 @@
    ]
   },
   "aljazira": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "sab": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "anb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "gibsa": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "bsf": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "d360": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "fab": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "visionbank": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4078,7 +4217,7 @@
    "status": "unreachable (HTTPError)"
   },
   "saib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4087,7 +4226,7 @@
    "url": "https://www.alinma.com/About-the-Bank/The-Bank/News",
    "status": "ok",
    "links": 30,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "7c529d6c946b",
     "ca10ea15a45c",
@@ -4126,7 +4265,7 @@
    "url": "https://www.alrayan.com/en/press-release",
    "status": "ok",
    "links": 3,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "1722b361feb0",
     "8eea57958b29",
@@ -4134,35 +4273,35 @@
    ]
   },
   "dohabank": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "sama": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "cbq": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "dukhan": {
-   "checked": "2026-11-18",
-   "url": "https://www.dukhanbank.com/media-center/press-release",
-   "status": "no links (page may need JavaScript)",
+   "checked": "2026-12-22",
+   "url": null,
+   "status": "not found",
    "links": 0,
    "scanned": "2026-12-21",
    "known": []
   },
   "albilad": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "qdb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4171,7 +4310,7 @@
    "url": "https://www.uab.ae/en/media-center/awards",
    "status": "ok",
    "links": 15,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "4465122501be",
     "6dba8d618990",
@@ -4191,7 +4330,7 @@
    ]
   },
   "qcb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4200,7 +4339,7 @@
    "url": "https://www.qiib.com.qa/Press/List/Announcements",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "452f6107a821",
     "98394071c36b",
@@ -4230,7 +4369,7 @@
    ]
   },
   "qib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4239,7 +4378,7 @@
    "url": "https://www.leshabank.com/media-center/news/",
    "status": "ok",
    "links": 7,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "63d19016f667",
     "f5238b9b6c2e",
@@ -4251,7 +4390,7 @@
    ]
   },
   "boubyan": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4260,7 +4399,7 @@
    "url": "https://www.ahlibank.com.qa/en/media-center/news-press-releases/al-rayyan-sc-and-ahlibank-sign-sponsorship-agreement",
    "status": "ok",
    "links": 4,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "36a8e83d8741",
     "5cfa4a46c75f",
@@ -4273,8 +4412,9 @@
    "url": "https://www.kfh.com/home/Personal/news.html",
    "status": "ok",
    "links": 14,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
+    "21012b55c498",
     "417c8f2b1ae6",
     "8d2e1c9e7925",
     "0f48fba54e26",
@@ -4287,12 +4427,11 @@
     "e7f3261263ea",
     "fb3eee21333f",
     "c77a55c06efc",
-    "b9ffc8b0662a",
-    "566d82d84147"
+    "b9ffc8b0662a"
    ]
   },
   "warba": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found",
    "links": 12,
@@ -4313,22 +4452,24 @@
    ]
   },
   "kib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "cbkw": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "cbk": {
-   "checked": "2026-10-05",
+   "checked": "2026-12-22",
    "url": "https://www.cbk.com/Media-Library/Press-Releases",
-   "status": "unreachable (URLError)",
-   "links": 114,
-   "scanned": "2026-12-20",
+   "status": "ok",
+   "links": 116,
+   "scanned": "2026-12-22",
    "known": [
+    "14daa8be9839",
+    "6e544541bc27",
     "055093889dd6",
     "75cd1915c04a",
     "1d64245199bd",
@@ -4450,7 +4591,7 @@
    "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/",
    "status": "ok",
    "links": 9,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "ac55128c996b",
     "1d1dddeb28db",
@@ -4464,42 +4605,42 @@
    ]
   },
   "sohar": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "bankdhofar": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "ibk": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "bankmuscat": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "burgan": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "nizwa": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "cbo": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "abk": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4508,7 +4649,7 @@
    "url": "https://www.nbk.com/news-and-insights/Media-Relations.html",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "52da315c2d2f",
     "610cdb1a375d",
@@ -4518,27 +4659,27 @@
    ]
   },
   "oab": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "gib": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "stcbank": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "bankabc": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "khcb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4547,7 +4688,7 @@
    "url": "https://gfh.com/",
    "status": "ok",
    "links": 5,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "62bc1a26ac92",
     "30505311abe1",
@@ -4557,7 +4698,7 @@
    ]
   },
   "aub": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4566,7 +4707,7 @@
    "url": "https://www.nbo.om/en/Pages/News/Home.aspx",
    "status": "ok",
    "links": 57,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "1ce4089663e9",
     "d644291877af",
@@ -4632,7 +4773,7 @@
    "url": "https://www.alsalambank.com/press-releases/",
    "status": "ok",
    "links": 8,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "853337e54f4a",
     "4fa841176a90",
@@ -4645,12 +4786,12 @@
    ]
   },
   "cbb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "bbk": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
@@ -4659,7 +4800,7 @@
    "url": "https://nbbonline.com/about/news/",
    "status": "ok",
    "links": 16,
-   "scanned": "2026-12-21",
+   "scanned": "2026-12-22",
    "known": [
     "245733299cbb",
     "9e9ed4ac8849",
@@ -4668,24 +4809,24 @@
     "15cdd65a3456",
     "c1a9ad2bef3d",
     "455de0b5576e",
+    "b7f3680397e4",
+    "12b33e9293e6",
+    "ba970dafb4a3",
+    "9e34813bdec2",
     "564559c0c7ef",
     "039cfb82fe7f",
     "ecefe62a12de",
     "487f8aca9b87",
-    "b422dda666b3",
-    "4be95f7183e1",
-    "80851608466a",
-    "4a621f38439d",
-    "f5c210f61807"
+    "b422dda666b3"
    ]
   },
   "bisb": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found"
   },
   "ahlioman": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "url": null,
    "status": "not found",
    "links": 9,
@@ -7068,7 +7209,30 @@
   "07de6bbd6a2024": "2026-12-20",
   "4d6fc0d418ef24": "2026-12-20",
   "5e1949a62a9e68": "2026-12-20",
-  "2550805cec4e8d": "2026-12-20"
+  "2550805cec4e8d": "2026-12-20",
+  "488220235b3805": "2026-12-15",
+  "c8a9db13a02a2f": "2026-12-18",
+  "4ef47eb962fca3": "2026-12-21",
+  "facbe770571790": "2026-12-21",
+  "73f7700e1e3e58": "2026-12-21",
+  "9edada67e8e80b": "2026-12-21",
+  "143060b8cbde65": "2026-12-21",
+  "ab74802f52d7f4": "2026-12-21",
+  "ee08792ca531a8": "2026-12-21",
+  "d02ae26239e7a0": "2026-12-21",
+  "091460334a3d91": "2026-12-21",
+  "643e118fd82715": "2026-12-21",
+  "43053b4f43f2e8": "2026-12-21",
+  "e9bfa172504889": "2026-12-21",
+  "7c7001c28abab7": "2026-12-21",
+  "e8ab9430b3129d": "2026-12-21",
+  "1c8e772903dccd": "2026-12-21",
+  "e5194ce968fae4": "2026-12-21",
+  "6c48528c92ea3e": "2026-12-21",
+  "f9a7ed445cb548": "2026-12-21",
+  "1310302e25b042": "2026-12-21",
+  "e664c37dbb984d": "2026-12-21",
+  "3cd2764c5b8e36": "2026-12-21"
  },
  "sector_known": {
   "https://www.oliverwyman.com/our-expertise/insights/2026/jan/key-debates-future-of-financial-institutions-in-age-of-ai": "2026-11-07",
@@ -7078,62 +7242,6 @@
   "https://www.oliverwyman.com/en/insights/agentic-ai-embedded-finance-discoverability/": "2026-12-10"
  },
  "sector_pending": [
-  {
-   "id": "8dec498fce15",
-   "date": "2026-11-29",
-   "category": "Studies & Surveys",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "UK Banking Customers Want FCA Oversight of AI",
-   "summary": "Research shows UK banking customers demand FCA regulatory oversight of AI use by financial institutions, reflecting concerns about transparency and accountability.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBSVW1wTHpoTzhmOXFxRDhFc2d2NF9Oa19OcWFJQndYaTRKajJBcEtVTEdYbDhIazFmMGptVGpiMkpzc3RrWTNhbDlBN0t1U2IwQ2p3dGl4dW5zM2NKbk1lQTlnaDR1dUlfN3UwVmJUVDJBM1FTR1BBOTBLX1AyWVVxcXkxemZmTGE2eGsxM0Eza0k?oc=5",
-   "source_name": "The Fintech Times",
-   "source_title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBSVW1wTHpoTzhmOXFxRDhFc2d2NF9Oa19OcWFJQndYaTRKajJBcEtVTEdYbDhIazFmMGptVGpiMkpzc3RrWTNhbDlBN0t1U2IwQ2p3dGl4dW5zM2NKbk1lQTlnaDR1dUlfN3UwVmJUVDJBM1FTR1BBOTBLX1AyWVVxcXkxemZmTGE2eGsxM0Eza0k?oc=5",
-     "name": "The Fintech Times"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-30T04:18:35+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-30"
-   }
-  },
-  {
-   "id": "82e9d83b726f",
-   "date": "2026-11-30",
-   "category": "Case Studies & Use Cases",
-   "publisher": "",
-   "countries": [
-    "Global"
-   ],
-   "title": "NH NongHyup Bank introduces first generative AI agent for corporate banking",
-   "summary": "NH NongHyup Bank deployed a generative AI agent for corporate banking customers to handle service and transactions, advancing conversational AI adoption.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5",
-   "source_name": "디지털투데이",
-   "source_title": "NH NongHyup Bank introduces first generative AI agent for corporate banking",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazFBY2ZPR1RNU3NKMU5tb2lYLUtEMnhWMlVEWFpFYV8zNS1JemptLVROTHRaNWJnd3ZxaWxrOE5jSEpWd3ZCR2xwNUJTX0t6dW1kVHYwTm5TQVlCSlpzYnJMRkJZY2lBaGVaLVA5UWNTdklZUXBiY3BxaDMwSkt2ajRyOHFGUWFSemVGcHQtanYtdE5iNVdvYm9KMnBtaGtXRjFBYWlmLTJRcWw1dzhKOXlEeWVrdHE5ZXZfQkRR?oc=5",
-     "name": "디지털투데이"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-11-30T04:18:35+00:00",
-   "verification": {
-    "level": "pending",
-    "evidence": "headline",
-    "checked": "2026-11-30"
-   }
-  },
   {
    "id": "a7be71e04dab",
    "date": "2026-11-30",
@@ -10251,6 +10359,118 @@
     "evidence": "headline",
     "checked": "2026-12-21"
    }
+  },
+  {
+   "id": "014d416ca9b2",
+   "date": "2026-12-21",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Woori Bank deploys AI agents across core banking operations",
+   "summary": "Woori Bank has implemented AI agents to handle tasks across its core banking systems. The deployment spans multiple operational areas of the bank.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFZqNlBiSWRKQVVqOXozSGZoOWNQVEhnc2ZIRVY2bUFaZFFNTXJody0wck9XRzF4T1JFbW9NbktQTGpsUnlHMnduWXByRnRfRl83QWZUUVZBMl9NMkxoMkJLdjdyWEs3bWhLeVFRUFVWaDF5OFpEVUgxSHBYMHoyTXVTbklNUnJMempodW0xY1k2N1c3c0gwbjk2c0xDNlRWWi0xMjhGOGhWMWhtNGI2WEVWbEdPOFJJNkZTajQ4WdIBxAFBVV95cUxObUZHMlNqZVE2Y3ZUUmp4YXRCNE16b2QtcS1ZMmxKRmZMUUdRcTB2SUM0M2xVb1FrR1daQk82cy15b2l1OWxiaTY0NEJlajEyaHdqcWQzSWZwZ2huVEZZcDlEY0NsZVNrZ09PRXNmbVhld2txc3pLS3JoN1RwMGVZU0dVbXI0YXg0eFN3SHNtMFlRTHExMEc0bjR5Z1FxY3VhVTM2Y2h0M2Z6Q1lkR3pnQ0lLbGQ5QmtiemFuNnpWQXV2VFdG?oc=5",
+   "source_name": "The Korea Times",
+   "source_title": "Woori Bank deploys AI agents across core banking operations",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFZqNlBiSWRKQVVqOXozSGZoOWNQVEhnc2ZIRVY2bUFaZFFNTXJody0wck9XRzF4T1JFbW9NbktQTGpsUnlHMnduWXByRnRfRl83QWZUUVZBMl9NMkxoMkJLdjdyWEs3bWhLeVFRUFVWaDF5OFpEVUgxSHBYMHoyTXVTbklNUnJMempodW0xY1k2N1c3c0gwbjk2c0xDNlRWWi0xMjhGOGhWMWhtNGI2WEVWbEdPOFJJNkZTajQ4WdIBxAFBVV95cUxObUZHMlNqZVE2Y3ZUUmp4YXRCNE16b2QtcS1ZMmxKRmZMUUdRcTB2SUM0M2xVb1FrR1daQk82cy15b2l1OWxiaTY0NEJlajEyaHdqcWQzSWZwZ2huVEZZcDlEY0NsZVNrZ09PRXNmbVhld2txc3pLS3JoN1RwMGVZU0dVbXI0YXg0eFN3SHNtMFlRTHExMEc0bjR5Z1FxY3VhVTM2Y2h0M2Z6Q1lkR3pnQ0lLbGQ5QmtiemFuNnpWQXV2VFdG?oc=5",
+     "name": "The Korea Times"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "id": "27b9939ed5e3",
+   "date": "2026-12-21",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Nubank grants AI agents access to customer accounts",
+   "summary": "Nubank has enabled AI agents to access customer accounts while US banks have adopted more restrictive approaches. This highlights differing regulatory and strategic positions on autonomous AI in banking.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOHgwTVRzWlRmNnJHeW5Ed1B5ZV9oLXA0UlBVWkprMnd6Ml9LYVJfcmVEek5JLVBURXJ4bFEtbzVNOHFyYXE4U0o2M19CRHBoNXRfNVY1N3hxeWtsQ3FQQVRybDR6UXJWWmRwNTYzWmhzRkRENVZ6d2x0cHJCQjFlWnhzMERQSzNyNXlIbGozaFlvdDNNbzFaaU16UF9IUFhSM1pWcGZfZlUzUnhl?oc=5",
+   "source_name": "PYMNTS.com",
+   "source_title": "Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOHgwTVRzWlRmNnJHeW5Ed1B5ZV9oLXA0UlBVWkprMnd6Ml9LYVJfcmVEek5JLVBURXJ4bFEtbzVNOHFyYXE4U0o2M19CRHBoNXRfNVY1N3hxeWtsQ3FQQVRybDR6UXJWWmRwNTYzWmhzRkRENVZ6d2x0cHJCQjFlWnhzMERQSzNyNXlIbGozaFlvdDNNbzFaaU16UF9IUFhSM1pWcGZfZlUzUnhl?oc=5",
+     "name": "PYMNTS.com"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "id": "5c90ebbccff3",
+   "date": "2026-12-21",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "YES BANK CIO discusses scaling enterprise AI beyond isolated deployments",
+   "summary": "A bank CIO shares insights on expanding AI initiatives across the enterprise rather than limiting them to pilot projects. The discussion addresses organizational challenges in scaling AI capabilities.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW1hVXlUb0VLQXJwMGJTLTRWMzBaUXBTQl84Wk5kQ2cyUVE0R2pHNjNiRzhkLV9SRDNXVTA5WkpObVJhbDRraHNSNHZTUkViUzVoTEhkM0RZeDFwUHA3dUlxcVRLa29rWWptUVdDN2JXZGpzNzZwRVdlY0ZvRFJMMGhEbC0zMXc2MlBGNFZ4WkExaTdGQ0NXTHRsczdLMEZsUVBIUERsbGVINFI5VlRPR2U0UzljMnlvUGxBTmNJd0RrN3I1bU5DMGlB?oc=5",
+   "source_name": "Livemint",
+   "source_title": "YES BANK CIO on scaling enterprise AI beyond isolated deployments",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW1hVXlUb0VLQXJwMGJTLTRWMzBaUXBTQl84Wk5kQ2cyUVE0R2pHNjNiRzhkLV9SRDNXVTA5WkpObVJhbDRraHNSNHZTUkViUzVoTEhkM0RZeDFwUHA3dUlxcVRLa29rWWptUVdDN2JXZGpzNzZwRVdlY0ZvRFJMMGhEbC0zMXc2MlBGNFZ4WkExaTdGQ0NXTHRsczdLMEZsUVBIUERsbGVINFI5VlRPR2U0UzljMnlvUGxBTmNJd0RrN3I1bU5DMGlB?oc=5",
+     "name": "Livemint"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "id": "8063be753f22",
+   "date": "2026-12-21",
+   "category": "Expert Views",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "US banks accelerate defenses against AI-enabled cyberattacks on customer deposits",
+   "summary": "American banks are implementing rapid protective measures against cyberattacks powered by artificial intelligence. Financial institutions are prioritizing security upgrades to safeguard customer funds from AI-driven threats.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BZ0I1X2wxVmlwajlwOGlHeWNZcVpIV2F5S2QwNl91bGNqeXh5dU1YNV8tQUduWEVLaDZ5bEVDSDVnUDVNRmhn?oc=5",
+   "source_name": "صدى البلد",
+   "source_title": "البنوك الأمريكية تسابق الزمن لحماية أموال المودعين من الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BZ0I1X2wxVmlwajlwOGlHeWNZcVpIV2F5S2QwNl91bGNqeXh5dU1YNV8tQUduWEVLaDZ5bEVDSDVnUDVNRmhn?oc=5",
+     "name": "صدى البلد"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-22T04:11:17+00:00",
+   "verification": {
+    "level": "pending",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   }
   }
  ],
  "sector_retry": [],
@@ -12398,6 +12618,42 @@
    "same": false
   },
   "v2|340fb6701931|a28ea6b0c6f9": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|4d2afe0a7df0|6cb93cc486b5": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|31bbbee116b3|62f02ca346f3": {
+   "merge": true,
+   "anchor": "NBK and Ooredoo",
+   "confidence": "high",
+   "same": true
+  },
+  "v2|574a77638a28|69690ee7a65b": {
+   "merge": true,
+   "anchor": "agentic commerce and payment passkeys",
+   "confidence": "high",
+   "same": true
+  },
+  "v2|69690ee7a65b|9fc81322f0aa": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|18cfef41ed76|69690ee7a65b": {
+   "merge": true,
+   "anchor": "AI Shopping Limits",
+   "confidence": "high",
+   "same": true
+  },
+  "v2|69690ee7a65b|bce111e80fd3": {
    "merge": false,
    "anchor": "",
    "confidence": "high",
@@ -19174,6 +19430,108 @@
    "anchor": "",
    "confidence": "high",
    "same": false
+  },
+  "v2|306d18798dae|5bb1c0a18bea": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5103da79cb93|5bb1c0a18bea": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5bb1c0a18bea|d1b4bedb6a99": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|1f01c4604870|5bb1c0a18bea": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5bb1c0a18bea|d458de02501a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|d1b4bedb6a99|d458de02501a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5bb1c0a18bea|60c7851bf65b": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|60c7851bf65b|d1b4bedb6a99": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|60c7851bf65b|d458de02501a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5439c84edfff|db5ed2686c86": {
+   "merge": false,
+   "anchor": "human-in-the-loop governance for enterprise AI systems",
+   "confidence": "medium",
+   "same": true
+  },
+  "v2|5439c84edfff|5bb1c0a18bea": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5439c84edfff|d1b4bedb6a99": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5439c84edfff|d458de02501a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5439c84edfff|60c7851bf65b": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|62b1f9356113|d1b4bedb6a99": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|7886485a5788|d458de02501a": {
+   "merge": false,
+   "anchor": "",
+   "confidence": "high",
+   "same": false
+  },
+  "v2|5439c84edfff|f2b66865f6f4": {
+   "merge": false,
+   "anchor": "human oversight of autonomous AI actions in banking",
+   "confidence": "medium",
+   "same": true
   }
  },
  "body_checked": {
@@ -19507,6 +19865,66 @@
   "58df3f11cd651074": "2026-12-21",
   "3ea4fd1336c839a8": "2026-12-21",
   "a53a26c1295ffca1": "2026-12-21",
-  "ba790d2d248d6853": "2026-12-21"
+  "ba790d2d248d6853": "2026-12-21",
+  "b2f39e97e4a7a596": "2026-12-22",
+  "516ed5d5427945df": "2026-12-22",
+  "cea9c5aa7744d9e1": "2026-12-22",
+  "27ef8991895d1808": "2026-12-22",
+  "9212d2cc8702721e": "2026-12-22",
+  "97697d9956c35653": "2026-12-22",
+  "05e86b93adbf089c": "2026-12-22",
+  "fb684413caabf3d9": "2026-12-22",
+  "214636d1ffc90d32": "2026-12-22",
+  "4143a802f4d4e329": "2026-12-22",
+  "6e8ab604200f2b23": "2026-12-22",
+  "c69dc826ded0904e": "2026-12-22",
+  "a7f00d2fcfc43cce": "2026-12-22",
+  "28abe484e566203d": "2026-12-22",
+  "832848f6d80c26fb": "2026-12-22",
+  "fd72571a23f54712": "2026-12-22",
+  "75b99d467a92987a": "2026-12-22",
+  "146a2a56731f7104": "2026-12-22",
+  "9c312b0d1cfc615d": "2026-12-22",
+  "f6b701d352d8f5e8": "2026-12-22",
+  "74093a1b310427e5": "2026-12-22",
+  "9d586210094beeff": "2026-12-22",
+  "327e503602cc965e": "2026-12-22",
+  "6bdd024db0ddb59e": "2026-12-22",
+  "ca6d8ac938694d96": "2026-12-22",
+  "e9f332e9f7ced63b": "2026-12-22",
+  "4cc1db239226cf97": "2026-12-22",
+  "3fd9f6bc20d5f1e8": "2026-12-22",
+  "f432f8ca53b080f2": "2026-12-22",
+  "b1451f17d2c78470": "2026-12-22",
+  "750d39fe6fa9473c": "2026-12-22",
+  "2edbf38c0d3d6a31": "2026-12-22",
+  "f6b24f9a3fe258c9": "2026-12-22",
+  "3ecfaf48a6fab655": "2026-12-22",
+  "b3bb40da449cf177": "2026-12-22",
+  "a437ccbc77b6b92d": "2026-12-22",
+  "91a199d01626015d": "2026-12-22",
+  "ad4c6afc5d660aa1": "2026-12-22",
+  "cceed515c6bbfb9b": "2026-12-22",
+  "14384acf5c66e0d7": "2026-12-22",
+  "b3177871afab0087": "2026-12-22",
+  "8c19ce65f5adfbef": "2026-12-22",
+  "a5eab0c5e68daeab": "2026-12-22",
+  "32a3b952dc501348": "2026-12-22",
+  "749bb16b2041b65e": "2026-12-22",
+  "6ffc6a52b720c224": "2026-12-22",
+  "2697bd4ed4c68327": "2026-12-22",
+  "a3960881100c9f68": "2026-12-22",
+  "3f435ccb96d15814": "2026-12-22",
+  "26e5123dbcf81fde": "2026-12-22",
+  "3c8ed676ee84572a": "2026-12-22",
+  "0f5810b017d04cd4": "2026-12-22",
+  "1d0ebcd1663fb8c7": "2026-12-22",
+  "0f46dd2f736ed39a": "2026-12-22",
+  "dfa945cde7471e09": "2026-12-22",
+  "929828c62341bcd7": "2026-12-22",
+  "1899dc5681544be5": "2026-12-22",
+  "d05c3f7459ecfd3a": "2026-12-22",
+  "a80ca3b75b904531": "2026-12-22",
+  "51d2b1931550cdb0": "2026-12-22"
  }
 }

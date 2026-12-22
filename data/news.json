@@ -1,6 +1,116 @@
 {
- "updated_at": "2026-12-21T02:20:42+00:00",
+ "updated_at": "2026-12-22T04:11:37+00:00",
  "items": [
+  {
+   "id": "62f02ca346f3",
+   "bank_id": "nbk",
+   "country": "KW",
+   "date": "2026-12-21",
+   "title": "NBK and Ooredoo forge strategic partnership to accelerate AI adoption with NVIDIA technology",
+   "summary": "NBK and Ooredoo Kuwait have established a strategic partnership to accelerate AI adoption in banking using advanced NVIDIA technology.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "NVIDIA",
+    "AI adoption",
+    "Strategic partnership"
+   ],
+   "partners": [
+    "Ooredoo",
+    "NVIDIA"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVVJ2d3dMa3pINmtmRHR6UVY2TkE4Q0tsZDBlckk3SEx3VnNHS211aVZuTEFDYjhrYWpNTFlfRi1QSVFLYklkUV9zc1EtRmVxNkJwa0hxYVBtZ0RlQVpESEZHREpzZDZIT3BhTkFrSGswS1EwMFZKb1lUT3ZYVjNYUVdkUDZEZnFTcndfbjdRSVl3ZDVOa0NndExMU0hjZ1BCQTZMd2ZCWEY3cF9qRzJDR2NRd2xpTUpCbFpNRlVWVDhoOWUzcUdVVURrYlNIel9vQTcxR1JUYVp3SFM5U0YzWElvUXdaaHV0NTFjd1BuaHRFUEJEVDdrLXBENFh1dXNHMXRKZEp4dm9yS3B6bFE?oc=5",
+   "source_name": "Zawya",
+   "source_title": "NBK and Ooredoo Kuwait forge strategic partnership to accelerate AI adoption in banking with advanced NVIDIA technology",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVVJ2d3dMa3pINmtmRHR6UVY2TkE4Q0tsZDBlckk3SEx3VnNHS211aVZuTEFDYjhrYWpNTFlfRi1QSVFLYklkUV9zc1EtRmVxNkJwa0hxYVBtZ0RlQVpESEZHREpzZDZIT3BhTkFrSGswS1EwMFZKb1lUT3ZYVjNYUVdkUDZEZnFTcndfbjdRSVl3ZDVOa0NndExMU0hjZ1BCQTZMd2ZCWEY3cF9qRzJDR2NRd2xpTUpCbFpNRlVWVDhoOWUzcUdVVURrYlNIel9vQTcxR1JUYVp3SFM5U0YzWElvUXdaaHV0NTFjd1BuaHRFUEJEVDdrLXBENFh1dXNHMXRKZEp4dm9yS3B6bFE?oc=5",
+     "name": "Zawya"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDMzblB4VEMweWYtMVNDOVRac1UwTVdfY0k5WVBQdnRmM3FhOENCMmpTWHdTTmlGU29LRmJCcV95c3JRWFAxQkdMU0tBUVJEbHlnbEVmcS1rS1JpZ1NGQU5LUmJaRkdOTFVPaGJRTll4LTNGZ1RwX3lYbDYwR3N0bFVSbGNPMWN1dTc0?oc=5",
+     "name": "Al-Bawaba"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUdTeENha3lqLXhzSFBXc3oyaDJMMWxGNURtWHhpT2k0WGxKc1ZuTm5Da2ZucFZjZ1FpdGVlQVVhSERIWU14VktuV0pXRTcwcU1kR2JxSGduVDUzc20zREVKUnY4NEJHS3p0OHBCUVZJSzBFeGNQTHdJRy1UZGxwQkxZSVZrZUtmMDdscXp6U0hTVlN5eEdHbA?oc=5",
+     "name": "TradeArabia"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "merged": [
+    {
+     "id": "31bbbee116b3",
+     "date": "2026-12-21",
+     "title": "NBK and Ooredoo partner to bring NVIDIA AI to Kuwaiti banking",
+     "source_title": "NBK, Ooredoo partner to bring NVIDIA AI to Kuwaiti banking",
+     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUdTeENha3lqLXhzSFBXc3oyaDJMMWxGNURtWHhpT2k0WGxKc1ZuTm5Da2ZucFZjZ1FpdGVlQVVhSERIWU14VktuV0pXRTcwcU1kR2JxSGduVDUzc20zREVKUnY4NEJHS3p0OHBCUVZJSzBFeGNQTHdJRy1UZGxwQkxZSVZrZUtmMDdscXp6U0hTVlN5eEdHbA?oc=5",
+     "source_name": "TradeArabia",
+     "summary": "National Bank of Kuwait (NBK) has partnered with Ooredoo to bring NVIDIA AI technology to Kuwaiti banking sector.",
+     "how": "ai",
+     "anchor": "NBK and Ooredoo"
+    }
+   ],
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "672ce3445326",
+   "bank_id": "cbq",
+   "country": "QA",
+   "date": "2026-12-21",
+   "title": "Commercial Bank of Qatar, Ooredoo sign strategic partnership to launch sovereign AI platform",
+   "summary": "Commercial Bank of Qatar has partnered with Ooredoo Qatar to launch a sovereign AI platform in Qatar.",
+   "category": "Tech Vendor Partnerships",
+   "topics": [
+    "Tech Vendor Partnerships",
+    "AI Strategy & Leadership"
+   ],
+   "tags": [
+    "Sovereign AI",
+    "Platform",
+    "Strategic partnership"
+   ],
+   "partners": [
+    "Ooredoo Qatar"
+   ],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMnp4SDI4ZG4tWWZPeUxHVXhKYnNLVWlfenM3QmJrNktsNWNzcGY2RDZrX2pjOVA2eFFhdERlVFdkRVZ0cGVxUlJaM0lBazNLNVZYTmF5bVhUMm5Ramh6ZVBQSWlybUJER0JTbmpqcF93ZDRTeFBpdkk0eFJZWmlaRDBUWUoza0ktLWo4Wk41M3RJY2FjT1NTY3hPQUNnODZ0MDFnY2dmYWFQQnU2aEFac1l2eDZPWWVYSHBsTVhXc3Q3dkhUT3d4c3ppazl6bDlRUDR1TEtJNTNoMjZRTmsyazR30gHnAUFVX3lxTE9SS291ZTdMa01mLWxQSVFwdzY5QVhhTGNDeEJXZlEzLVp4MlVpY2IzUERGQkhYcURVQTFtNjNkUDdGanZsMDlybVhxRUM4VklySV9EMFU1VFNmNkpoSTR1LXkxaURUdjNUbUVxY2tPWWh5RjU0RXZZZmpnSi15QlI5UlNVaWtwdDJ3NW9lRVUwbjZiSG9YNUdpbkxxc3AxZFUwWjdyenczQnk1dFp5Y0poend3bW81MER4ZFlVN1ZLRl94bTFkeG53X2lsd1g0U2VNWUV4X3hfUVFDY05ReTMtby00azI0TQ?oc=5",
+   "source_name": "Gulf Times",
+   "source_title": "Commercial Bank, Ooredoo Qatar sign strategic partnership to launch sovereign AI platform in Qatar | Gulf Times",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMnp4SDI4ZG4tWWZPeUxHVXhKYnNLVWlfenM3QmJrNktsNWNzcGY2RDZrX2pjOVA2eFFhdERlVFdkRVZ0cGVxUlJaM0lBazNLNVZYTmF5bVhUMm5Ramh6ZVBQSWlybUJER0JTbmpqcF93ZDRTeFBpdkk0eFJZWmlaRDBUWUoza0ktLWo4Wk41M3RJY2FjT1NTY3hPQUNnODZ0MDFnY2dmYWFQQnU2aEFac1l2eDZPWWVYSHBsTVhXc3Q3dkhUT3d4c3ppazl6bDlRUDR1TEtJNTNoMjZRTmsyazR30gHnAUFVX3lxTE9SS291ZTdMa01mLWxQSVFwdzY5QVhhTGNDeEJXZlEzLVp4MlVpY2IzUERGQkhYcURVQTFtNjNkUDdGanZsMDlybVhxRUM4VklySV9EMFU1VFNmNkpoSTR1LXkxaURUdjNUbUVxY2tPWWh5RjU0RXZZZmpnSi15QlI5UlNVaWtwdDJ3NW9lRVUwbjZiSG9YNUdpbkxxc3AxZFUwWjdyenczQnk1dFp5Y0poend3bW81MER4ZFlVN1ZLRl94bTFkeG53X2lsd1g0U2VNWUV4X3hfUVFDY05ReTMtby00azI0TQ?oc=5",
+     "name": "Gulf Times"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-22"
+   },
+   "use_cases": [
+    "ai_platform"
+   ],
+   "channels": [],
+   "uc_status": "planned",
+   "uc_note": "Sovereign AI platform launch in Qatar.",
+   "uc_v": 1
+  },
   {
    "id": "65f824b07bb8",
    "bank_id": "qnb",
@@ -184,94 +294,6 @@
    "uc_v": 1
   },
   {
-   "id": "18cfef41ed76",
-   "bank_id": "enbd",
-   "country": "AE",
-   "date": "2026-12-14",
-   "title": "Emirates NBD Limits AI Shopping Assistant Spending",
-   "summary": "Emirates NBD is implementing spending controls for AI shopping assistants used by its customers.",
-   "category": "Customer-Facing AI",
-   "topics": [
-    "Customer-Facing AI",
-    "Generative AI & Copilots",
-    "AI Adoption in Operations"
-   ],
-   "tags": [
-    "AI shopping assistant",
-    "Risk management",
-    "AI payment controls",
-    "Digital banking",
-    "Mobile app",
-    "AI Agent",
-    "Spending Controls",
-    "Risk Management"
-   ],
-   "partners": [],
-   "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc01OMUxHVGJnOU1MaF9zOV9YUUljQURLMjRFTTN0RTRXaWc4UEdvdzBQUC1MdDJLVDFEa3d0bnlEYmdlbUMzS2U3TTY5N0tzZmtoeHNRS3NpZW52dTM0a2hnNlY4NXRwSy1GVm5CcERvSU03N2pjQ1QzNnI0SjJ1aTVsQnpxM0dRWm83R1QyZmRvc2xIeUE?oc=5",
-   "source_name": "ITP.net",
-   "source_title": "Emirates NBD limits what AI shopping assistants can spend",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc01OMUxHVGJnOU1MaF9zOV9YUUljQURLMjRFTTN0RTRXaWc4UEdvdzBQUC1MdDJLVDFEa3d0bnlEYmdlbUMzS2U3TTY5N0tzZmtoeHNRS3NpZW52dTM0a2hnNlY4NXRwSy1GVm5CcERvSU03N2pjQ1QzNnI0SjJ1aTVsQnpxM0dRWm83R1QyZmRvc2xIeUE?oc=5",
-     "name": "ITP.net"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
-     "name": "PCMag Middle East"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FYkhPWnczT1ZnZXU5S1MxcV8tQ3VLVVd2OWt4RFFxNmN4b0pqYkNqYzg0VEUya21ZU3lPWUhyVUZsM3l4cXMxd3RLREplUDR4Q3UxeXZVeVI0ZXphcXFQT0ZRVWpFTUFVMFNJcTNDQTFqYVhucWYw?oc=5",
-     "name": "Tbreak UAE"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
-     "name": "The Asian Banker"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-12-15T16:48:47+00:00",
-   "verification": {
-    "level": "trusted",
-    "evidence": "headline",
-    "checked": "2026-12-15"
-   },
-   "merged": [
-    {
-     "id": "ad7c7ce02b09",
-     "date": "2026-12-14",
-     "title": "Emirates NBD adds AI purchase controls and payment passkeys to ENBD X app",
-     "source_title": "Emirates NBD Adds AI Purchase Controls and Payment Passkeys to ENBD X",
-     "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
-     "source_name": "PCMag Middle East",
-     "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
-     "how": "ai",
-     "anchor": "AI purchase controls and payment passkeys"
-    },
-    {
-     "id": "6bd4c4c7b8c0",
-     "date": "2026-12-16",
-     "title": "Emirates NBD introduces AI agent spending controls as Gulf banks face rising rate pressures",
-     "source_title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
-     "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
-     "source_name": "The Asian Banker",
-     "summary": "Emirates NBD introduced AI agent spending controls to help customers manage expenses amid rising rate pressures in the Gulf region. The development was reported by The Asian Banker on December 16, 2026.",
-     "how": "ai",
-     "anchor": "AI agent spending controls"
-    }
-   ],
-   "use_cases": [
-    "nbo"
-   ],
-   "channels": [
-    "mobile",
-    "online"
-   ],
-   "uc_status": "live",
-   "uc_note": "AI shopping assistant with spending controls for customers.",
-   "uc_v": 1
-  },
-  {
    "id": "9f6939dcdbfb",
    "bank_id": "boubyan",
    "country": "KW",
@@ -360,12 +382,23 @@
    "category": "Customer-Facing AI",
    "topics": [
     "Customer-Facing AI",
-    "Generative AI & Copilots"
+    "Generative AI & Copilots",
+    "AI Adoption in Operations"
    ],
    "tags": [
     "Agentic AI",
     "Commerce platform",
-    "Payment innovation"
+    "Payment innovation",
+    "AI shopping assistant",
+    "Payment security",
+    "Mobile banking",
+    "Risk management",
+    "AI payment controls",
+    "Digital banking",
+    "Mobile app",
+    "AI Agent",
+    "Spending Controls",
+    "Risk Management"
    ],
    "partners": [],
    "impact": "",
@@ -400,6 +433,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wajhIbzJfYjNSSklWY0EtWm51ZDc1aVRXLVQwUUpSLWpLQXpyWHRfYWVfUnBkbXVhNFB2aEYxX1ZMa3gtZ1hPdHB6dEZDeWVCLUVF?oc=5",
      "name": "Gulf Daily News (Bahrain)"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2ZxcThQTDYwV1pteXNiYkhVbWxfVFg3ZTkwV0tlTEpQVkk0S1VTSkVjTEZvV3JWa0RaYWdhUlFnZEEzMkphamlnYlJic3FVQXJQQlVBTmVMUFBaTWhzamxVWWpiY3dDNEc3S0xRVWhaSy1wWjVpSUVHT3MzYnFqZnlYWXFRb09WUllaRnBfX3p6a0Q5c2VGWlExOEc2X3N3ZTdjUXVUUnNQWGtjU0EyNw?oc=5",
+     "name": "Mobile ID World"
     }
    ],
    "language": "en",
@@ -418,7 +455,53 @@
    ],
    "uc_status": "live",
    "uc_note": "Agentic AI for commerce and payment passkeys",
-   "uc_v": 1
+   "uc_v": 1,
+   "merged": [
+    {
+     "id": "69690ee7a65b",
+     "date": "2026-12-15",
+     "title": "Emirates NBD Adds Biometric Passkeys and AI Shopping Limits to Mobile App",
+     "source_title": "Emirates NBD Adds Biometric Payment Passkeys and AI Shopping Limits to Its Mobile App",
+     "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2ZxcThQTDYwV1pteXNiYkhVbWxfVFg3ZTkwV0tlTEpQVkk0S1VTSkVjTEZvV3JWa0RaYWdhUlFnZEEzMkphamlnYlJic3FVQXJQQlVBTmVMUFBaTWhzamxVWWpiY3dDNEc3S0xRVWhaSy1wWjVpSUVHT3MzYnFqZnlYWXFRb09WUllaRnBfX3p6a0Q5c2VGWlExOEc2X3N3ZTdjUXVUUnNQWGtjU0EyNw?oc=5",
+     "source_name": "Mobile ID World",
+     "summary": "Emirates NBD has added biometric payment passkeys and AI-powered shopping limits to its mobile banking application.",
+     "how": "ai",
+     "anchor": "agentic commerce and payment passkeys"
+    },
+    {
+     "id": "18cfef41ed76",
+     "date": "2026-12-14",
+     "title": "Emirates NBD Limits AI Shopping Assistant Spending",
+     "source_title": "Emirates NBD limits what AI shopping assistants can spend",
+     "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc01OMUxHVGJnOU1MaF9zOV9YUUljQURLMjRFTTN0RTRXaWc4UEdvdzBQUC1MdDJLVDFEa3d0bnlEYmdlbUMzS2U3TTY5N0tzZmtoeHNRS3NpZW52dTM0a2hnNlY4NXRwSy1GVm5CcERvSU03N2pjQ1QzNnI0SjJ1aTVsQnpxM0dRWm83R1QyZmRvc2xIeUE?oc=5",
+     "source_name": "ITP.net",
+     "summary": "Emirates NBD is implementing spending controls for AI shopping assistants used by its customers.",
+     "how": "ai",
+     "anchor": "AI Shopping Limits"
+    },
+    {
+     "id": "ad7c7ce02b09",
+     "date": "2026-12-14",
+     "title": "Emirates NBD adds AI purchase controls and payment passkeys to ENBD X app",
+     "source_title": "Emirates NBD Adds AI Purchase Controls and Payment Passkeys to ENBD X",
+     "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFZSX0hUV3k4dEdncFJCWk53TU1MYUNGMVBPX21qeTJmWndaenZwSjJaeVdWSXRVZkR6QXdlWHpLLWg2T2dqazVTNW9UWFQ0c3RqeEhLelJ0bVg0aGd2enZ4ZlcxWVNYbDNGMU01N3huUjZ6Ujlnbkp1SXRiM2NNT3VqTHRaUXE4di1DRFlFUi1SUkN4ZklXYmF0RXJYQ3F5NzBKRjFWbUxFMjgxNWg5OGFn?oc=5",
+     "source_name": "PCMag Middle East",
+     "summary": "Emirates NBD has added AI-powered purchase controls and payment passkeys to its ENBD X mobile application.",
+     "how": "ai",
+     "anchor": "AI purchase controls and payment passkeys"
+    },
+    {
+     "id": "6bd4c4c7b8c0",
+     "date": "2026-12-16",
+     "title": "Emirates NBD introduces AI agent spending controls as Gulf banks face rising rate pressures",
+     "source_title": "Saudi and Kuwaiti banks face funding pressures as Gulf rates rise; Emirates NBD introduces AI agent spending controls",
+     "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTVBqNDNtWDZjZnprWEw1bVBBOGRMUFd6MHBuNjRSV01NcWVBNlI3ZHFaTTlzYUJQTkpLZnczR3YtakhoNC02aGNFMHlkbG14NHRSREFiTWkzZjJ1RTVidFkzMFpka1FfMDRLanhaLVh5UWpIQXMtRWxVSmRfZUlDenRNMFQ1eTN5dGJmejRjRWxCNGYzWllkWWhYelNWWTBEZ0FGS3NhSWdnTXhiOUF0M1N2VHNGV1RkLWNaTGNzRzM4UTZyajNkaUpsdXpuMlptVkRGVFFxemVBS2FMT3pRSWFLMUNFWFdJTC1kNER1dE1MNDN1X3FiX2t5U0I?oc=5",
+     "source_name": "The Asian Banker",
+     "summary": "Emirates NBD introduced AI agent spending controls to help customers manage expenses amid rising rate pressures in the Gulf region. The development was reported by The Asian Banker on December 16, 2026.",
+     "how": "ai",
+     "anchor": "AI agent spending controls"
+    }
+   ]
   },
   {
    "id": "9fc81322f0aa",
@@ -1850,6 +1933,51 @@
    "channels": [],
    "uc_status": "unknown",
    "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "4d2afe0a7df0",
+   "bank_id": "nbb",
+   "country": "BH",
+   "date": "2026-11-02",
+   "title": "NBB Elevates Employee Experience with Launch of RemoteApps People Hub",
+   "summary": "National Bank of Bahrain launched a new People Hub using AI-powered solutions in collaboration with a local technology provider.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI-powered platform",
+    "Employee experience"
+   ],
+   "partners": [
+    "RemoteApps"
+   ],
+   "impact": "",
+   "source_url": "https://nbbonline.com/news/46319/",
+   "source_name": "NBB newsroom",
+   "source_title": "NBB Elevates Employee Experience with the Launch of RemoteApps “People Hub”",
+   "sources": [
+    {
+     "url": "https://nbbonline.com/news/46319/",
+     "name": "NBB newsroom"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-22T04:07:22+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "article",
+    "checked": "2026-12-22"
+   },
+   "use_cases": [
+    "copilot"
+   ],
+   "channels": [
+    "internal"
+   ],
+   "uc_status": "live",
+   "uc_note": "AI-powered People Hub for employee experience.",
    "uc_v": 1
   },
   {
