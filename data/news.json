@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-22T04:11:37+00:00",
+ "updated_at": "2026-12-23T03:36:26+00:00",
  "items": [
+  {
+   "id": "464688a38147",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-22",
+   "title": "Emirates NBD Wins Bank of the Year Award; Praises AI and Technology Investment",
+   "summary": "Emirates NBD won the 'Bank of the Year - Middle East' award from The Banker, with recognition of its continued investment in artificial intelligence and technology across operations.",
+   "category": "Awards & Rankings",
+   "topics": [
+    "Awards & Rankings",
+    "AI Strategy & Leadership",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI deployment",
+    "Awards",
+    "Technology investment",
+    "AI use cases",
+    "Operational AI"
+   ],
+   "partners": [],
+   "impact": "200+ AI use cases deployed",
+   "source_url": "https://www.zawya.com/en/press-release/companies-news/emirates-nbd-wins-prestigious-bank-of-the-year-middle-east-award-from-the-banker-3091575",
+   "source_name": "Zawya",
+   "source_title": "Emirates NBD wins prestigious ‘Bank of the Year - Middle East’ award from The Banker",
+   "sources": [
+    {
+     "url": "https://www.zawya.com/en/press-release/companies-news/emirates-nbd-wins-prestigious-bank-of-the-year-middle-east-award-from-the-banker-3091575",
+     "name": "Zawya"
+    },
+    {
+     "url": "https://www.albayan.ae/economy/business/uae-economy/1573592",
+     "name": "البيان"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-23T03:32:26+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "article",
+    "checked": "2026-12-23"
+   },
+   "merged": [
+    {
+     "id": "5683aa9cefcd",
+     "date": "2026-12-22",
+     "title": "Emirates NBD Wins Bank of the Year Award; AI Deployment Across Operations Praised",
+     "source_title": "«الإمارات دبي الوطني» يفوز بجائزة «بنك العام في الشرق الأوسط» من مجلة «ذا بانكر»",
+     "source_url": "https://www.albayan.ae/economy/business/uae-economy/1573592",
+     "source_name": "البيان",
+     "summary": "Emirates NBD received the 'Bank of the Year - Middle East' award from The Banker, with recognition for deploying over 200 AI use cases across business sectors and support functions.",
+     "how": "ai",
+     "anchor": "Bank of the Year - Middle East"
+    }
+   ],
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "62f02ca346f3",
    "bank_id": "nbk",
@@ -94,6 +155,10 @@
     {
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMnp4SDI4ZG4tWWZPeUxHVXhKYnNLVWlfenM3QmJrNktsNWNzcGY2RDZrX2pjOVA2eFFhdERlVFdkRVZ0cGVxUlJaM0lBazNLNVZYTmF5bVhUMm5Ramh6ZVBQSWlybUJER0JTbmpqcF93ZDRTeFBpdkk0eFJZWmlaRDBUWUoza0ktLWo4Wk41M3RJY2FjT1NTY3hPQUNnODZ0MDFnY2dmYWFQQnU2aEFac1l2eDZPWWVYSHBsTVhXc3Q3dkhUT3d4c3ppazl6bDlRUDR1TEtJNTNoMjZRTmsyazR30gHnAUFVX3lxTE9SS291ZTdMa01mLWxQSVFwdzY5QVhhTGNDeEJXZlEzLVp4MlVpY2IzUERGQkhYcURVQTFtNjNkUDdGanZsMDlybVhxRUM4VklySV9EMFU1VFNmNkpoSTR1LXkxaURUdjNUbUVxY2tPWWh5RjU0RXZZZmpnSi15QlI5UlNVaWtwdDJ3NW9lRVUwbjZiSG9YNUdpbkxxc3AxZFUwWjdyenczQnk1dFp5Y0poend3bW81MER4ZFlVN1ZLRl94bTFkeG53X2lsd1g0U2VNWUV4X3hfUVFDY05ReTMtby00azI0TQ?oc=5",
      "name": "Gulf Times"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HUTFUOHVWeU5sTWkyUVFKUk5fWGQwUnVUWEZmT2lDSGhua0ZqTWsxLU5pY0ptWGNxeGJ2UU1fT3F6dU9xNGgyQndR?oc=5",
+     "name": "بوابة التكنولوجيا المالية"
     }
    ],
    "language": "en",
@@ -145,6 +210,46 @@
     "level": "trusted",
     "evidence": "article",
     "checked": "2026-12-21"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "a2378bcbae98",
+   "bank_id": "enbd",
+   "country": "AE",
+   "date": "2026-12-18",
+   "title": "Emirates NBD adds AI agent controls and payment passkeys",
+   "summary": "Emirates NBD has added AI agent controls and payment passkeys to its offerings.",
+   "category": "Generative AI & Copilots",
+   "topics": [
+    "Generative AI & Copilots",
+    "Customer-Facing AI"
+   ],
+   "tags": [
+    "AI agents",
+    "Payment technology"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0MyVmVTcWE2Qkt2Q2ppWXV2S1k3MmRYNGNkWWtlQTg1UE5Qb1Y3LVZIVUNkdlpMbVJ1ZmVEYmgtb3V6a1NCS0Y5SV8xdlRhTnN1Vy00X2JFUUdIQWMxM2xZLXFKM25yWElHTWtQMUJVVkQxRkVZVmhfUjdQdUwwVm1rRThuV1dBTHhKX1VIOU9CY2lZRXJwNkxjdlhYdWxKS25VY2hrSTk?oc=5",
+   "source_name": "The Paypers",
+   "source_title": "Emirates NBD adds AI agent controls and payment passkeys",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0MyVmVTcWE2Qkt2Q2ppWXV2S1k3MmRYNGNkWWtlQTg1UE5Qb1Y3LVZIVUNkdlpMbVJ1ZmVEYmgtb3V6a1NCS0Y5SV8xdlRhTnN1Vy00X2JFUUdIQWMxM2xZLXFKM25yWElHTWtQMUJVVkQxRkVZVmhfUjdQdUwwVm1rRThuV1dBTHhKX1VIOU9CY2lZRXJwNkxjdlhYdWxKS25VY2hrSTk?oc=5",
+     "name": "The Paypers"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-23T03:32:26+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-23"
    },
    "use_cases": [],
    "channels": [],
