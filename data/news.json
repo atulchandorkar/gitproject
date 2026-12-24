@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-23T03:36:26+00:00",
+ "updated_at": "2026-12-24T03:31:06+00:00",
  "items": [
+  {
+   "id": "37906d052a52",
+   "bank_id": "cbd",
+   "country": "AE",
+   "date": "2026-12-23",
+   "title": "Commercial Bank of Dubai applies AI to cheque-clearing processes",
+   "summary": "Commercial Bank of Dubai is applying artificial intelligence to its cheque-clearing processes as part of banking innovation in the Middle East and Africa region.",
+   "category": "AI Adoption in Operations",
+   "topics": [
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI automation",
+    "Back-office processing"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://thedigitalbanker.com/infrastructure-is-the-priority-for-banking-innovation-in-the-middle-east-and-africa-region/",
+   "source_name": "The Digital Banker",
+   "source_title": "Infrastructure is the priority for banking innovation in the Middle East and Africa region",
+   "sources": [
+    {
+     "url": "https://thedigitalbanker.com/infrastructure-is-the-priority-for-banking-innovation-in-the-middle-east-and-africa-region/",
+     "name": "The Digital Banker"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-24T03:27:16+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "article",
+    "checked": "2026-12-24"
+   },
+   "use_cases": [
+    "doc_processing",
+    "process_automation"
+   ],
+   "channels": [
+    "internal"
+   ],
+   "uc_status": "live",
+   "uc_note": "AI automates cheque-clearing and document processing.",
+   "uc_v": 1
+  },
   {
    "id": "464688a38147",
    "bank_id": "enbd",
@@ -34,6 +78,10 @@
     {
      "url": "https://www.albayan.ae/economy/business/uae-economy/1573592",
      "name": "البيان"
+    },
+    {
+     "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-wins-prestigious-bank-of-the-year",
+     "name": "Emirates NBD newsroom"
     }
    ],
    "language": "en",

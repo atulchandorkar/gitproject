@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-23T03:36:26+00:00",
+ "updated_at": "2026-12-24T03:31:06+00:00",
  "items": [
+  {
+   "id": "911d5b7ad9fd",
+   "date": "2026-12-23",
+   "category": "Case Studies & Use Cases",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "Generative AI adoption in retail lending by banks, credit unions and fintechs",
+   "summary": "Banks, credit unions and fintechs are deploying generative AI in retail lending operations. The report documents how these institutions are implementing and scaling AI-driven lending solutions.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRC1vcWFEMnEwMlhKcXpPRkVPbkZSWDRZa2NXMktKc2R4Mmx3RFhHaHZqdnlVZFdlT0pZWDA5ZWVJamtEdnlfMVgwUHRCVlcyYmxBcXFDUWNfNWRrYUxjenVxd01JRm9fLWtQYnFDUXNHSmVjRDhYX0gtMGE0bF9qODBQU05GVXpWRVd3Ni1faWVDYjRkYzktYVdpRkZDblky?oc=5",
+   "source_name": "Retail Banker International",
+   "source_title": "How banks, credit unions and fintechs use Generative AI in retail lending – New Celent report alert",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRC1vcWFEMnEwMlhKcXpPRkVPbkZSWDRZa2NXMktKc2R4Mmx3RFhHaHZqdnlVZFdlT0pZWDA5ZWVJamtEdnlfMVgwUHRCVlcyYmxBcXFDUWNfNWRrYUxjenVxd01JRm9fLWtQYnFDUXNHSmVjRDhYX0gtMGE0bF9qODBQU05GVXpWRVd3Ni1faWVDYjRkYzktYVdpRkZDblky?oc=5",
+     "name": "Retail Banker International"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-24T03:30:57+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-24"
+   },
+   "pdf_checked": "2026-12-24"
+  },
   {
    "id": "5bb1c0a18bea",
    "date": "2026-12-21",
@@ -9358,39 +9387,6 @@
     {
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDhxaTBka05OaG9rblhSUGhYUW5tMzF1MllDeTBHZ0lEWFY1dE5WLWUwOFpOM2M3Z0gzUzZLU0N6S1d6QjhzVzcxdnF4TVVaQVdSLW45aHVxVGlaSzdqSlNHNFlHWU9xUUoxeXRqa2t4ellWcVhyRWl6NzRveXNuTzBlQ2pMeXpvQ2oybFV3bVE1MHZLNF9ISmFlR3JwVTE4a2prdmlZTQ?oc=5",
      "name": "CEPR"
-    }
-   ],
-   "language": "en",
-   "added_at": "2026-10-06T02:16:25+00:00",
-   "verification": {
-    "level": "corroborated",
-    "evidence": "headline",
-    "checked": "2026-10-06"
-   },
-   "pdf_checked": "2026-10-06"
-  },
-  {
-   "id": "521e0a8a465b",
-   "date": "2025-12-22",
-   "category": "Expert Views",
-   "publisher": "Emerj Artificial Intelligence Research",
-   "countries": [
-    "Global"
-   ],
-   "title": "Scaling auditable agentic workflows in financial services",
-   "summary": "Emerj discusses how to scale autonomous AI workflows in financial services while maintaining auditability and oversight, featuring insights from leaders at Moody's and Prudential Insurance. The analysis addresses governance and control challenges in deploying agentic systems.",
-   "key_stats": [],
-   "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzhlYlFOOVRtM2lLOE83UEdrTDhhOWhXRHpZWmQ3cHdFNUFXb3lBOGhGcmFjQldwUC1VdVdKckllbjRUb3FGX1huUUFxTFVIVXdfYi1kQWhhVFRIV0FqNHhscklLOC1pbU1kNGcycndNclZXcWxuLXlYTzlvZk9TZGl5SVk1VEVjSkRaVm00OHNNV2FCZEllSWZtOFNRMEs4aTNNQmZ1ZlJNU1U2WjhhYU1kN3gtSjQ?oc=5",
-   "source_name": "Emerj Artificial Intelligence Research",
-   "source_title": "Scaling Auditable Agentic Workflows in Financial Services – with Leaders from Moody's and Prudential Insurance",
-   "sources": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzhlYlFOOVRtM2lLOE83UEdrTDhhOWhXRHpZWmQ3cHdFNUFXb3lBOGhGcmFjQldwUC1VdVdKckllbjRUb3FGX1huUUFxTFVIVXdfYi1kQWhhVFRIV0FqNHhscklLOC1pbU1kNGcycndNclZXcWxuLXlYTzlvZk9TZGl5SVk1VEVjSkRaVm00OHNNV2FCZEllSWZtOFNRMEs4aTNNQmZ1ZlJNU1U2WjhhYU1kN3gtSjQ?oc=5",
-     "name": "Emerj Artificial Intelligence Research"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRzhlYlFOOVRtM2lLOE83UEdrTDhhOWhXRHpZWmQ3cHdFNUFXb3lBOGhGcmFjQldwUC1VdVdKckllbjRUb3FGX1huUUFxTFVIVXdfYi1kQWhhVFRIV0FqNHhscklLOC1pbU1kNGcycndNclZXcWxuLXlYTzlvZk9TZGl5SVk1VEVjSkRaVm00OHNNV2FCZEllSWZtOFNRMEs4aTNNQmZ1ZlJNU1U2WjhhYU1kN3gtSjQ?oc=5",
-     "name": "emerj.com"
     }
    ],
    "language": "en",
