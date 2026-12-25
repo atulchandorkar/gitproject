@@ -1,6 +1,45 @@
 {
- "updated_at": "2026-12-24T03:31:06+00:00",
+ "updated_at": "2026-12-25T03:22:16+00:00",
  "items": [
+  {
+   "id": "d36c8945a9e7",
+   "date": "2026-12-24",
+   "category": "Maturity & Rankings",
+   "publisher": "Venator",
+   "countries": [
+    "Global"
+   ],
+   "title": "Study Finds Minority of Private Banks Have Dedicated AI Leadership",
+   "summary": "A Venator study reveals that only 5 of 13 private banks surveyed have appointed heads of artificial intelligence. The finding highlights uneven AI organizational maturity across the banking sector.",
+   "key_stats": [
+    {
+     "value": "5 of 13",
+     "label": "Private banks with dedicated AI heads",
+     "quote": "Only 5 of 13 private banks have AI heads"
+    }
+   ],
+   "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFpjU0M1anY5cWNhZnphUjhtRm5CVGg3MTJvbFh2amRaQWUtWmJLOEJydGxqbWdlbWszSjlmdmlfbEQzUjlyZGdZZERLZ1NPbERCaXJ0Q3pGT1pSV1VtMklHcmR3RFZFT0pXOWFaYlBKRTlSMXVNeXFQcHZsREc5T0JEeGN3Y0ZEeHZFUVR4ekRuM2hhX0h1M2NmclVvcU0?oc=5",
+   "source_name": "Express Computer",
+   "source_title": "Only 5 of 13 private banks have AI heads: Venator study",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZFpjU0M1anY5cWNhZnphUjhtRm5CVGg3MTJvbFh2amRaQWUtWmJLOEJydGxqbWdlbWszSjlmdmlfbEQzUjlyZGdZZERLZ1NPbERCaXJ0Q3pGT1pSV1VtMklHcmR3RFZFT0pXOWFaYlBKRTlSMXVNeXFQcHZsREc5T0JEeGN3Y0ZEeHZFUVR4ekRuM2hhX0h1M2NmclVvcU0?oc=5",
+     "name": "Express Computer"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOG5KbFpkQkhTeFhGR2RaRDQ2aHZGZXE2RFhvZDlTSVlWdjc4dXFzc1JzWWdZUW5ZMHVjc2FTNUVMYU5SWTBhLXpBRXhLTlFiMnNkeHROcXgtUXNfbS1HZWktT0Q2Skh4aFBaOXZSeGRSeWExdXdvSFYwVFBGbnhZT2lGUXo3cF9zX05WN0hGZ0Vuejc0ZUo5MzNSaWxlSUZwNVZRU0VpaTNUaWRrbG10aDVnUFIweUZWeHVVdHFQZHBwQlFnMksxYUNtWTY5Z25uNk54VU14SjBZVDVYQ2VUSWNBVmdPLXJaWEHSAe8BQVVfeXFMUDROV2hvakRVdndhZmgxN2VWSTU5djNOVXRBRU5sT1lJV3dRWkJHNXpyV3c1b0lBX0NQSmVfQ1doV0dFMk5NZkloQko2cXJVYlZjUlV1dXJOeXFDLXFMVV82NTVvR0dDZ1BYdzJYb0IwbnBDcll2cVB5LWs2VHhhNURJdElJNGpPTl9oMVBjdmpwTmpXQllxTE12bHA2ZU5Zd0lQQ3F2Rnl0RDR0VVFBc1B4c05rY2lwTzJMTXRVNER2N0xOeXRvNGFkMUpLdzFhcTZtOFdYTnFXdlNnT2dCelIwMWRSb1BqX0tmTWs0MEU?oc=5",
+     "name": "ETHRWorld"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-25T03:22:03+00:00",
+   "verification": {
+    "level": "corroborated",
+    "evidence": "headline",
+    "checked": "2026-12-25"
+   },
+   "pdf_checked": "2026-12-25"
+  },
   {
    "id": "911d5b7ad9fd",
    "date": "2026-12-23",

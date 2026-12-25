@@ -1,6 +1,65 @@
 {
- "updated_at": "2026-12-24T03:31:06+00:00",
+ "updated_at": "2026-12-25T03:22:16+00:00",
  "items": [
+  {
+   "id": "eaf2b9ed62a2",
+   "bank_id": "fab",
+   "country": "AE",
+   "date": "2026-12-24",
+   "title": "FAB plans $4.1bn capital raise to fund tech and AI investments",
+   "summary": "First Abu Dhabi Bank's board approved a plan to issue rights shares worth up to $4.1 billion to fund growth plans, strengthen capital base, and finance investments in technology and artificial intelligence.",
+   "category": "AI Strategy & Leadership",
+   "topics": [
+    "AI Strategy & Leadership",
+    "AI Adoption in Operations"
+   ],
+   "tags": [
+    "AI Investment",
+    "Capital Raise",
+    "Strategic Planning",
+    "Digital Transformation"
+   ],
+   "partners": [],
+   "impact": "$4.1 billion",
+   "source_url": "https://www.forbesmiddleeast.com/ar/lists/top-30-listed-banks-2026/first-abu-dhabi-bank-fab/",
+   "source_name": "Forbes Middle East",
+   "source_title": "بنك أبوظبي الأول",
+   "sources": [
+    {
+     "url": "https://www.forbesmiddleeast.com/ar/lists/top-30-listed-banks-2026/first-abu-dhabi-bank-fab/",
+     "name": "Forbes Middle East"
+    },
+    {
+     "url": "https://arqam.news/619100/",
+     "name": "مجلة أرقام"
+    }
+   ],
+   "language": "ar",
+   "added_at": "2026-12-25T03:18:13+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "article",
+    "checked": "2026-12-25"
+   },
+   "merged": [
+    {
+     "id": "858aa677806f",
+     "date": "2026-12-24",
+     "title": "FAB invests in technology and AI to support competitive capability",
+     "source_title": "بنك أبوظبي الأول يتصدر قائمة أقوى 30 بنكًا عامًا في الشرق الأوسط لعام 2026",
+     "source_url": "https://arqam.news/619100/",
+     "source_name": "مجلة أرقام",
+     "summary": "First Abu Dhabi Bank is financing investments in technology and artificial intelligence to support growth plans and enhance readiness for accelerating sector transformations.",
+     "how": "ai",
+     "anchor": "$4.1 billion"
+    }
+   ],
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
   {
    "id": "37906d052a52",
    "bank_id": "cbd",
@@ -306,19 +365,21 @@
    "uc_v": 1
   },
   {
-   "id": "1d31ce5c6f99",
+   "id": "4dea271c0e6f",
    "bank_id": "wio",
    "country": "AE",
    "date": "2026-12-17",
-   "title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
-   "summary": "Wio Bank and Mastercard plan to introduce agentic commerce banking capabilities in the UAE.",
-   "category": "Customer-Facing AI",
+   "title": "Wio Bank Becomes First Fully Agentic Commerce-Ready Bank in the UAE",
+   "summary": "Wio Bank is positioned as the first fully agentic commerce-ready bank in the UAE, advancing its AI capabilities.",
+   "category": "Generative AI & Copilots",
    "topics": [
+    "Generative AI & Copilots",
     "Customer-Facing AI",
     "Tech Vendor Partnerships"
    ],
    "tags": [
     "Agentic AI",
+    "Generative AI",
     "Commerce",
     "Partnership"
    ],
@@ -326,10 +387,14 @@
     "Mastercard"
    ],
    "impact": "",
-   "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm11NC1BR2thWVVub2ZNZVRyUEx0WS1Ocm14Q3F6U2tVTEI2dkQ1T3I1cXRDeG5UT012ckR6Mk1aNkRhWExXUEc4ZHRYMkJBQ3cteVBMOEZOT1dBcE5zSmFGRFVfVWc5TkVncWJ3SUFQYjFYVk5Ecmt6QXd0aUlLOUhhUF9OWmtXYzZES0JTdzVWQzA?oc=5",
-   "source_name": "TechAfrica News",
-   "source_title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+   "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRXhLTnRzNzh4OG5qYWhpR0t4WnRjNGdhLVVZOVBTSUJMZ29WaUFOZ3RXUWI5M3FldXhDYzZjSFV1SEZIaDNHVXNMWWgzQVJBbHhZU05rQkJmSWs4SllwRXZER005X3I1WFN3OXlkS0tVN2NKX0x1RTlhSVNxbXVNcnE5RTV1U3VwdGlVbTR2QzZCTktqS3J4WF9VR0ZWSDdfRGl6aktEeUVYWDJIN0ZTeDNoUmVsUlhBNjdtRURWRGFVMkk4ZjdHQ3M1VmVqSmtRV0Y1Y2xROWJUWU5jYkRxcjhCTnFUaDM1MW9TbHpKbHRxaU83UkYxUTZDZ05XZy0wQXhweA?oc=5",
+   "source_name": "Zawya",
+   "source_title": "Wio to stay at the forefront of Agentic Commerce, becoming the first fully agentic commerce-ready bank in the UAE",
    "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRXhLTnRzNzh4OG5qYWhpR0t4WnRjNGdhLVVZOVBTSUJMZ29WaUFOZ3RXUWI5M3FldXhDYzZjSFV1SEZIaDNHVXNMWWgzQVJBbHhZU05rQkJmSWs4SllwRXZER005X3I1WFN3OXlkS0tVN2NKX0x1RTlhSVNxbXVNcnE5RTV1U3VwdGlVbTR2QzZCTktqS3J4WF9VR0ZWSDdfRGl6aktEeUVYWDJIN0ZTeDNoUmVsUlhBNjdtRURWRGFVMkk4ZjdHQ3M1VmVqSmtRV0Y1Y2xROWJUWU5jYkRxcjhCTnFUaDM1MW9TbHpKbHRxaU83UkYxUTZDZ05XZy0wQXhweA?oc=5",
+     "name": "Zawya"
+    },
     {
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm11NC1BR2thWVVub2ZNZVRyUEx0WS1Ocm14Q3F6U2tVTEI2dkQ1T3I1cXRDeG5UT012ckR6Mk1aNkRhWExXUEc4ZHRYMkJBQ3cteVBMOEZOT1dBcE5zSmFGRFVfVWc5TkVncWJ3SUFQYjFYVk5Ecmt6QXd0aUlLOUhhUF9OWmtXYzZES0JTdzVWQzA?oc=5",
      "name": "TechAfrica News"
@@ -344,12 +409,25 @@
     }
    ],
    "language": "en",
-   "added_at": "2026-12-18T02:29:09+00:00",
+   "added_at": "2026-12-25T03:18:13+00:00",
    "verification": {
-    "level": "corroborated",
+    "level": "trusted",
     "evidence": "headline",
-    "checked": "2026-12-18"
+    "checked": "2026-12-25"
    },
+   "merged": [
+    {
+     "id": "1d31ce5c6f99",
+     "date": "2026-12-17",
+     "title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+     "source_title": "Wio Bank and Mastercard to Introduce Agentic Commerce Capabilities in UAE",
+     "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTm11NC1BR2thWVVub2ZNZVRyUEx0WS1Ocm14Q3F6U2tVTEI2dkQ1T3I1cXRDeG5UT012ckR6Mk1aNkRhWExXUEc4ZHRYMkJBQ3cteVBMOEZOT1dBcE5zSmFGRFVfVWc5TkVncWJ3SUFQYjFYVk5Ecmt6QXd0aUlLOUhhUF9OWmtXYzZES0JTdzVWQzA?oc=5",
+     "source_name": "TechAfrica News",
+     "summary": "Wio Bank and Mastercard plan to introduce agentic commerce banking capabilities in the UAE.",
+     "how": "ai",
+     "anchor": "Agentic Commerce"
+    }
+   ],
    "use_cases": [],
    "channels": [],
    "uc_status": "unknown",
@@ -1215,6 +1293,46 @@
     "level": "trusted",
     "evidence": "headline",
     "checked": "2026-12-09"
+   },
+   "use_cases": [],
+   "channels": [],
+   "uc_status": "unknown",
+   "uc_note": "",
+   "uc_v": 1
+  },
+  {
+   "id": "29e30ca263ef",
+   "bank_id": "gulfbank",
+   "country": "KW",
+   "date": "2026-12-01",
+   "title": "Gulf Bank Enhances Employees' Skills in Artificial Intelligence and Data Governance",
+   "summary": "Gulf Bank is conducting training programs to enhance employee skills in artificial intelligence and data governance.",
+   "category": "AI Skills & Talent",
+   "topics": [
+    "AI Skills & Talent"
+   ],
+   "tags": [
+    "AI training",
+    "Data governance",
+    "Upskilling"
+   ],
+   "partners": [],
+   "impact": "",
+   "source_url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/2026/12/gulf-bank-enhances-employees-skills-in-artificial-intelligence-and-data-governance/",
+   "source_name": "Gulf Bank newsroom",
+   "source_title": "Gulf Bank Enhances Employees’ Skills in Artificial Intelligence and Data Governance",
+   "sources": [
+    {
+     "url": "https://www.e-gulfbank.com/en/about-us/media/press-releases/2026/12/gulf-bank-enhances-employees-skills-in-artificial-intelligence-and-data-governance/",
+     "name": "Gulf Bank newsroom"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-25T03:18:13+00:00",
+   "verification": {
+    "level": "official",
+    "evidence": "article",
+    "checked": "2026-12-25"
    },
    "use_cases": [],
    "channels": [],
