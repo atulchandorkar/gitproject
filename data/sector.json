@@ -1,6 +1,35 @@
 {
- "updated_at": "2026-12-25T03:22:16+00:00",
+ "updated_at": "2026-12-26T03:15:04+00:00",
  "items": [
+  {
+   "id": "09081e4371b9",
+   "date": "2026-12-25",
+   "category": "Market Data",
+   "publisher": "",
+   "countries": [
+    "Global"
+   ],
+   "title": "AI-driven cyberattacks force banks to increase defense spending",
+   "summary": "Banks are significantly scaling cybersecurity budgets in response to growing threats from AI-powered attacks. The report indicates rising operational costs for financial institutions defending against advanced cyber threats.",
+   "key_stats": [],
+   "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90SGV3MWg5ay10TnZRRnVkT2w5d1dXM0pLQmg3Y2xxLWtONldqa0ZlbndTeVdiYnBqRWsyUEtWbWgwbjhXeUNDdEtNLVFoT1N5VUg5OTFXcEc2bDZ0Mnl3bU5sOF90WGIwOGFxcmRhMUJaVWdZM19NT0w4VWFhdw?oc=5",
+   "source_name": "FF News",
+   "source_title": "AI-Driven Cyberattacks Force Banks to Scale Defense Spending",
+   "sources": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90SGV3MWg5ay10TnZRRnVkT2w5d1dXM0pLQmg3Y2xxLWtONldqa0ZlbndTeVdiYnBqRWsyUEtWbWgwbjhXeUNDdEtNLVFoT1N5VUg5OTFXcEc2bDZ0Mnl3bU5sOF90WGIwOGFxcmRhMUJaVWdZM19NT0w4VWFhdw?oc=5",
+     "name": "FF News"
+    }
+   ],
+   "language": "en",
+   "added_at": "2026-12-26T03:14:53+00:00",
+   "verification": {
+    "level": "trusted",
+    "evidence": "headline",
+    "checked": "2026-12-26"
+   },
+   "pdf_checked": "2026-12-26"
+  },
   {
    "id": "d36c8945a9e7",
    "date": "2026-12-24",

@@ -2707,5 +2707,23 @@
   "source_url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNcHpYNDRXbW9JLWNEOVdfQjZULWlheG9HTGFPQ1FRT2JWWjVkbXUzYW10WXhEUU1oQTN0eVJCOC1DVVpJRGk0eWRTQ1hOakhzMFdKY2M0WFJ6VVVldDF6RWJMc08tVkpiNjc4d1p6WXJqbGc2Z0o4MzVuOEJVU0FPVWNGd29nNVBqZ0dRT3RHV0E2RHdwZFZrcG8xWWhqOXB4NEw0N2ZWYk03SHRjdUNhakt1eVZMMEpzQk50REZnNUQ2VF8xTHBjRFVaTXhWMkNFdlAzTG4zTFE3TkdKc1FkSkpaNDdRRno0NHhLTGhyaWZrZU9felJ2aHBRekJTZFo2aTJMdXI4eGxMU195T0lycmxEU04zQ2NaZkRJNk9TVmNGdzVYeVN5b1dod2hFZmt2amR0X3VMR0c0T1YyckM1TGpFczl6TEtJOHNBR2pwOEpSMW1qemEya216NWhHeVp1QVJ6Zy1mMHVGT3hoTENabXlTTHZiVC15Vkt6aExlNVFCa1Vpc3ZZcjJ0aXJSVzE0RW8zeUM2MFpEenlXaVo5bEZ3SjRZU1BrQk5GNDZrSTRZUFB5UTlQcjE2R19RNmlZbWtNc0V0TGVuZXpMYUZvd0FqZHRhZjFPczVHckR5Yk1ibjJLUFQ2WFVCZVFsTl85LW5BaFlncjk3V0ZtMlFzZ2hJZzNRb1FJXzAxUE5RNlVTdEtZ?oc=5",
   "source": "مباشر",
   "reason": "NBK is not named in the source"
+ },
+ {
+  "checked": "2026-12-26",
+  "bank_id": "cbq",
+  "date": "2026-12-21",
+  "title": "\"أريدُ\" توقع شراكة مع \"التجاري\" لتطوير حلول الذكاء الاصطناعي في قطر | مباشر",
+  "source_url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTFllbjM2VzBZemFIdFRSS2VZbW5CeUR2bElDVnNrRHVOV0ZzdGNIbGIzTjEwSmJOckJ6aWFhWlBIMXhkVUFQMTBfOHppampBVS13SDhoTFRUSlh6UXNEZHpPSHBLSlhZVzV5Mi1pOEgzdGNnUjU1ZVVydGl0aWpkWl94MThlRWcyZjhrLWhmeEVJRlhMUzA1c1owSzJIbHU2MWtxaktBT0tjMkxoTk55OXQ1WFhVcWxiUjhiR0xDclpTTWpMSENEb3k3dG5jTzEwei15NFFjVTVZQlB1XzRuT29ELVVQZ0YyWmlPVnpReFRHRWIxZzdEbEZWUW9VVG1jb0xuVkduWFNwbmUyWm5pbVNwMlM0VnNSMEtNR2cwR1JQTEZ3NUR2QUZJSDQyZ0doOHc0cWNtYWhGR0stRDJkZnU1ekdXTTkwdk1BY3RzQ2tYUmdIamttUU5LVDdmVEF5LTU1SkoxaTE0YjdKWGtveEtSWmk1RkRBbVY3c3BpdjlPbVM2aENNSE5CNkg0SWh2ZE9vbXBwRGM1Rkx0Z2l5aThKSlkyLTJJdkMyX3IyMTR2Q3FWTWVQbnVaNXRhdmpGXzlmTnBfVE82SUF1cHd1NEJ3U0tySU5EUWxhVnl5MUFqMlNFd25nc0sxRWNCLWdxS1ZqTVk2a1NsV2tWSW13?oc=5",
+  "source": "مباشر",
+  "reason": "Commercial Bank is not named in the source"
+ },
+ {
+  "checked": "2026-12-26",
+  "bank_id": "sama",
+  "date": "2026-12-25",
+  "title": "Saudi banks require local SIM cards for mobile banking access from abroad",
+  "source_url": "https://saudigazette.com.sa/article/667218/saudi-arabia/saudi-banks-require-saudi-sim-cards-for-mobile-banking-access-from-abroad",
+  "source": "Saudi Gazette",
+  "reason": "fact-check: The evidence mentions AI-enabled cyber threats as general context but does not describe the Saudi Central Bank's own AI activity, strategy, investment, or deployment."
  }
 ]
